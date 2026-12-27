@@ -1,0 +1,6365 @@
+# Sony Gamepad Features
+msgid ""
+msgstr ""
+"Project-Id-Version: SonyGamepadFeatures\n"
+"Language: zh-Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "SonyPadTester,FirmwareState"
+msgid "FW: {0}"
+msgstr "固件：{0}"
+
+msgctxt "SonyPadTester,WaveAudio"
+msgid "Wave audio"
+msgstr "WAV音频"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.Charging"
+msgid "Charging"
+msgstr "充电中"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.Discharging"
+msgid "Discharging"
+msgstr "放电中"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.Error"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.ESonyPadBatteryState_MAX"
+msgid "ESony Pad Battery State MAX"
+msgstr "ESony Pad Battery State MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.Full"
+msgid "Full"
+msgstr "已充满"
+
+msgctxt "UObjectDisplayNames,ESonyPadBatteryState.Unknown"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset"
+msgid "One-shot grip effects. Use Pan to place a hit or footstep on either side."
+msgstr "单次握把效果。用声像将冲击或脚步定位到任一侧。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.ESonyPadGripPreset_MAX"
+msgid "ESony Pad Grip Preset MAX"
+msgstr "ESony Pad Grip Preset MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.Explosion"
+msgid "Explosion"
+msgstr "爆炸"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.Explosion"
+msgid "A 60 Hz impact with a noisy, fading rumble."
+msgstr "60 Hz冲击后，带噪声的震动逐渐减弱。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.Footstep"
+msgid "Footstep"
+msgstr "脚步"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.Footstep"
+msgid "One footfall. Alternate negative and positive Pan at the foot contacts."
+msgstr "一次脚步。每次落脚时交替使用正负声像。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.HeavyHit"
+msgid "Heavy Hit"
+msgstr "重击"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.HeavyHit"
+msgid "The same tap with a low 30 Hz tail."
+msgstr "相同轻击后带有30 Hz低频余震。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.LightHit"
+msgid "Light Hit"
+msgstr "轻击"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.LightHit"
+msgid "Short, light 200 Hz tap."
+msgstr "短促的200 Hz轻击。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.MetalTap"
+msgid "Metal Tap"
+msgstr "金属轻敲"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.MetalTap"
+msgid "A sharp tap with a higher ringing tail."
+msgstr "清脆敲击后留有较高频的余震。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.Rain"
+msgid "Rain"
+msgstr "雨滴"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.Rain"
+msgid "Scattered droplets with varying pitch, level, timing and position."
+msgstr "音高、强度、时序和位置不断变化的雨滴。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.SurfaceFriction"
+msgid "Surface Friction"
+msgstr "表面摩擦"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.SurfaceFriction"
+msgid "A short, rougher burst of filtered noise."
+msgstr "滤波后的短促粗糙噪声。"
+
+msgctxt "UObjectDisplayNames,ESonyPadGripPreset.Wind"
+msgid "Wind"
+msgstr "风"
+
+msgctxt "UObjectToolTips,ESonyPadGripPreset.Wind"
+msgid "A soft swell of low-frequency noise."
+msgstr "低频噪声逐渐增强。"
+
+msgctxt "UObjectDisplayNames,ESonyPadHapticSource.ESonyPadHapticSource_MAX"
+msgid "ESony Pad Haptic Source MAX"
+msgstr "ESony Pad Haptic Source MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadHapticSource.Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,ESonyPadHapticSource.Pulse"
+msgid "Pulse"
+msgstr "脉冲"
+
+msgctxt "UObjectDisplayNames,ESonyPadHapticSource.Wave"
+msgid "WAV"
+msgstr "WAV"
+
+msgctxt "UObjectDisplayNames,ESonyPadHeadsetType.ESonyPadHeadsetType_MAX"
+msgid "ESony Pad Headset Type MAX"
+msgstr "ESony Pad Headset Type MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadHeadsetType.Headphone"
+msgid "Headphone"
+msgstr "耳机"
+
+msgctxt "UObjectDisplayNames,ESonyPadHeadsetType.Headset"
+msgid "Headset"
+msgstr "耳机组"
+
+msgctxt "UObjectDisplayNames,ESonyPadHeadsetType.None"
+msgid "None"
+msgstr "无"
+
+msgctxt "UObjectDisplayNames,ESonyPadHeadsetType.Unknown"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "UObjectToolTips,ESonyPadLayerColor"
+msgid "Live Mixer palette. Automatic follows the row position in the timeline."
+msgstr "实时混合器调色板。自动模式跟随时间轴行位置。"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Automatic"
+msgid "Automatic"
+msgstr "自动"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Blue"
+msgid "Blue"
+msgstr "蓝色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.ESonyPadLayerColor_MAX"
+msgid "ESony Pad Layer Color MAX"
+msgstr "ESony Pad Layer Color MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Gray"
+msgid "Gray"
+msgstr "灰色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Green"
+msgid "Green"
+msgstr "绿色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Orange"
+msgid "Orange"
+msgstr "橙色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Pink"
+msgid "Pink"
+msgstr "粉色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Purple"
+msgid "Purple"
+msgstr "紫色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Red"
+msgid "Red"
+msgstr "红色"
+
+msgctxt "UObjectDisplayNames,ESonyPadLayerColor.Yellow"
+msgid "Yellow"
+msgstr "黄色"
+
+msgctxt "UObjectDisplayNames,ESonyPadModel.DualSense"
+msgid "DualSense™ wireless controller"
+msgstr "DualSense™无线控制器"
+
+msgctxt "UObjectDisplayNames,ESonyPadModel.DualSenseEdge"
+msgid "DualSense Edge® wireless controller"
+msgstr "DualSense Edge®无线控制器"
+
+msgctxt "UObjectDisplayNames,ESonyPadModel.DualShock4"
+msgid "DUALSHOCK®4 wireless controller"
+msgstr "DUALSHOCK®4无线控制器"
+
+msgctxt "UObjectDisplayNames,ESonyPadModel.ESonyPadModel_MAX"
+msgid "ESony Pad Model MAX"
+msgstr "ESony Pad Model MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.Busy"
+msgid "Busy"
+msgstr "占用中"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.DeviceError"
+msgid "Device Error"
+msgstr "设备错误"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.ESonyPadResult_MAX"
+msgid "ESony Pad Result MAX"
+msgstr "ESony Pad Result MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.InvalidArgument"
+msgid "Invalid Argument"
+msgstr "参数无效"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.Pending"
+msgid "Pending"
+msgstr "待处理"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.StaleHandle"
+msgid "Stale Handle"
+msgstr "句柄已失效"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.Success"
+msgid "Success"
+msgstr "成功"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.Unpaired"
+msgid "Unpaired"
+msgstr "未配对"
+
+msgctxt "UObjectDisplayNames,ESonyPadResult.Unsupported"
+msgid "Unsupported"
+msgstr "不支持"
+
+msgctxt "UObjectDisplayNames,ESonyPadTrigger.ESonyPadTrigger_MAX"
+msgid "ESony Pad Trigger MAX"
+msgstr "ESony Pad Trigger MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadTrigger.Left"
+msgid "Left"
+msgstr "左"
+
+msgctxt "UObjectDisplayNames,ESonyPadTrigger.Right"
+msgid "Right"
+msgstr "右"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.ESonyPadTriggerEffectState_MAX"
+msgid "ESony Pad Trigger Effect State MAX"
+msgstr "ESony Pad Trigger Effect State MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.FeedbackActive"
+msgid "Feedback Active"
+msgstr "反馈生效中"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.FeedbackStandby"
+msgid "Feedback Standby"
+msgstr "反馈待命"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.Off"
+msgid "Off"
+msgstr "关"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.Unknown"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.VibrationActive"
+msgid "Vibration Active"
+msgstr "震动生效中"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.VibrationStandby"
+msgid "Vibration Standby"
+msgstr "震动待命"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.WeaponFired"
+msgid "Weapon Fired"
+msgstr "武器已击发"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.WeaponPulling"
+msgid "Weapon Pulling"
+msgstr "正在扣动扳机"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerEffectState.WeaponStandby"
+msgid "Weapon Standby"
+msgstr "武器待命"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerMode.ESonyPadTriggerMode_MAX"
+msgid "ESony Pad Trigger Mode MAX"
+msgstr "ESony Pad Trigger Mode MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerMode.Feedback"
+msgid "Feedback"
+msgstr "阻力"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerMode.Off"
+msgid "Off"
+msgstr "关"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerMode.Vibration"
+msgid "Vibration"
+msgstr "震动"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerMode.Weapon"
+msgid "Weapon"
+msgstr "武器"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset"
+msgid "Static trigger responses. Change presets on gameplay events to move between stages."
+msgstr "静态扳机响应。随游戏事件切换预设以改变阶段。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Accelerator"
+msgid "Accelerator"
+msgstr "油门"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Accelerator"
+msgid "Light resistance throughout the travel."
+msgstr "全程有轻微阻力。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Bow"
+msgid "Bow"
+msgstr "弓"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Bow"
+msgid "Strong resistance late in the pull."
+msgstr "接近按到底时阻力强烈。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.BowDraw"
+msgid "Bow Draw"
+msgstr "拉弓"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.BowDraw"
+msgid "Resistance near the start of the draw."
+msgstr "开始拉动时产生阻力。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.BowTension"
+msgid "Bow Tension"
+msgstr "弓弦张力"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.BowTension"
+msgid "A fine tremor at full draw."
+msgstr "拉满弓时的轻颤。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Brake"
+msgid "Brake"
+msgstr "刹车"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Brake"
+msgid "A firm pedal starting near the top."
+msgstr "刚踩下就能感到明显阻力的踏板。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Chainsaw"
+msgid "Chainsaw"
+msgstr "链锯"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Chainsaw"
+msgid "A sustained buzz for a powered tool."
+msgstr "电动工具持续震动。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.ESonyPadTriggerPreset_MAX"
+msgid "ESony Pad Trigger Preset MAX"
+msgstr "ESony Pad Trigger Preset MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Handgun"
+msgid "Handgun"
+msgstr "手枪"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Handgun"
+msgid "Moderate break at zone 5."
+msgstr "在区域5中等阻力骤减。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.MachineGun"
+msgid "Machine Gun"
+msgstr "机枪"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.MachineGun"
+msgid "Repeated recoil while held."
+msgstr "按住时反复产生后坐力。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Pulse"
+msgid "Pulse"
+msgstr "脉冲"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Pulse"
+msgid "Fast vibration partway into the pull."
+msgstr "扣动中途快速震动。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Rifle"
+msgid "Rifle"
+msgstr "步枪"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Rifle"
+msgid "Firm break between zones 2 and 6."
+msgstr "在区域2至6之间明显卸力。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Shotgun"
+msgid "Shotgun"
+msgstr "霰弹枪"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Shotgun"
+msgid "Heavy break at zone 5."
+msgstr "在区域5强烈的阻力骤减。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerPreset.Soft"
+msgid "Soft"
+msgstr "柔和"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerPreset.Soft"
+msgid "Gentle resistance from zone 2."
+msgstr "从区域2开始产生轻微阻力。"
+
+msgctxt "UObjectToolTips,ESonyPadTriggerTarget"
+msgid "Target for selected-controller trigger playback. Both uses one paired submission."
+msgstr "所选控制器的扳机播放目标。两侧以一对同时提交。"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerTarget.Both"
+msgid "Both"
+msgstr "两侧"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerTarget.ESonyPadTriggerTarget_MAX"
+msgid "ESony Pad Trigger Target MAX"
+msgstr "ESony Pad Trigger Target MAX"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerTarget.Left"
+msgid "L2"
+msgstr "L2"
+
+msgctxt "UObjectDisplayNames,ESonyPadTriggerTarget.Right"
+msgid "R2"
+msgstr "R2"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics"
+msgid "Sony Gamepad Haptics"
+msgstr "Sony控制器触觉"
+
+msgctxt "UObjectToolTips,SonyGamepadHaptics"
+msgid "Build interleaved left/right 48 kHz samples for Play Haptic Waveform without a connected pad."
+msgstr "无需连接控制器即可为“播放触觉波形”生成左右交错的48 kHz采样。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset"
+msgid "Generate Grip Preset"
+msgstr "生成握把预设"
+
+msgctxt "UObjectToolTips,SonyGamepadHaptics:GenerateGripPreset"
+msgid "Render one preset. Strength is 0 to 1 and Pan is -1 (left) to +1 (right).\nSeed controls noise and droplet variation. Invalid arguments clear Samples."
+msgstr "生成一个预设。强度0–1，声像−1（左）至+1（右）。种子控制噪声和雨滴变化。参数无效时清空采样。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:Seed"
+msgid "Seed"
+msgstr "种子"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPreset:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse"
+msgid "Generate Grip Pulse"
+msgstr "生成握把脉冲"
+
+msgctxt "UObjectToolTips,SonyGamepadHaptics:GenerateGripPulse"
+msgid "Render a tapered sine pulse (10–400 Hz, 0.005–5 seconds). Invalid arguments clear Samples.\nStrength and Decay are 0 to 1. Pan is -1 (left) to +1 (right). Zero decay sustains the tone."
+msgstr "生成两端渐弱的正弦脉冲（10–400 Hz，0.005–5秒）。参数无效时清空采样。强度和衰减为0–1，声像为−1（左）至+1（右）。衰减为0保持音调。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:Decay"
+msgid "Decay"
+msgstr "衰减"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:FrequencyHz"
+msgid "Frequency Hz"
+msgstr "频率 (Hz)"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectDisplayNames,SonyGamepadHaptics:GenerateGripPulse:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem"
+msgid "Sony Gamepad Local Player Subsystem"
+msgstr "Sony控制器本地玩家子系统"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem"
+msgid "Device selection and feedback only. Bind SonyPad_* keys in Enhanced Input for gameplay."
+msgstr "仅用于设备选择和反馈。游戏操作请在增强输入中绑定SonyPad_*键。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:BeginPairing"
+msgid "Begin Pairing"
+msgstr "开始配对"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:BeginPairing"
+msgid "On the target controller press and release Square, Triangle, Circle within ten seconds."
+msgstr "请在10秒内依次按下并松开目标控制器的□键、△键和○键。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:BeginPairing:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CancelPairing"
+msgid "Cancel Pairing"
+msgstr "取消配对"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback"
+msgid "Check Feedback"
+msgstr "检查反馈"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:CheckFeedback"
+msgid "Check the feedback asset, selected routes and current owners without submitting output or reserving a slot."
+msgstr "检查反馈资产、所选路径及当前所有者，不提交输出或预留槽位。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:Feedback"
+msgid "Feedback"
+msgstr "反馈"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:GripScale"
+msgid "Grip Scale"
+msgstr "握把倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:StartSeconds"
+msgid "Start Seconds"
+msgstr "起点（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:CheckFeedback:TriggerScale"
+msgid "Trigger Scale"
+msgstr "扳机倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetCapabilities"
+msgid "Get Capabilities"
+msgstr "获取支持的功能"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetCapabilities:Capabilities"
+msgid "Capabilities"
+msgstr "支持的功能"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetCapabilities:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetCapabilities:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDevices"
+msgid "Get Devices"
+msgstr "获取设备"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:GetDevices"
+msgid "Returns the controllers paired to this player, with their current connection handles."
+msgstr "返回与此玩家配对的控制器及当前连接句柄。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDevices:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDeviceStatus"
+msgid "Get Device Status"
+msgstr "获取设备状态"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDeviceStatus:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDeviceStatus:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetDeviceStatus:Status"
+msgid "Status"
+msgstr "状态"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition"
+msgid "Get Feedback Position"
+msgstr "获取反馈位置"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition"
+msgid "Read the shared playhead. Finished or superseded plays return Stale Handle."
+msgstr "读取共享播放头。已结束或被替代的播放返回句柄已失效。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition:bPaused"
+msgid "Paused"
+msgstr "已暂停"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition:PositionSeconds"
+msgid "Position Seconds"
+msgstr "位置（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetFeedbackPosition:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetOrientation"
+msgid "Get Orientation"
+msgstr "获取姿态"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:GetOrientation"
+msgid "Retrieve the accumulated controller orientation in pad space (+X forward, +Y right, +Z up)."
+msgstr "获取控制器坐标系内的累计姿态（+X向前，+Y向右，+Z向上）。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetOrientation:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetOrientation:Orientation"
+msgid "Orientation"
+msgstr "姿态"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:GetOrientation:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsFeedbackPlaying"
+msgid "Is Feedback Playing"
+msgstr "反馈是否正在播放"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:IsFeedbackPlaying"
+msgid "True while at least one trigger, grip layer or speaker voice still belongs to this play."
+msgstr "至少一个扳机、握把图层或喇叭声音仍属于此次播放时为真。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsFeedbackPlaying:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsFeedbackPlaying:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsFeedbackPlaying:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsGripLayerPlaying"
+msgid "Is Grip Layer Playing"
+msgstr "握把图层是否正在播放"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:IsGripLayerPlaying"
+msgid "True while this owner's layer is active, including fade-out."
+msgstr "此所有者的图层处于活动状态时为真，包括淡出期间。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsGripLayerPlaying:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsGripLayerPlaying:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsGripLayerPlaying:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsHapticMixPlaying"
+msgid "Is Haptic Mix Playing"
+msgstr "触觉混合是否正在播放"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:IsHapticMixPlaying"
+msgid "True while a grip or speaker voice of this playback is active, including fade-out."
+msgstr "此次播放的握把或喇叭仍在工作时为真，包括淡出期间。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsHapticMixPlaying:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsHapticMixPlaying:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:IsHapticMixPlaying:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PauseFeedback"
+msgid "Pause Feedback"
+msgstr "暂停反馈"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PauseFeedback"
+msgid "Release the outputs and hold this playback's position. Stop Feedback also discards a paused play."
+msgstr "释放输出并保留播放位置。“停止反馈”也会丢弃暂停的播放。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PauseFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PauseFeedback:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PauseFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback"
+msgid "Play Feedback"
+msgstr "播放反馈"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayFeedback"
+msgid "Start a Sony Feedback asset on the selected pad. Trigger cues use separate reports on the game thread.\nAudio shares one sample clock. Each scale multiplies its saved level by 0–1.\n@param StartSeconds Start at this absolute time, skipping completed cues.\n@param Playback Keep this handle for Stop Feedback. Pending means audio was queued."
+msgstr "在所选控制器上启动Sony反馈。游戏线程为扳机提示分别发送报告。音频共用采样时钟，各倍率将对应的已保存电平乘以0–1。\n@param StartSeconds 从指定的绝对时间开始，跳过已结束的提示。\n@param Playback 保留此句柄以停止反馈。待处理表示音频已排队。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:Feedback"
+msgid "Feedback"
+msgstr "反馈"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:GripScale"
+msgid "Grip Scale"
+msgstr "握把倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:StartSeconds"
+msgid "Start Seconds"
+msgstr "起点（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayFeedback:TriggerScale"
+msgid "Trigger Scale"
+msgstr "扳机倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect"
+msgid "Play Grip Effect"
+msgstr "播放握把效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripEffect"
+msgid "Play only the grips of a Sony Haptic Effect once on the selected pad. Pending means queued.\n@param StrengthScale Multiply the authored strength by 0–1 without modifying the asset.\n@param PanOffset Add a signed offset (-1 to +1) to the authored pan. The result stops at either grip."
+msgstr "在所选控制器上仅播放一次Sony触觉效果的握把部分。待处理表示已排队。\n@param StrengthScale 将设定强度乘以0–1，不更改资产。\n@param PanOffset 将声像偏移−1至+1，结果限制在两侧握把之间。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripEffect:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer"
+msgid "Play Grip Layer"
+msgstr "播放握把图层"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripLayer"
+msgid "Add a grip effect to the selected pad's mix. Each call returns a separate layer, even for the same owner.\nLoop plays the intro once, then repeats the embedded WAV loop or the whole clip until stopped. The speaker stays silent.\n@param StrengthScale Multiplier for the authored strength (0–1). Zero starts a muted layer.\n@param PanOffset Offset from the authored pan (-1 to +1).\n@param Priority Higher priorities reduce lower layers and can replace a lower layer if all eight are occupied."
+msgstr "向所选控制器的混合添加握把效果。即使所有者相同，每次也返回独立图层。循环时先播放一次开头，再重复WAV内置循环区间或整个片段，直到停止。喇叭保持静音。\n@param StrengthScale 设定强度的倍率（0–1）。0以静音图层开始。\n@param PanOffset 相对设定声像的偏移（−1至+1）。\n@param Priority 高优先级会压低低优先级图层，8层占满时可替换低优先级图层。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:bLoop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripLayer:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset"
+msgid "Play Grip Preset"
+msgstr "播放握把预设"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripPreset"
+msgid "Play once on this player's selected pad. Pending means queued. Requires waveform haptics.\n@param Strength Level from 0 (skip playback) to 1.\n@param Pan -1 for left only, 0 for both grips, +1 for right only.\n@param Seed Change to vary Explosion, Rain, Wind and Surface Friction."
+msgstr "在此玩家所选控制器上播放一次。待处理表示已排队。需要波形触觉。\n@param Strength 强度由0（跳过播放）至1。\n@param Pan −1仅左侧，0为双侧，+1仅右侧。\n@param Seed 改变爆炸、雨滴、风和表面摩擦的变化。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Seed"
+msgid "Seed"
+msgstr "种子"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPreset:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer"
+msgid "Play Grip Preset Layer"
+msgstr "播放握把预设图层"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer"
+msgid "Add a preset to the mix without creating an asset. Enable Loop for continuous playback."
+msgstr "无需创建资产即可添加预设。启用循环可连续播放。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:bLoop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Seed"
+msgid "Seed"
+msgstr "种子"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPresetLayer:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse"
+msgid "Play Grip Pulse"
+msgstr "播放握把脉冲"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripPulse"
+msgid "Play a single sine pulse on this player's selected pad. Pending means queued.\n@param FrequencyHz Carrier frequency in Hz (10 to 400).\n@param Duration Length in seconds (0.005 to 5).\n@param Strength Level from 0 (skip playback) to 1.\n@param Pan -1 for left only, 0 for both grips, +1 for right only.\n@param Decay 0 sustains the tone, 1 fades it rapidly. Both ends are always tapered."
+msgstr "在此玩家所选控制器上播放一次正弦脉冲。待处理表示已排队。\n@param FrequencyHz 载波频率（10–400 Hz）。\n@param Duration 时长（0.005–5秒）。\n@param Strength 强度由0（跳过播放）至1。\n@param Pan −1仅左侧，0为双侧，+1仅右侧。\n@param Decay 0保持音调，1快速衰减，两端总是渐变至零。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Decay"
+msgid "Decay"
+msgstr "衰减"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:FrequencyHz"
+msgid "Frequency Hz"
+msgstr "频率 (Hz)"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripPulse:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer"
+msgid "Play Grip Waveform Layer"
+msgstr "播放握把波形图层"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer"
+msgid "Add up to 60 seconds of interleaved stereo 48 kHz samples in [-1, 1]. Accepts Generate Grip Pulse output."
+msgstr "添加最长60秒、范围为[-1, 1]的48 kHz交错立体声采样。可使用“生成握把脉冲”的输出。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:bLoop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayGripWaveformLayer:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix"
+msgid "Play Haptic Mix"
+msgstr "播放触觉混合"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayHapticMix"
+msgid "Schedule enabled grip layers on one clock using their saved delays, lengths and fades.\nPending returns a playback handle that also controls layers waiting for their start.\nMuted, solo-excluded and zero-strength rows are skipped. A silent mix returns Success with no handle.\n@param StrengthScale Multiply authored strengths by 0–1.\n@param PanOffset Offset each authored pan by -1 to +1.\n@param FadeInSeconds Additional 0–5 second level ramp from each layer's first sample."
+msgstr "按保存的延迟、长度和渐变在同一时钟调度启用的握把图层。待处理时返回可控制等待启动图层的播放句柄。跳过静音、独奏排除和零强度行。全静音混合返回成功且无句柄。\n@param StrengthScale 各层的设定强度乘以0–1。\n@param PanOffset 每层的设定声像偏移−1至+1。\n@param FadeInSeconds 从各图层首个采样开始额外淡入0–5秒。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:Mix"
+msgid "Mix"
+msgstr "混合"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticMix:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform"
+msgid "Play Haptic Waveform"
+msgstr "播放触觉波形"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform"
+msgid "Up to 60 seconds of interleaved 48 kHz floating-point left/right grip samples."
+msgstr "最长60秒、48 kHz左右交错的握把浮点采样。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayHapticWaveform:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue"
+msgid "Play Speaker Cue"
+msgstr "播放喇叭提示"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue"
+msgid "Play up to 60 seconds of mono 48 kHz float PCM on the selected pad. Pending means queued."
+msgstr "在所选控制器上播放最长60秒的48 kHz单声道浮点PCM。待处理表示已排队。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue:MonoSamples"
+msgid "Mono Samples"
+msgstr "单声道采样"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySpeakerCue:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect"
+msgid "Play Synchronized Effect"
+msgstr "播放同步效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect"
+msgid "Queue speaker and grips on a shared clock. Requires a speaker WAV and both routes. Scales range from 0 to 1."
+msgstr "按共享时钟调度喇叭和握把。需要喇叭WAV及两条路径。倍率范围为0–1。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedEffect:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix"
+msgid "Play Synchronized Mix"
+msgstr "播放同步混合"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix"
+msgid "Schedule a mix and its speaker cue on the same timeline. Requires synchronized audio.\nPriority arbitrates the shared start. Grip layers keep their own priorities after submission.\nA muted or zero-level speaker uses ordinary grip-only playback. A missing track is invalid."
+msgstr "在同一时间轴调度混合与喇叭提示，需要同步音频。按优先级仲裁共同启动，提交后各握把图层保留自己的优先级。喇叭静音或电平为0时仅播放握把。缺少轨道无效。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:Mix"
+msgid "Mix"
+msgstr "混合"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlaySynchronizedMix:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect"
+msgid "Play Trigger Effect"
+msgstr "播放扳机效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect"
+msgid "Play the saved target and response on the selected controller. Both triggers start together for a pair.\n@param StrengthScale Multiply both levels by 0–1. Zero skips playback.\n@param DurationOverride Leave at zero for the asset duration or choose up to 60 seconds."
+msgstr "在所选控制器上播放已保存的目标和响应。成对时两侧扳机同时启动。\n@param StrengthScale 两侧强度乘以0–1。0跳过播放。\n@param DurationOverride 0使用资产时长，最长60秒。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:DurationOverride"
+msgid "Duration Override"
+msgstr "覆盖时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerEffect:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset"
+msgid "Play Trigger Preset"
+msgstr "播放扳机预设"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset"
+msgid "Apply a preset to L2, R2 or both triggers on the selected controller.\n@param Duration Time in seconds above 0 through 60. Repeat to refresh the timer.\n@param StrengthScale Multiply strength by 0–1. Zero skips playback. Positive values use at least level 1."
+msgstr "将预设应用于所选控制器的L2、R2或双侧扳机。\n@param Duration 大于0且不超过60秒。重复调用刷新计时器。\n@param StrengthScale 倍率0–1。0跳过播放，正值至少为1级。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPreset:Target"
+msgid "Triggers"
+msgstr "扳机"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair"
+msgid "Play Trigger Preset Pair"
+msgstr "播放成对扳机预设"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair"
+msgid "Set a different preset on each trigger in one submission. Duration is in seconds up to 60."
+msgstr "一次为两侧扳机设置不同预设。时长最长60秒。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:LeftPreset"
+msgid "Left Preset"
+msgstr "左侧预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:RightPreset"
+msgid "Right Preset"
+msgstr "右侧预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:PlayTriggerPresetPair:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:Recenter"
+msgid "Recenter"
+msgstr "重新居中"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:Recenter"
+msgid "Restart stationary gyro bias calibration and reset accumulated orientation. Hold the pad still."
+msgstr "重新校准陀螺仪静态偏差并重置累计姿态。请保持控制器静止。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:Recenter:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:Recenter:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResetOrientation"
+msgid "Reset Orientation"
+msgstr "重置姿态"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:ResetOrientation"
+msgid "Reset the accumulated controller orientation to identity without clearing learned gyro bias."
+msgstr "将控制器累计姿态重置为单位旋转，保留已学习的陀螺仪偏差。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResetOrientation:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResetOrientation:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResumeFeedback"
+msgid "Resume Feedback"
+msgstr "继续播放反馈"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:ResumeFeedback"
+msgid "Reacquire the required outputs at the paused frame. A busy route leaves the play paused."
+msgstr "在暂停帧重新获取所需输出。路径被占用时保持暂停。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResumeFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResumeFeedback:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:ResumeFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SeekFeedback"
+msgid "Seek Feedback"
+msgstr "跳转反馈播放位置"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:SeekFeedback"
+msgid "Move all outputs to the same absolute time. A paused play stays paused."
+msgstr "所有输出跳转至同一绝对时间。暂停状态保持不变。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SeekFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SeekFeedback:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SeekFeedback:PositionSeconds"
+msgid "Position Seconds"
+msgstr "位置（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SeekFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SelectDevice"
+msgid "Select Device"
+msgstr "选择设备"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SelectDevice:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SelectDevice:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale"
+msgid "Set Haptic Mix Speaker Scale"
+msgstr "设置触觉混合喇叭倍率"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale"
+msgid "Scale the saved speaker volume by 0–1 on this playback. Zero mutes without stopping the playhead."
+msgstr "本次播放按0–1缩放已保存的喇叭音量。0静音但不停止播放头。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale:FadeSeconds"
+msgid "Fade Seconds"
+msgstr "渐变时间（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetHapticMixSpeakerScale:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar"
+msgid "Set Light Bar"
+msgstr "设置光条"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:Color"
+msgid "Color"
+msgstr "颜色"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetLightBar:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetMotionFilters"
+msgid "Set Motion Filters"
+msgstr "设置动态滤波器"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:SetMotionFilters"
+msgid "Configure optional gravity tilt correction (default off) and angular velocity deadband (default on)."
+msgstr "设置重力倾斜校正（默认关）和角速度死区（默认开）。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetMotionFilters:bEnableGyroDeadband"
+msgid "Enable Gyro Deadband"
+msgstr "启用陀螺仪死区"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetMotionFilters:bEnableTiltCorrection"
+msgid "Enable Tilt Correction"
+msgstr "启用倾斜校正"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetMotionFilters:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetMotionFilters:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect"
+msgid "Set Trigger Effect"
+msgstr "设置扳机效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffect:Trigger"
+msgid "Trigger"
+msgstr "扳机"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects"
+msgid "Set Trigger Effects"
+msgstr "设置双侧扳机效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects"
+msgid "Atomically apply independent L2 and R2 trigger effects in a single report when supported."
+msgstr "支持时在同一报告中同时应用独立的L2和R2扳机效果。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:LeftEffect"
+msgid "Left Effect"
+msgstr "左侧效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:SetTriggerEffects:RightEffect"
+msgid "Right Effect"
+msgstr "右侧效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopEffects"
+msgid "Stop Effects"
+msgstr "停止效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopEffects:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopEffects:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopEffects:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopFeedback"
+msgid "Stop Feedback"
+msgstr "停止反馈"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopFeedback"
+msgid "Release this play's triggers immediately and fade its remaining audio over 0–5 seconds."
+msgstr "立即释放本次播放的扳机，剩余音频在0–5秒内淡出。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopFeedback:FadeOutSeconds"
+msgid "Fade Out Seconds"
+msgstr "淡出（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopFeedback:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopFeedback:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopFeedback:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripHaptics"
+msgid "Stop Grip Haptics"
+msgstr "停止握把触觉"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopGripHaptics"
+msgid "Stop this owner's grip waveform and all their layers, leaving other owners, triggers, light and speaker alone."
+msgstr "停止此所有者的握把波形和所有图层，不影响其他所有者、扳机、灯光或喇叭。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripHaptics:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripHaptics:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripLayer"
+msgid "Stop Grip Layer"
+msgstr "停止握把图层"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopGripLayer"
+msgid "Fade and release just this layer. Pass zero for an immediate stop."
+msgstr "仅淡出并释放此图层。0为立即停止。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripLayer:FadeOutSeconds"
+msgid "Fade Out Seconds"
+msgstr "淡出（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripLayer:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripLayer:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopGripLayer:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopHapticMix"
+msgid "Stop Haptic Mix"
+msgstr "停止触觉混合"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopHapticMix"
+msgid "Fade out only this playback instance, including its synchronized speaker. Zero stops immediately."
+msgstr "仅淡出本次播放及其同步喇叭。0为立即停止。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopHapticMix:FadeOutSeconds"
+msgid "Fade Out Seconds"
+msgstr "淡出（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopHapticMix:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopHapticMix:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopHapticMix:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopSynchronizedEffect"
+msgid "Stop Synchronized Effect"
+msgstr "停止同步效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopSynchronizedEffect"
+msgid "Stop this owner's current speaker and grip slots on the selected controller. Leaves light and triggers alone."
+msgstr "在所选控制器上停止此所有者的喇叭和握把输出。灯光和扳机保持不变。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopSynchronizedEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopSynchronizedEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopTriggerEffect"
+msgid "Stop Trigger Effect"
+msgstr "停止扳机效果"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:StopTriggerEffect"
+msgid "Release only this owner's targeted triggers. Safe to call again after expiration or takeover."
+msgstr "只释放此所有者的目标扳机。到期或被接管后可再次调用。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopTriggerEffect:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopTriggerEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:StopTriggerEffect:Target"
+msgid "Triggers"
+msgstr "扳机"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer"
+msgid "Update Grip Layer"
+msgstr "更新握把图层"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer"
+msgid "Change a layer's strength scale and pan offset without restarting it. Fade time is 0–5 seconds."
+msgstr "无需重新播放即可更改图层强度倍率和声像偏移。渐变时间为0–5秒。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:FadeSeconds"
+msgid "Fade Seconds"
+msgstr "渐变时间（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:Layer"
+msgid "Layer"
+msgstr "图层"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateGripLayer:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix"
+msgid "Update Haptic Mix"
+msgstr "更新触觉混合"
+
+msgctxt "UObjectToolTips,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix"
+msgid "Set grip scale and pan relative to the saved mix on surviving layers. Leaves the speaker unchanged."
+msgstr "相对已保存混合设置剩余图层的握把倍率和声像。喇叭保持不变。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:FadeSeconds"
+msgid "Fade Seconds"
+msgstr "渐变时间（秒）"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:Owner"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:Playback"
+msgid "Playback"
+msgstr "播放"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadLocalPlayerSubsystem:UpdateHapticMix:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers"
+msgid "Sony Gamepad Triggers"
+msgstr "Sony控制器扳机"
+
+msgctxt "UObjectToolTips,SonyGamepadTriggers"
+msgid "Resolve a built-in response without a connected pad."
+msgstr "无需连接控制器即可解析内置响应。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers:MakeTriggerPreset"
+msgid "Make Trigger Preset"
+msgstr "创建扳机预设"
+
+msgctxt "UObjectToolTips,SonyGamepadTriggers:MakeTriggerPreset"
+msgid "Build a raw effect for Set Trigger Effect(s). A zero scale returns Off."
+msgstr "为设置扳机效果生成原始效果。倍率为0时返回关。"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers:MakeTriggerPreset:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers:MakeTriggerPreset:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers:MakeTriggerPreset:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyGamepadTriggers:MakeTriggerPreset:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities"
+msgid "Sony Pad Capabilities"
+msgstr "Sony控制器支持的功能"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bAccelerometer"
+msgid "Accelerometer"
+msgstr "加速度计"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bAdaptiveTriggers"
+msgid "Adaptive Triggers"
+msgstr "自适应扳机"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bDeviceStatus"
+msgid "Device Status"
+msgstr "设备状态"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bGyroscope"
+msgid "Gyroscope"
+msgstr "陀螺仪"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bLightBar"
+msgid "Light Bar"
+msgstr "光条"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bSelected"
+msgid "Selected"
+msgstr "已选中"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bSpeaker"
+msgid "Speaker"
+msgstr "喇叭"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bSynchronizedAudio"
+msgid "Synchronized Audio"
+msgstr "同步音频"
+
+msgctxt "UObjectToolTips,SonyPadCapabilities:bSynchronizedAudio"
+msgid "Both tracks can share a single controller playback clock."
+msgstr "两条轨道可共用同一控制器播放时钟。"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bTouchClick"
+msgid "Touch pad button"
+msgstr "触摸板键"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bTriggerState"
+msgid "Trigger State"
+msgstr "扳机状态"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:bWaveformHaptics"
+msgid "Waveform Haptics"
+msgstr "波形触觉"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:GameInputVersion"
+msgid "Game Input Version"
+msgstr "GameInput版本"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:Handle"
+msgid "Handle"
+msgstr "句柄"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:Model"
+msgid "Model"
+msgstr "型号"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:TouchContacts"
+msgid "Touch Contacts"
+msgstr "触点数"
+
+msgctxt "UObjectDisplayNames,SonyPadCapabilities:TouchPadResolution"
+msgid "Touch Pad Resolution"
+msgstr "触摸板分辨率"
+
+msgctxt "UObjectDisplayNames,SonyPadCueMix"
+msgid "Sony Pad Cue Mix"
+msgstr "Sony控制器提示混合"
+
+msgctxt "UObjectToolTips,SonyPadCueMix"
+msgid "Saved trigger routing. These switches never mute grip or speaker audio."
+msgstr "已保存的扳机路由。这些开关不会静音握把或喇叭。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueMix:bMute"
+msgid "Mute"
+msgstr "静音"
+
+msgctxt "UObjectToolTips,SonyPadCueMix:bMute"
+msgid "Suppress this response, even if soloed."
+msgstr "即使独奏也禁止此响应。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueMix:bSolo"
+msgid "Solo"
+msgstr "独奏"
+
+msgctxt "UObjectToolTips,SonyPadCueMix:bSolo"
+msgid "If any cue is soloed, only soloed cues can drive the triggers."
+msgstr "存在独奏提示时，仅独奏提示可驱动扳机。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueStyle"
+msgid "Sony Pad Cue Style"
+msgstr "Sony控制器提示样式"
+
+msgctxt "UObjectToolTips,SonyPadCueStyle"
+msgid "Editor presentation for a single cue, including a response shared by both triggers."
+msgstr "单个提示在编辑器中的外观，包括两侧扳机共用的响应。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueStyle:bLocked"
+msgid "Locked"
+msgstr "已锁定"
+
+msgctxt "UObjectToolTips,SonyPadCueStyle:bLocked"
+msgid "Protect the cue in the tester while allowing playback and copying."
+msgstr "保护测试器中的提示，仍可播放和复制。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueStyle:Color"
+msgid "Color"
+msgstr "颜色"
+
+msgctxt "UObjectToolTips,SonyPadCueStyle:Color"
+msgid "Automatic uses the L2 and R2 track colors."
+msgstr "自动模式使用L2和R2轨道颜色。"
+
+msgctxt "UObjectDisplayNames,SonyPadCueStyle:Name"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "UObjectToolTips,SonyPadCueStyle:Name"
+msgid "Empty names use the Trigger Effect name in the tester."
+msgstr "名称为空时测试器使用扳机效果名称。"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus"
+msgid "Sony Pad Device Status"
+msgstr "Sony控制器设备状态"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:BatteryPercent"
+msgid "Battery Percent"
+msgstr "电池电量百分比"
+
+msgctxt "UObjectToolTips,SonyPadDeviceStatus:BatteryPercent"
+msgid "Approximate battery charge percentage (0-100), or -1 when unavailable."
+msgstr "电池电量估计值（0–100%），不可用时为−1。"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:BatteryState"
+msgid "Battery State"
+msgstr "电池状态"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:bMicMuted"
+msgid "Mic Muted"
+msgstr "麦克风已静音"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:bValid"
+msgid "Valid"
+msgstr "有效"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:HeadsetState"
+msgid "Headset State"
+msgstr "耳机组状态"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:LeftTriggerState"
+msgid "Left Trigger State"
+msgstr "左扳机状态"
+
+msgctxt "UObjectDisplayNames,SonyPadDeviceStatus:RightTriggerState"
+msgid "Right Trigger State"
+msgstr "右扳机状态"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback"
+msgid "Sony Feedback"
+msgstr "Sony反馈"
+
+msgctxt "UObjectToolTips,SonyPadFeedback"
+msgid "Combines existing Trigger Effect and Haptic Effect or Haptic Mix assets without copying their WAVs."
+msgstr "组合现有扳机效果和触觉效果或触觉混合，不复制WAV。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback:GetFeedbackDuration"
+msgid "Get Feedback Duration"
+msgstr "获取反馈时长"
+
+msgctxt "UObjectToolTips,SonyPadFeedback:GetFeedbackDuration"
+msgid "Seconds until the last active cue ends. Returns -1 for an endless loop and zero for invalid or silent assets."
+msgstr "最后一个活动提示结束的秒数。无限循环返回−1，无效或静音资产返回0。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback:GetFeedbackDuration:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback:IsFeedbackValid"
+msgid "Is Feedback Valid"
+msgstr "反馈是否有效"
+
+msgctxt "UObjectToolTips,SonyPadFeedback:IsFeedbackValid"
+msgid "Validate source references and levels offline. Use Check Feedback to also check the selected device."
+msgstr "离线验证源引用和电平。使用“检查反馈”可同时检查所选设备。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback:IsFeedbackValid:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedback:Settings"
+msgid "Settings"
+msgstr "设置"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackHandle"
+msgid "Sony Pad Feedback Handle"
+msgstr "Sony控制器反馈句柄"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackHandle"
+msgid "One coordinated feedback launch. Keep the whole handle to stop the trigger and audio together."
+msgstr "一次联动反馈。保留完整句柄以同时停止扳机和音频。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackHandle:Audio"
+msgid "Audio"
+msgstr "音频"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackHandle:Audio"
+msgid "Use with the existing haptic mix controls to adjust just the audio."
+msgstr "配合现有触觉混合控件，仅调整音频。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackHandle:Id"
+msgid "Id"
+msgstr "ID"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings"
+msgid "Sony Pad Feedback Settings"
+msgstr "Sony控制器反馈设置"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings"
+msgid "A trigger sequence plus one source of grip and controller speaker audio."
+msgstr "扳机序列和一个供握把及控制器喇叭使用的音频源。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:AudioDelaySeconds"
+msgid "Audio Delay Seconds"
+msgstr "音频延迟（秒）"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:AudioDelaySeconds"
+msgid "Delay the whole audio source, preserving all relative mix timings."
+msgstr "延迟整个音频源并保持混合的相对时序。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:bLoopEffect"
+msgid "Loop Effect"
+msgstr "循环效果"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:bLoopEffect"
+msgid "Repeat the single effect's audio using its WAV loops where present. Mixes use their own loop switches."
+msgstr "重复单个效果的音频，有WAV循环时使用其区间。混合使用自己的循环开关。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:FirstCueMix"
+msgid "First Cue Mix"
+msgstr "首个提示混合"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:FirstCueScale"
+msgid "First Cue Scale"
+msgstr "首个提示倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:FirstCueStyle"
+msgid "First Cue Style"
+msgstr "首个提示样式"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:GripScale"
+msgid "Grip Scale"
+msgstr "握把倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:HapticEffect"
+msgid "Haptic Effect"
+msgstr "触觉效果"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:HapticEffect"
+msgid "Play one grip effect, including its optional speaker WAV. Leave Haptic Mix empty."
+msgstr "播放一个含可选喇叭WAV的握把效果。将触觉混合留空。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:HapticMix"
+msgid "Haptic Mix"
+msgstr "触觉混合"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:HapticMix"
+msgid "Play the saved timeline instead of a single effect. Leave Haptic Effect empty."
+msgstr "播放已保存的时间轴。请将触觉效果留空。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:PanOffset"
+msgid "Pan Offset"
+msgstr "声像偏移"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:SpeakerScale"
+msgid "Speaker Scale"
+msgstr "喇叭倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:TriggerCues"
+msgid "Trigger Cues"
+msgstr "扳机提示"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:TriggerCues"
+msgid "Additional absolute cues. L2 and R2 can run together. Cues on the same side must not overlap."
+msgstr "其他提示使用绝对时间。L2和R2可同时运行，同侧提示不能重叠。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:TriggerDelaySeconds"
+msgid "Trigger Delay Seconds"
+msgstr "扳机延迟（秒）"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:TriggerDurationSeconds"
+msgid "Trigger Duration Seconds"
+msgstr "扳机时长（秒）"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:TriggerDurationSeconds"
+msgid "Zero uses the first trigger effect's duration."
+msgstr "0使用首个扳机效果的时长。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:TriggerEffect"
+msgid "Trigger Effect"
+msgstr "扳机效果"
+
+msgctxt "UObjectToolTips,SonyPadFeedbackSettings:TriggerEffect"
+msgid "First trigger cue. By default it starts at launch with the duration saved in the effect."
+msgstr "首个扳机提示。默认随播放启动，使用效果中保存的时长。"
+
+msgctxt "UObjectDisplayNames,SonyPadFeedbackSettings:TriggerScale"
+msgid "Trigger Scale"
+msgstr "扳机倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadGripLayerHandle"
+msgid "Sony Pad Grip Layer Handle"
+msgstr "Sony控制器握把图层句柄"
+
+msgctxt "UObjectToolTips,SonyPadGripLayerHandle"
+msgid "Identifies one mixed grip effect. A stopped or stolen layer cannot control its replacement."
+msgstr "标识混合中的单个握把效果。停止或被抢占的图层无法控制替代图层。"
+
+msgctxt "UObjectDisplayNames,SonyPadGripLayerHandle:Id"
+msgid "Id"
+msgstr "ID"
+
+msgctxt "UObjectDisplayNames,SonyPadHandle"
+msgid "Sony Pad Handle"
+msgstr "Sony控制器句柄"
+
+msgctxt "UObjectToolTips,SonyPadHandle"
+msgid "Valid only for the current device connection and user assignment."
+msgstr "仅对当前设备连接和用户分配有效。"
+
+msgctxt "UObjectDisplayNames,SonyPadHandle:DeviceId"
+msgid "Device Id"
+msgstr "设备ID"
+
+msgctxt "UObjectDisplayNames,SonyPadHandle:Generation"
+msgid "Generation"
+msgstr "代次"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect"
+msgid "Sony Haptic Effect"
+msgstr "Sony触觉效果"
+
+msgctxt "UObjectToolTips,SonyPadHapticEffect"
+msgid "A reusable DualSense grip effect with an optional synchronized controller speaker track."
+msgstr "可重复使用的DualSense握把效果，可选配同步的控制器喇叭轨道。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateGripEffect"
+msgid "Generate Grip Effect"
+msgstr "生成握把效果"
+
+msgctxt "UObjectToolTips,SonyPadHapticEffect:GenerateGripEffect"
+msgid "Generate the asset's 48 kHz interleaved L/R samples without a connected controller."
+msgstr "无需连接控制器即可生成资产的48 kHz左右交错采样。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateGripEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateGripEffect:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateSpeakerCue"
+msgid "Generate Speaker Cue"
+msgstr "生成喇叭提示"
+
+msgctxt "UObjectToolTips,SonyPadHapticEffect:GenerateSpeakerCue"
+msgid "Render the optional speaker track as mono 48 kHz floats at the authored volume."
+msgstr "以设定音量将可选喇叭轨道渲染为48 kHz单声道浮点采样。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateSpeakerCue:MonoSamples"
+msgid "Mono Samples"
+msgstr "单声道采样"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:GenerateSpeakerCue:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticEffect:Settings"
+msgid "Settings"
+msgstr "设置"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMix"
+msgid "Sony Haptic Mix"
+msgstr "Sony触觉混合"
+
+msgctxt "UObjectToolTips,SonyPadHapticMix"
+msgid "Reusable grip layers and an optional synchronized speaker cue. Author in Sony Gamepad Tester > Live Mixer."
+msgstr "可复用的握把图层和可选同步喇叭提示。在Sony控制器测试器的实时混合器中制作。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMix:Layers"
+msgid "Layers"
+msgstr "图层"
+
+msgctxt "UObjectToolTips,SonyPadHapticMix:Layers"
+msgid "Rows share a clock and start at their authored delays. A solo excludes non-solo rows and mute always wins."
+msgstr "各行共用时钟，按设定延迟启动。独奏排除其他行，静音始终优先。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMix:Speaker"
+msgid "Speaker"
+msgstr "喇叭"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixHandle"
+msgid "Sony Pad Haptic Mix Handle"
+msgstr "Sony控制器触觉混合句柄"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixHandle"
+msgid "One play of a Sony Haptic Mix. Layer indices match the asset, including inactive rows."
+msgstr "一次Sony触觉混合播放。图层索引与资产一致，包含非活动行。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixHandle:Layers"
+msgid "Layers"
+msgstr "图层"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixHandle:Layers"
+msgid "Use with individual grip layer nodes. Muted, solo-excluded or zero-strength rows have empty handles."
+msgstr "与单个握把图层节点配合使用。静音、独奏排除或零强度行的句柄为空。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixHandle:SpeakerId"
+msgid "Speaker Id"
+msgstr "喇叭ID"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixHandle:SpeakerId"
+msgid "Only the matching playback may stop or change the current speaker voice."
+msgstr "仅匹配的播放实例可停止或更改当前喇叭声音。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer"
+msgid "Sony Pad Haptic Mix Layer"
+msgstr "Sony控制器触觉混合图层"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixLayer"
+msgid "One saved row of the Live Mixer. Only the grip source participates in playback."
+msgstr "实时混合器中已保存的一行。仅播放握把源。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:bLocked"
+msgid "Locked"
+msgstr "已锁定"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixLayer:bLocked"
+msgid "Protect this grip from Live Mixer edits. Playback and copying remain available."
+msgstr "防止在实时混合器中编辑此握把。仍可播放和复制。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:bLoop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:bMute"
+msgid "Mute"
+msgstr "静音"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:bSolo"
+msgid "Solo"
+msgstr "独奏"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:Grip"
+msgid "Grip"
+msgstr "握把"
+
+msgctxt "UObjectToolTips,SonyPadHapticMixLayer:Grip"
+msgid "Preset, pulse or embedded grip WAV, with the mixer's absolute strength and pan."
+msgstr "预设、脉冲或内置握把WAV，使用混合器设定的绝对强度和声像。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:LayerColor"
+msgid "Layer Color"
+msgstr "图层颜色"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:Name"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticMixLayer:Timing"
+msgid "Timing"
+msgstr "时序"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings"
+msgid "Sony Pad Haptic Settings"
+msgstr "Sony控制器触觉设置"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings"
+msgid "Parameters shared by the tester and gameplay. Only the active source contributes to the waveform."
+msgstr "测试器和游戏共用参数。仅活动源影响波形。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Decay"
+msgid "Decay"
+msgstr "衰减"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:Decay"
+msgid "0 sustains the tone, 1 fades it rapidly. Both ends always taper to zero."
+msgstr "0保持音调，1快速衰减，两端总是渐变至零。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Duration"
+msgid "Duration (s)"
+msgstr "时长（秒）"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:FrequencyHz"
+msgid "Frequency (Hz)"
+msgstr "频率 (Hz)"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:GripFileName"
+msgid "Grip File Name"
+msgstr "握把文件名"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:GripFileName"
+msgid "Use Grip Haptics in the Sony Gamepad Tester to import or replace the waveform."
+msgstr "在Sony控制器测试器的握把触觉中导入或替换波形。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:GripLoop"
+msgid "Grip Loop"
+msgstr "握把循环"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:GripLoop"
+msgid "Used by looping grip layers. A one-shot always includes the entire clip."
+msgstr "用于循环握把图层。单次播放始终包含完整片段。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:GripSamples"
+msgid "Grip Samples"
+msgstr "握把采样"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:GripSamples"
+msgid "Cook the converted 48 kHz samples. Keep large arrays out of Details and Blueprint pins."
+msgstr "烘焙转换后的48 kHz采样。大型数组不显示在细节或蓝图引脚中。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:Pan"
+msgid "-1 for left only, 0 for both grips, +1 for right only."
+msgstr "−1仅左侧，0为双侧，+1仅右侧。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Seed"
+msgid "Seed"
+msgstr "种子"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:Seed"
+msgid "Vary the noise or raindrops while keeping the result repeatable."
+msgstr "改变噪声或雨滴，同时保持结果可复现。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Source"
+msgid "Source"
+msgstr "源"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:SpeakerFileName"
+msgid "Speaker File Name"
+msgstr "喇叭文件名"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:SpeakerFileName"
+msgid "Optional mono track for Play Synchronized Effect. Import it in the Sony Gamepad Tester."
+msgstr "供“播放同步效果”使用的可选单声道轨道。在Sony控制器测试器中导入。"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:SpeakerLoop"
+msgid "Speaker Loop"
+msgstr "喇叭循环"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:SpeakerSamples"
+msgid "Speaker Samples"
+msgstr "喇叭采样"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:SpeakerVolume"
+msgid "Speaker Volume"
+msgstr "喇叭音量"
+
+msgctxt "UObjectDisplayNames,SonyPadHapticSettings:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectToolTips,SonyPadHapticSettings:Strength"
+msgid "Peak level multiplier. Zero produces silence."
+msgstr "峰值倍率。0为静音。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker"
+msgid "Sony Pad Mix Speaker"
+msgstr "Sony控制器混合喇叭"
+
+msgctxt "UObjectToolTips,SonyPadMixSpeaker"
+msgid "A single optional controller-speaker track shared by the whole mix."
+msgstr "整个混合共用的一条可选控制器喇叭轨道。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:bLoop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:bMute"
+msgid "Mute"
+msgstr "静音"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:FileName"
+msgid "File Name"
+msgstr "文件名"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:Samples"
+msgid "Samples"
+msgstr "采样"
+
+msgctxt "UObjectToolTips,SonyPadMixSpeaker:Samples"
+msgid "Converted mono 48 kHz PCM. The original WAV is only needed at import."
+msgstr "转换后的48 kHz单声道PCM。仅导入时需要原始WAV。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:Timing"
+msgid "Timing"
+msgstr "时序"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:Volume"
+msgid "Volume"
+msgstr "音量"
+
+msgctxt "UObjectDisplayNames,SonyPadMixSpeaker:WaveLoop"
+msgid "Wave Loop"
+msgstr "波形循环"
+
+msgctxt "UObjectToolTips,SonyPadMixSpeaker:WaveLoop"
+msgid "Embedded WAV loop points, used only while Loop is enabled."
+msgstr "WAV内置循环点，仅启用循环时使用。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixTiming"
+msgid "Sony Pad Mix Timing"
+msgstr "Sony控制器混合时序"
+
+msgctxt "UObjectToolTips,SonyPadMixTiming"
+msgid "Timing of one grip layer or the shared speaker cue, relative to this mix's start."
+msgstr "相对于混合起点的握把图层或共用喇叭提示时序。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixTiming:DurationSeconds"
+msgid "Duration Seconds"
+msgstr "时长（秒）"
+
+msgctxt "UObjectToolTips,SonyPadMixTiming:DurationSeconds"
+msgid "Maximum playing time after the delay. Zero plays the whole clip or loops until stopped."
+msgstr "延迟后的最长播放时间。0播放整个片段或循环至停止。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixTiming:FadeInSeconds"
+msgid "Fade in Seconds"
+msgstr "淡入（秒）"
+
+msgctxt "UObjectToolTips,SonyPadMixTiming:FadeInSeconds"
+msgid "Fade from silence at the start of playback, once per launch."
+msgstr "每次启动时从静音淡入一次。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixTiming:FadeOutSeconds"
+msgid "Fade Out Seconds"
+msgstr "淡出（秒）"
+
+msgctxt "UObjectToolTips,SonyPadMixTiming:FadeOutSeconds"
+msgid "Fade to silence at the end of the clip or timed loop."
+msgstr "在片段或定时循环末尾淡出至静音。"
+
+msgctxt "UObjectDisplayNames,SonyPadMixTiming:StartDelaySeconds"
+msgid "Start Delay Seconds"
+msgstr "启动延迟（秒）"
+
+msgctxt "UObjectToolTips,SonyPadMixTiming:StartDelaySeconds"
+msgid "Silence before the first sample. Applied once, even for loops."
+msgstr "首个采样前的静音。即使循环也仅应用一次。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue"
+msgid "Sony Pad Trigger Cue"
+msgstr "Sony控制器扳机提示"
+
+msgctxt "UObjectToolTips,SonyPadTriggerCue"
+msgid "One additional response on the shared feedback timeline. Times are absolute, in seconds."
+msgstr "共享反馈时间轴上的附加响应。时间为以秒计的绝对值。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:DurationSeconds"
+msgid "Duration Seconds"
+msgstr "时长（秒）"
+
+msgctxt "UObjectToolTips,SonyPadTriggerCue:DurationSeconds"
+msgid "Zero uses the referenced effect's duration."
+msgstr "0使用引用效果的时长。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:Mix"
+msgid "Mix"
+msgstr "混合"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:StartSeconds"
+msgid "Start Seconds"
+msgstr "起点（秒）"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:Style"
+msgid "Style"
+msgstr "样式"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerCue:TriggerEffect"
+msgid "Trigger Effect"
+msgstr "扳机效果"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect"
+msgid "Sony Pad Trigger Effect"
+msgstr "Sony控制器扳机效果"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect:EndPosition"
+msgid "End Position"
+msgstr "结束位置"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect:Frequency"
+msgid "Frequency"
+msgstr "频率"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect:Mode"
+msgid "Mode"
+msgstr "模式"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect:Position"
+msgid "Position"
+msgstr "位置"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffect:Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset"
+msgid "Sony Trigger Effect"
+msgstr "Sony扳机效果"
+
+msgctxt "UObjectToolTips,SonyPadTriggerEffectAsset"
+msgid "Reusable DualSense adaptive trigger settings. Play with Play Trigger Effect on the local player subsystem."
+msgstr "可复用的DualSense自适应扳机设置。用本地玩家子系统的“播放扳机效果”播放。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:ResolveTriggerEffect"
+msgid "Resolve Trigger Effect"
+msgstr "解析扳机效果"
+
+msgctxt "UObjectToolTips,SonyPadTriggerEffectAsset:ResolveTriggerEffect"
+msgid "Inspect the raw responses offline. Unused sides resolve to Off."
+msgstr "离线查看原始响应。未使用的一侧为关。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:ResolveTriggerEffect:Left"
+msgid "Left"
+msgstr "左"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:ResolveTriggerEffect:ReturnValue"
+msgid "Return Value"
+msgstr "返回值"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:ResolveTriggerEffect:Right"
+msgid "Right"
+msgstr "右"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:ResolveTriggerEffect:StrengthScale"
+msgid "Strength Scale"
+msgstr "强度倍率"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerEffectAsset:Settings"
+msgid "Settings"
+msgstr "设置"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerProfile"
+msgid "Sony Pad Trigger Profile"
+msgstr "Sony控制器扳机配置"
+
+msgctxt "UObjectToolTips,SonyPadTriggerProfile"
+msgid "Only the chosen source contributes to the trigger response."
+msgstr "仅所选源影响扳机响应。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerProfile:bUsePreset"
+msgid "Use Preset"
+msgstr "使用预设"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerProfile:Custom"
+msgid "Custom"
+msgstr "自定义"
+
+msgctxt "UObjectToolTips,SonyPadTriggerProfile:Custom"
+msgid "Strength 1–8. Weapon needs 2 <= Position < End Position <= 8. Vibration needs Frequency 1–255."
+msgstr "强度1–8。武器要求2 ≤ 位置 < 结束位置 ≤ 8。震动频率为1–255。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerProfile:Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings"
+msgid "Sony Pad Trigger Settings"
+msgstr "Sony控制器扳机设置"
+
+msgctxt "UObjectToolTips,SonyPadTriggerSettings"
+msgid "A timed response on one trigger, a mirrored pair or two independent responses applied together."
+msgstr "按指定时长在单侧施加响应，或在双侧同时施加相同或独立响应。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings:bSeparateRight"
+msgid "Separate Right"
+msgstr "单独设置右侧"
+
+msgctxt "UObjectToolTips,SonyPadTriggerSettings:bSeparateRight"
+msgid "When enabled, Effect controls L2 and Right Effect controls R2."
+msgstr "启用时，效果控制L2，右侧效果控制R2。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings:Duration"
+msgid "Duration"
+msgstr "时长"
+
+msgctxt "UObjectToolTips,SonyPadTriggerSettings:Duration"
+msgid "Replaying the same response refreshes the timer."
+msgstr "重放相同响应会刷新计时器。"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings:Effect"
+msgid "Effect"
+msgstr "效果"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings:RightEffect"
+msgid "Right Effect"
+msgstr "右侧效果"
+
+msgctxt "UObjectDisplayNames,SonyPadTriggerSettings:Target"
+msgid "Target"
+msgstr "目标"
+
+msgctxt "UObjectDisplayNames,SonyPadWaveLoop"
+msgid "Sony Pad Wave Loop"
+msgstr "Sony控制器波形循环"
+
+msgctxt "UObjectToolTips,SonyPadWaveLoop"
+msgid "Optional forward WAV loop in the converted 48 kHz clip. Both fields are zero when absent."
+msgstr "转换为48 kHz后的可选正向WAV循环。无循环时两个字段均为0。"
+
+msgctxt "UObjectDisplayNames,SonyPadWaveLoop:EndFrame"
+msgid "End Frame"
+msgstr "结束帧"
+
+msgctxt "UObjectToolTips,SonyPadWaveLoop:EndFrame"
+msgid "First frame outside the loop."
+msgstr "循环区间后的第一帧。"
+
+msgctxt "UObjectDisplayNames,SonyPadWaveLoop:StartFrame"
+msgid "Start Frame"
+msgstr "起始帧"
+
+msgctxt "SonyGamepad,BadFeedbackTrigger"
+msgid "Choose a valid Sony Trigger Effect."
+msgstr "请选择有效的Sony扳机效果。"
+
+msgctxt "SonyGamepad,BadFeedbackSource"
+msgid "Choose exactly one Sony Haptic Effect or Sony Haptic Mix."
+msgstr "请选择一个Sony触觉效果或一个Sony触觉混合。"
+
+msgctxt "SonyGamepad,BadFeedbackTiming"
+msgid "Check trigger cue assets, strength (0–1), delays and durations (0–60 s). Cues on the same trigger cannot overlap."
+msgstr "检查扳机提示资产、强度（0–1）、延迟和时长（0–60秒）。同一扳机的提示不能重叠。"
+
+msgctxt "SonyGamepad,BadFeedbackLevels"
+msgid "Validate the haptic source and check all scales (0–1) and pan offset (−1 to +1)."
+msgstr "验证触觉源并检查所有倍率（0–1）和声像偏移（−1至+1）。"
+
+msgctxt "SonyGamepad,InvalidHapticSettings"
+msgid "Check the grip source, strength, pan, loop points and speaker volume. Import WAV tracks in the Sony Gamepad Tester (60 s maximum)."
+msgstr "检查握把源、强度、声像、循环点和喇叭音量。在Sony控制器测试器中导入WAV轨道（最长60秒）。"
+
+msgctxt "SonyGamepad,BadMixSpeaker"
+msgid "Check speaker volume, timing and WAV data in Live Mixer."
+msgstr "请检查实时混合器中的喇叭音量、时序和WAV数据。"
+
+msgctxt "SonyGamepad,MixLayerCount"
+msgid "A Sony Haptic Mix needs one to eight grip layers."
+msgstr "Sony触觉混合需要1至8个握把图层。"
+
+msgctxt "SonyGamepad,BadMixLayer"
+msgid "Layer {0} has invalid grip settings. Check its source, timing, strength and pan."
+msgstr "图层{0}的握把设置无效。检查源、时序、强度和声像。"
+
+msgctxt "SonyPadInspector,LightBarReset"
+msgid "Light bar reset."
+msgstr "光条已重置。"
+
+msgctxt "SonyPadInspector,TriggerReset"
+msgid "Trigger reset."
+msgstr "扳机已重置。"
+
+msgctxt "SonyPadInspector,GripHapticsStopped"
+msgid "Grip haptics stopped."
+msgstr "握把触觉已停止。"
+
+msgctxt "SonyPadInspector,RumbleStopped"
+msgid "Rumble stopped."
+msgstr "马达震动已停止。"
+
+msgctxt "SonyPadInspector,SpeakerTestStopped"
+msgid "Speaker test stopped."
+msgstr "喇叭测试已停止。"
+
+msgctxt "SonyPadInspector,RumbleStoppedBecauseTheControllerOutput"
+msgid "Rumble stopped because the controller output is unavailable."
+msgstr "控制器输出不可用，已停止马达震动。"
+
+msgctxt "SonyPadInspector,SpeakerTestFailedCheckTheAudio"
+msgid "Speaker test failed. Check the audio route and HID connection."
+msgstr "喇叭测试失败。请检查音频路径和HID连接。"
+
+msgctxt "SonyPadInspector,SpeakerRouteUnavailableTestStopped"
+msgid "Speaker route unavailable. Test stopped."
+msgstr "喇叭路径不可用。测试已停止。"
+
+msgctxt "SonyPadInspector,SpeakerTestFinished"
+msgid "Speaker test finished."
+msgstr "喇叭测试已结束。"
+
+msgctxt "SonyPadInspector,GripsStoppedCheckTheBluetoothConnection"
+msgid "Grips stopped. Check the Bluetooth connection and HID write access."
+msgstr "握把已停止。请检查蓝牙连接和HID写入权限。"
+
+msgctxt "SonyPadInspector,GripsStoppedCheckTheUSBHaptic"
+msgid "Grips stopped. Check the USB haptic endpoint and channel format."
+msgstr "握把已停止。请检查USB触觉端点和声道格式。"
+
+msgctxt "SonyPadInspector,GripPreviewFinished"
+msgid "Grip preview finished."
+msgstr "握把预览已结束。"
+
+msgctxt "SonyPadInspector,MixFinished"
+msgid "Mix finished."
+msgstr "混合播放已结束。"
+
+msgctxt "SonyPadInspector,CalibrationAndOrientationResetHoldThe"
+msgid "Calibration and orientation reset. Hold the controller still."
+msgstr "已重置校准和姿态。请保持控制器静止。"
+
+msgctxt "SonyPadInspector,OrientationResetToIdentityGyroBias"
+msgid "Orientation reset to identity (gyro bias preserved)."
+msgstr "姿态已重置为单位旋转（保留陀螺仪偏差）。"
+
+msgctxt "SonyPadInspector,WaitingForTheActiveEditorAnd"
+msgid "Waiting for the active editor and GameInput. Close play sessions and check the preferred input API."
+msgstr "正在等待编辑器激活和GameInput。请结束运行会话并检查首选输入API。"
+
+msgctxt "SonyPadInspector,FeedbackPreviewStarted"
+msgid "Feedback preview started."
+msgstr "反馈预览已开始。"
+
+msgctxt "SonyPadInspector,FeedbackPreviewFinished"
+msgid "Feedback preview finished."
+msgstr "反馈预览已结束。"
+
+msgctxt "SonyPadInspector,FeedbackLoopStoppedBecauseARequired"
+msgid "Feedback loop stopped because a required output became unavailable."
+msgstr "所需输出不可用，反馈循环已停止。"
+
+msgctxt "SonyPadInspector,SynchronizedMixRunning"
+msgid "Synchronized mix running."
+msgstr "正在播放同步混合。"
+
+msgctxt "SonyPadInspector,SpeakerTrackQueued"
+msgid "Speaker track queued."
+msgstr "喇叭轨道已加入队列。"
+
+msgctxt "SonyPadInspector,SynchronizedSpeakerAndGripsQueued"
+msgid "Synchronized speaker and grips queued."
+msgstr "喇叭与握把同步播放已排队。"
+
+msgctxt "SonyPadInspector,TestEffectsStopped"
+msgid "Test effects stopped."
+msgstr "测试效果已停止。"
+
+msgctxt "SonyPadInspector,LiveMixRunning"
+msgid "Live mix running."
+msgstr "实时混合播放中。"
+
+msgctxt "SonyPadInspector,GripHapticsLooping"
+msgid "Grip haptics looping."
+msgstr "正在循环播放握把触觉。"
+
+msgctxt "SonyPadInspector,GripPreviewQueued"
+msgid "Grip preview queued."
+msgstr "握把预览已加入队列。"
+
+msgctxt "SonyPadInspector,RumbleRunningClickStopRumbleWhen"
+msgid "Rumble running. Click Stop Rumble when done."
+msgstr "马达震动中。完成后点击“停止马达震动”。"
+
+msgctxt "SonyPadInspector,SpeakerTestQueued"
+msgid "Speaker test queued."
+msgstr "喇叭测试已加入队列。"
+
+msgctxt "SonyPadInspector,TestFinishedOutputsReset"
+msgid "Test finished. Outputs reset."
+msgstr "测试已结束，输出已重置。"
+
+msgctxt "SonyPadInspector,TriggersReset"
+msgid "Triggers reset."
+msgstr "两侧扳机已重置。"
+
+msgctxt "SonyPadInspector,TriggerTestApplied"
+msgid "Trigger test applied."
+msgstr "扳机测试已应用。"
+
+msgctxt "SonyGamepad,SonyPad_GyroX"
+msgid "SonyPad_GyroX"
+msgstr "Sony 陀螺仪 X"
+
+msgctxt "SonyGamepad,SonyPad_GyroY"
+msgid "SonyPad_GyroY"
+msgstr "Sony 陀螺仪 Y"
+
+msgctxt "SonyGamepad,SonyPad_GyroZ"
+msgid "SonyPad_GyroZ"
+msgstr "Sony 陀螺仪 Z"
+
+msgctxt "SonyGamepad,SonyPad_AccelX"
+msgid "SonyPad_AccelX"
+msgstr "Sony 加速度 X"
+
+msgctxt "SonyGamepad,SonyPad_AccelY"
+msgid "SonyPad_AccelY"
+msgstr "Sony 加速度 Y"
+
+msgctxt "SonyGamepad,SonyPad_AccelZ"
+msgid "SonyPad_AccelZ"
+msgstr "Sony 加速度 Z"
+
+msgctxt "SonyGamepad,SonyPad_YawDelta"
+msgid "SonyPad_YawDelta"
+msgstr "Sony 偏航变化量"
+
+msgctxt "SonyGamepad,SonyPad_PitchDelta"
+msgid "SonyPad_PitchDelta"
+msgstr "Sony 俯仰变化量"
+
+msgctxt "SonyGamepad,SonyPad_RollDelta"
+msgid "SonyPad_RollDelta"
+msgstr "Sony 滚转变化量"
+
+msgctxt "SonyGamepad,SonyPad_Touch0X"
+msgid "SonyPad_Touch0X"
+msgstr "Sony 触点0 X"
+
+msgctxt "SonyGamepad,SonyPad_Touch0Y"
+msgid "SonyPad_Touch0Y"
+msgstr "Sony 触点0 Y"
+
+msgctxt "SonyGamepad,SonyPad_Touch1X"
+msgid "SonyPad_Touch1X"
+msgstr "Sony 触点1 X"
+
+msgctxt "SonyGamepad,SonyPad_Touch1Y"
+msgid "SonyPad_Touch1Y"
+msgstr "Sony 触点1 Y"
+
+msgctxt "SonyGamepad,SonyPad_Touch0Down"
+msgid "SonyPad_Touch0Down"
+msgstr "Sony 触点0按下"
+
+msgctxt "SonyGamepad,SonyPad_Touch1Down"
+msgid "SonyPad_Touch1Down"
+msgstr "Sony 触点1按下"
+
+msgctxt "SonyGamepad,SonyPad_TouchClick"
+msgid "SonyPad_TouchClick"
+msgstr "Sony 触摸板键"
+
+msgctxt "SonyGamepad,SonyPad_Tap"
+msgid "SonyPad_Tap"
+msgstr "Sony 轻触"
+
+msgctxt "SonyGamepad,SonyPad_SwipeLeft"
+msgid "SonyPad_SwipeLeft"
+msgstr "Sony 向左滑动"
+
+msgctxt "SonyGamepad,SonyPad_SwipeRight"
+msgid "SonyPad_SwipeRight"
+msgstr "Sony 向右滑动"
+
+msgctxt "SonyGamepad,SonyPad_SwipeUp"
+msgid "SonyPad_SwipeUp"
+msgstr "Sony 向上滑动"
+
+msgctxt "SonyGamepad,SonyPad_SwipeDown"
+msgid "SonyPad_SwipeDown"
+msgstr "Sony 向下滑动"
+
+msgctxt "SonyGamepad,Category"
+msgid "Sony Gamepad"
+msgstr "Sony控制器"
+
+msgctxt "SonyGamepad,InvalidTriggerSettings"
+msgid "Choose a trigger target and duration above zero through 60 seconds. Each active response needs strength 1–8 and position 0–9. Weapon needs 2 ≤ start < end ≤ 8. Vibration needs frequency 1–255. Off is for stopping."
+msgstr "选择目标和时长（大于0且不超过60秒）。强度1–8，位置0–9。武器要求2 ≤ 起点 < 终点 ≤ 8，震动频率1–255。关用于停止。"
+
+msgctxt "SonyGamepadFeaturesEditor,Tester"
+msgid "Sony Gamepad Tester"
+msgstr "Sony控制器测试器"
+
+msgctxt "SonyGamepadFeaturesEditor,Section"
+msgid "Input Devices"
+msgstr "输入设备"
+
+msgctxt "SonyGamepadFeaturesEditor,Open"
+msgid "Test a DUALSHOCK®4 wireless controller, DualSense™ wireless controller or DualSense Edge® wireless controller."
+msgstr "测试DUALSHOCK®4无线控制器、DualSense™无线控制器或DualSense Edge®无线控制器。"
+
+msgctxt "SonyGamepadFeaturesEditor,Preview"
+msgid "Preview on Controller"
+msgstr "在控制器上预览"
+
+msgctxt "SonyGamepadFeaturesEditor,PreviewTip"
+msgid "Play the asset from the beginning on the controller selected in Sony Gamepad Tester. Unsaved tester edits stay separate."
+msgstr "在Sony控制器测试器所选的控制器上从头播放资产，不包含未保存的编辑。"
+
+msgctxt "SonyGamepadFeaturesEditor,Stop"
+msgid "Stop Controller Preview"
+msgstr "停止控制器预览"
+
+msgctxt "SonyGamepadFeaturesEditor,StopTip"
+msgid "End the current Content Browser preview."
+msgstr "结束当前内容浏览器预览。"
+
+msgctxt "SonyGamepadFeaturesEditor,Details"
+msgid "Open in Details"
+msgstr "在细节中打开"
+
+msgctxt "SonyGamepadFeaturesEditor,DetailsTip"
+msgid "Edit the Data Asset properties in Unreal’s standard editor."
+msgstr "在虚幻标准编辑器中编辑数据资产属性。"
+
+msgctxt "SonyGamepadFeaturesEditor,Missing"
+msgid "Unable to load the selected Sony asset."
+msgstr "无法加载所选Sony资产。"
+
+msgctxt "SonyGamepadFeaturesEditor,Paused"
+msgid "Bring Unreal Editor to the foreground and stop Play or Simulate."
+msgstr "请将虚幻编辑器切到前台，停止运行或模拟。"
+
+msgctxt "SonyGamepadFeaturesEditor,Busy"
+msgid "Stop the current test in Sony Gamepad Tester before previewing from the Content Browser."
+msgstr "从内容浏览器预览前，请停止Sony控制器测试器中的当前测试。"
+
+msgctxt "SonyPadTester,StopSpeaker"
+msgid "Stop Speaker"
+msgstr "停止喇叭"
+
+msgctxt "SonyPadTester,NotConnected"
+msgid "Not connected"
+msgstr "未连接"
+
+msgctxt "SonyPadTester,RaiseVolumeToAuditionTheSpeaker"
+msgid "Raise Volume to audition the speaker."
+msgstr "请提高音量以试听喇叭。"
+
+msgctxt "SonyPadTester,CheckTheSpeakerRouteAndDisconnect"
+msgid "Check the speaker route and disconnect any headset."
+msgstr "检查喇叭路径并拔下耳机组。"
+
+msgctxt "SonyPadTester,PlayBothRequiresAShared48"
+msgid "Play Both requires a shared 48 kHz quad USB endpoint or Bluetooth."
+msgstr "“同时播放”需要共享的48 kHz四声道USB端点或蓝牙。"
+
+msgctxt "SonyPadTester,HeadphoneNoMic"
+msgid "Headphone (no mic)"
+msgstr "耳机（无麦克风）"
+
+msgctxt "SonyPadTester,BothTracksStartAtZeroLoop"
+msgid "Both tracks start at zero. Loop Both repeats each shaded range or the full track."
+msgstr "两条轨道都从零开始。“同时循环”会重复各自的阴影区间或整条轨道。"
+
+msgctxt "SonyPadTester,HeadsetWithMic"
+msgid "Headset (with mic)"
+msgstr "耳机组（带麦克风）"
+
+msgctxt "SonyPadTester,Unavailable"
+msgid "Unavailable"
+msgstr "不可用"
+
+msgctxt "SonyPadTester,Preset"
+msgid "Preset"
+msgstr "预设"
+
+msgctxt "SonyPadTester,CustomPulse"
+msgid "Custom Pulse"
+msgstr "自定义脉冲"
+
+msgctxt "SonyPadTester,SelectAValidPreset"
+msgid "Select a valid preset."
+msgstr "请选择有效的预设。"
+
+msgctxt "SonyPadTester,KeepTheSeedToRepeatA"
+msgid "Keep the seed to repeat a pattern. Try another seed to vary the timing or texture of repeated effects."
+msgstr "保留种子以重复图案。更换种子可改变重复效果的时序或质感。"
+
+msgctxt "SonyPadTester,Seed"
+msgid "Seed"
+msgstr "种子"
+
+msgctxt "SonyPadTester,FrequencyHz"
+msgid "Frequency (Hz)"
+msgstr "频率 (Hz)"
+
+msgctxt "SonyPadTester,Try3060HzForWeight"
+msgid "Try 30–60 Hz for weight or 200 Hz for a fine tap. Compare at the same strength. Grip pulses span 10–400 Hz."
+msgstr "厚重感试用30–60 Hz，细微轻击试用200 Hz，以相同强度比较。握把脉冲范围10–400 Hz。"
+
+msgctxt "SonyPadTester,DurationS"
+msgid "Duration (s)"
+msgstr "时长（秒）"
+
+msgctxt "SonyPadTester,ShortenThePulseUntilRapidContacts"
+msgid "Shorten the pulse until rapid contacts feel separate. Match its start to the animation frame where contact happens."
+msgstr "缩短脉冲直至能区分快速连续接触。将起点对齐接触发生的动画帧。"
+
+msgctxt "SonyPadTester,Decay"
+msgid "Decay"
+msgstr "衰减"
+
+msgctxt "SonyPadTester,Value0SustainsTheTone1Fades"
+msgid "0 sustains the tone. 1 fades it rapidly. Try a longer tail for a ringing surface or a short tail for wood."
+msgstr "0保持音调，1快速衰减。共鸣表面可延长尾音，木材则缩短。"
+
+msgctxt "SonyPadTester,RaiseDecayForAShorterTail"
+msgid "Raise Decay for a shorter tail. Zero sustains the tone."
+msgstr "提高衰减可缩短尾音。0保持音调。"
+
+msgctxt "SonyPadTester,Strength"
+msgid "Strength"
+msgstr "强度"
+
+msgctxt "SonyPadTester,Value0IsSilentStartLightEspecially"
+msgid "0 is silent. Start light, especially for repeated actions. Check that the hit stays distinct from background vibration."
+msgstr "0为无震动。重复动作尤其要从低强度开始，确保冲击能与背景震动区分。"
+
+msgctxt "SonyPadTester,Pan"
+msgid "Pan"
+msgstr "声像"
+
+msgctxt "SonyPadTester,Use0ForACenteredLanding"
+msgid "Use 0 for a centered landing. Move toward −1 for a left scrape or +1 for a right scrape."
+msgstr "居中着地用0，左侧擦碰调向−1，右侧调向+1。"
+
+msgctxt "SonyPadTester,EffectSettings"
+msgid "Effect Settings"
+msgstr "效果设置"
+
+msgctxt "SonyPadTester,Unknown"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "SonyPadTester,TrimWAV"
+msgid "Trim WAV"
+msgstr "裁剪WAV"
+
+msgctxt "SonyPadTester,SaveAsDialog"
+msgid "Save As…"
+msgstr "另存为…"
+
+msgctxt "SonyPadTester,Save"
+msgid "Save"
+msgstr "保存"
+
+msgctxt "SonyPadTester,Reload"
+msgid "Reload"
+msgstr "重新加载"
+
+msgctxt "SonyPadTester,Reset"
+msgid "Reset"
+msgstr "重置"
+
+msgctxt "SonyPadTester,Discharging"
+msgid "Discharging"
+msgstr "放电中"
+
+msgctxt "SonyPadTester,AddToMixer"
+msgid "Add to Mixer"
+msgstr "添加到混合器"
+
+msgctxt "SonyPadTester,RemoveALayerInLiveMixer"
+msgid "Remove a layer in Live Mixer to make room."
+msgstr "请先在实时混合器中移除一个图层。"
+
+msgctxt "SonyPadTester,CopyTheCurrentGripSettingsInto"
+msgid "Copy the current grip settings into Live Mixer. This leaves the draft and its speaker track alone."
+msgstr "将握把设置复制到实时混合器。草稿和喇叭轨道保持不变。"
+
+msgctxt "SonyPadTester,Charging"
+msgid "Charging"
+msgstr "充电中"
+
+msgctxt "SonyPadTester,Full"
+msgid "Full"
+msgstr "已充满"
+
+msgctxt "SonyPadTester,AssetChangedReloadItOrSave"
+msgid "Asset changed. Reload it or save a separate copy."
+msgstr "资产已更改，请重新加载或另存副本。"
+
+msgctxt "SonyPadTester,UnsavedChangesInTheTester"
+msgid "Unsaved changes in the tester."
+msgstr "测试器有未保存的更改。"
+
+msgctxt "SonyPadTester,EditingAWorkingCopySaveUpdates"
+msgid "Editing a working copy. Save updates the selected asset."
+msgstr "正在编辑工作副本。保存会更新所选资产。"
+
+msgctxt "SonyPadTester,ChooseAnEffectOrUseSave"
+msgid "Choose an effect or use Save As to create one."
+msgstr "选择效果或使用“另存为”创建。"
+
+msgctxt "SonyPadTester,Error"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "SonyPadTester,LoopGrips"
+msgid "Loop Grips"
+msgstr "循环握把"
+
+msgctxt "SonyPadTester,PlayGripsOnce"
+msgid "Play Grips Once"
+msgstr "播放一次握把"
+
+msgctxt "SonyPadTester,RepeatUntilStoppedOrEditedFor"
+msgid "Repeat until stopped or edited. For gameplay, enable Loop on Play Grip Layer."
+msgstr "重复至停止或编辑。游戏中请启用“播放握把图层”的循环。"
+
+msgctxt "SonyPadTester,SendTheDisplayedWaveformOnceTo"
+msgid "Send the displayed waveform once to the selected controller."
+msgstr "将显示的波形发送到所选控制器一次。"
+
+msgctxt "SonyPadTester,StopGrips"
+msgid "Stop Grips"
+msgstr "停止握把"
+
+msgctxt "SonyPadTester,StopRumbleBeforePreviewingAGrip"
+msgid "Stop rumble before previewing a grip effect."
+msgstr "预览握把效果前请停止马达震动。"
+
+msgctxt "SonyPadTester,RaiseStrengthAboveZeroToPreview"
+msgid "Raise Strength above zero to preview."
+msgstr "强度需大于0才能预览。"
+
+msgctxt "SonyPadTester,YouCanEditAndSaveOffline"
+msgid "You can edit and save offline. Select a DualSense to feel the effect."
+msgstr "可以离线编辑和保存。选择DualSense以体验效果。"
+
+msgctxt "SonyPadTester,SonyHapticEffect"
+msgid "Sony Haptic Effect"
+msgstr "Sony触觉效果"
+
+msgctxt "SonyPadTester,Waveforms48KHz"
+msgid "Waveforms  ·  48 kHz"
+msgstr "波形 · 48 kHz"
+
+msgctxt "SonyPadTester,ControllerSpeaker"
+msgid "Controller Speaker"
+msgstr "控制器喇叭"
+
+msgctxt "SonyPadTester,Value0Off"
+msgid "{0}   ·   Off"
+msgstr "{0} · 关"
+
+msgctxt "SonyPadTester,FeedbackTimeline"
+msgid "Feedback timeline"
+msgstr "反馈时间轴"
+
+msgctxt "SonyPadTester,EnterThePlayheadPositionInSeconds"
+msgid "Enter the playhead position in seconds."
+msgstr "以秒为单位输入播放头位置。"
+
+msgctxt "SonyPadTester,SLoop"
+msgid "s  /  Loop"
+msgstr "秒 / 循环"
+
+msgctxt "SonyPadTester,GripsAndSpeaker"
+msgid "Grips and speaker"
+msgstr "握把和喇叭"
+
+msgctxt "SonyPadTester,SilentDuringCuePreview"
+msgid "Silent during cue preview"
+msgstr "预览提示期间静音"
+
+msgctxt "SonyPadTester,RefreshPlot"
+msgid "Refresh plot"
+msgstr "刷新图表"
+
+msgctxt "SonyPadTester,From0S48KHz"
+msgid "From {0} s   ·   48 kHz"
+msgstr "从{0}秒开始   ·   48 kHz"
+
+msgctxt "SonyPadTester,PlotAudio"
+msgid "Plot Audio"
+msgstr "绘制音频"
+
+msgctxt "SonyPadTester,RenderUpToTwoSecondsFrom"
+msgid "Render up to two seconds from the playhead without sending output."
+msgstr "从播放头开始绘制最多两秒，不发送输出。"
+
+msgctxt "SonyPadTester,SonyFeedback"
+msgid "Sony Feedback"
+msgstr "Sony反馈"
+
+msgctxt "SonyPadTester,PlaybackLevels"
+msgid "Playback levels"
+msgstr "播放电平"
+
+msgctxt "SonyPadTester,AdaptiveTriggers"
+msgid "Adaptive Triggers"
+msgstr "自适应扳机"
+
+msgctxt "SonyPadTester,Custom"
+msgid "Custom"
+msgstr "自定义"
+
+msgctxt "SonyPadTester,Mode"
+msgid "Mode"
+msgstr "模式"
+
+msgctxt "SonyPadTester,ResistanceBeginsAtStartAndContinues"
+msgid "Resistance begins at Start and continues through the pull."
+msgstr "阻力从起点持续到按到底。"
+
+msgctxt "SonyPadTester,ResistanceBeginsAtStartAndReleases"
+msgid "Resistance begins at Start and releases past End."
+msgstr "阻力从起点开始，超过终点后消失。"
+
+msgctxt "SonyPadTester,VibrationBeginsAtStartStrengthControls"
+msgid "Vibration begins at Start. Strength controls its amplitude."
+msgstr "震动从起点开始。强度控制振幅。"
+
+msgctxt "SonyPadTester,StartZone"
+msgid "Start Zone"
+msgstr "起始区域"
+
+msgctxt "SonyPadTester,WhereThePullStartsToChange"
+msgid "Where the pull starts to change. 0 is near rest and 9 near full press. Weapon starts at 2–7. Test slow and fast pulls against the gameplay threshold."
+msgstr "扣动感开始变化的位置。0接近松开，9接近按到底。武器起点为2–7。请慢扣和快扣以检查游戏输入阈值。"
+
+msgctxt "SonyPadTester,EndWeapon"
+msgid "End (Weapon)"
+msgstr "结束（武器）"
+
+msgctxt "SonyPadTester,WhereResistanceGivesWayMatchThe"
+msgid "Where resistance gives way. Match the break to the shot or shutter click. Choose a zone after Start, up to 8."
+msgstr "阻力消失的位置。对齐开火或快门时刻，选择起点之后且不超过8的区域。"
+
+msgctxt "SonyPadTester,ResistanceOrPulseStrengthFrom1"
+msgid "Resistance or pulse strength from 1 to 8. Start lighter for a long hold. Check repeated pulls for comfort."
+msgstr "阻力或脉冲强度为1–8。长按从低强度开始，检查反复按压是否舒适。"
+
+msgctxt "SonyPadTester,FreqHz"
+msgid "Freq (Hz)"
+msgstr "频率 (Hz)"
+
+msgctxt "SonyPadTester,PulsesPerSecondFrom1To"
+msgid "Pulses per second, from 1 to 255. Try a slow tremor for tension or faster pulses for a running tool."
+msgstr "每秒1至255次脉冲。用慢颤表现张力，用快速脉冲表现运转的工具。"
+
+msgctxt "SonyPadTester,StartTriggerTest"
+msgid "Start Trigger Test"
+msgstr "开始扳机测试"
+
+msgctxt "SonyPadTester,TurnOff"
+msgid "Turn Off"
+msgstr "关闭"
+
+msgctxt "SonyPadTester,Pull0"
+msgid "Pull {0}%"
+msgstr "按压深度 {0}%"
+
+msgctxt "SonyPadTester,LightBarRGB"
+msgid "Light Bar (RGB)"
+msgstr "光条 (RGB)"
+
+msgctxt "SonyPadTester,ApplyLight3s"
+msgid "Apply Light (3s)"
+msgstr "点亮3秒"
+
+msgctxt "SonyPadTester,ResetLight"
+msgid "Reset Light"
+msgstr "重置灯光"
+
+msgctxt "SonyPadTester,Level"
+msgid "Level %"
+msgstr "电平 %"
+
+msgctxt "SonyPadTester,TestSignalAmplitudeStartLowAnd"
+msgid "Test signal amplitude. Start low and increase if needed."
+msgstr "测试信号振幅。先调低，按需增加。"
+
+msgctxt "SonyPadTester,TestSpeaker"
+msgid "Test Speaker"
+msgstr "测试喇叭"
+
+msgctxt "SonyPadTester,PlayOneSpeakerSweepAndLoop"
+msgid "Play one speaker sweep and loop the left and right grip pulses until you click Stop Grips."
+msgstr "喇叭播放一次扫频音，左右握把脉冲循环至点击“停止握把”。"
+
+msgctxt "SonyPadTester,SpeakerGrips"
+msgid "Speaker + Grips"
+msgstr "喇叭和握把"
+
+msgctxt "SonyPadTester,SpeakerGripsPlaysAOneSecond"
+msgid "Speaker + Grips plays a one-second sweep. Grip pulses continue until you click Stop Grips."
+msgstr "“喇叭和握把”播放一秒扫频音。握把脉冲持续到点击“停止握把”。"
+
+msgctxt "SonyPadTester,PlaysAOneSecondSweepThrough"
+msgid "Plays a one-second sweep through the selected controller’s built-in speaker."
+msgstr "通过所选控制器的内置喇叭播放一秒扫频音。"
+
+msgctxt "SonyPadTester,SelectAControllerToCheckIts"
+msgid "Select a controller to check its speaker."
+msgstr "选择控制器以检查喇叭。"
+
+msgctxt "SonyPadTester,UnplugTheHeadsetToTestThe"
+msgid "Unplug the headset to test the built-in speaker."
+msgstr "请拔下耳机组以测试内置喇叭。"
+
+msgctxt "SonyPadTester,RequiresWritableHIDAndASupported"
+msgid "Requires writable HID and a supported Bluetooth audio report or active USB audio device."
+msgstr "需要可写HID以及支持的蓝牙音频报告或活动USB音频设备。"
+
+msgctxt "SonyPadTester,SelectAControllerToCheckAvailable"
+msgid "Select a controller to check available vibration outputs."
+msgstr "选择控制器以查看可用震动输出。"
+
+msgctxt "SonyPadTester,GripWaveformsRequireADualSenseOr"
+msgid "Grip waveforms require a DualSense or DualSense Edge."
+msgstr "握把波形需要DualSense或DualSense Edge。"
+
+msgctxt "SonyPadTester,RestartTheEditorWithSonyPadEnableHapticsTo"
+msgid "Restart the editor with -SonyPadEnableHaptics to enable grip playback."
+msgstr "使用-SonyPadEnableHaptics重启编辑器以启用握把播放。"
+
+msgctxt "SonyPadTester,ConnectADualSenseOrDualSenseEdge"
+msgid "Connect a DualSense or DualSense Edge over Bluetooth or USB to test grips."
+msgstr "通过蓝牙或USB连接DualSense或DualSense Edge以测试握把。"
+
+msgctxt "SonyPadTester,BluetoothGripsUse3KHzStereo"
+msgid "Bluetooth grips use 3 kHz stereo PCM. Stop Grips to switch to rumble."
+msgstr "蓝牙握把使用3 kHz立体声PCM。停止握把后可切换到马达震动。"
+
+msgctxt "SonyPadTester,BluetoothGripsRequireALiveWritable"
+msgid "Bluetooth grips require a live, writable HID connection with report 0x32."
+msgstr "蓝牙握把需要可写且支持报告0x32的活动HID连接。"
+
+msgctxt "SonyPadTester,USBGripsUse48KHzStereo"
+msgid "USB grips use 48 kHz stereo PCM. Stop Grips to switch to rumble."
+msgstr "USB握把使用48 kHz立体声PCM。停止握把后可切换到马达震动。"
+
+msgctxt "SonyPadTester,USBGripsRequireAMappedHaptic"
+msgid "USB grips require a mapped haptic endpoint and stock GameInput haptics disabled."
+msgstr "USB握把需要已映射的触觉端点，并禁用默认GameInput触觉。"
+
+msgctxt "SonyPadTester,RumbleGripHaptics"
+msgid "Rumble & Grip Haptics"
+msgstr "马达震动和握把触觉"
+
+msgctxt "SonyPadTester,LowMotor"
+msgid "Low Motor %"
+msgstr "低频马达 %"
+
+msgctxt "SonyPadTester,LowFrequencyLeftLargeRumbleMotor"
+msgid "Low-frequency (left/large) rumble motor intensity (0–100%). Updates live while running."
+msgstr "低频马达（左侧大马达）强度（0–100%），运行时实时更新。"
+
+msgctxt "SonyPadTester,HighMotor"
+msgid "High Motor %"
+msgstr "高频马达 %"
+
+msgctxt "SonyPadTester,HighFrequencyRightSmallRumbleMotor"
+msgid "High-frequency (right/small) rumble motor intensity (0–100%). Updates live while running."
+msgstr "高频马达（右侧小马达）强度（0–100%），运行时实时更新。"
+
+msgctxt "SonyPadTester,StartContinuousRumbleUsingTheLow"
+msgid "Start continuous rumble using the Low and High motor intensities above. Click Stop Rumble when done."
+msgstr "按上方低频和高频马达强度持续震动。完成后点击“停止马达震动”。"
+
+msgctxt "SonyPadTester,RumbleRunning"
+msgid "Rumble Running"
+msgstr "马达震动中"
+
+msgctxt "SonyPadTester,StartRumble"
+msgid "Start Rumble"
+msgstr "启动马达震动"
+
+msgctxt "SonyPadTester,StopTheActiveRumbleTest"
+msgid "Stop the active rumble test."
+msgstr "停止当前马达震动测试。"
+
+msgctxt "SonyPadTester,StopRumble"
+msgid "Stop Rumble"
+msgstr "停止马达震动"
+
+msgctxt "SonyPadTester,GripAmp"
+msgid "Grip Amp %"
+msgstr "握把振幅 %"
+
+msgctxt "SonyPadTester,PeakAmplitudeForDualSenseLeftRight"
+msgid "Peak amplitude for DualSense left/right grip waveform pulses (5–100%)."
+msgstr "DualSense左右握把波形脉冲的峰值振幅（5–100%）。"
+
+msgctxt "SonyPadTester,GripFreqHz"
+msgid "Grip Freq Hz"
+msgstr "握把频率 Hz"
+
+msgctxt "SonyPadTester,CarrierFrequencyForDualSenseGripWaveform"
+msgid "Carrier frequency for DualSense grip waveform pulses (40–300 Hz)."
+msgstr "DualSense握把波形脉冲的载波频率（40–300 Hz）。"
+
+msgctxt "SonyPadTester,LoopLeftThenRightGripPulses"
+msgid "Loop left then right grip pulses until Stop Grips is clicked. You can play the speaker at the same time."
+msgstr "从左到右循环握把脉冲，直到点击“停止握把”。可同时播放喇叭。"
+
+msgctxt "SonyPadTester,GripsRunning"
+msgid "Grips Running"
+msgstr "握把运行中"
+
+msgctxt "SonyPadTester,StartGripsLR"
+msgid "Start Grips L → R"
+msgstr "启动握把 左→右"
+
+msgctxt "SonyPadTester,StopTheLoopingGripWaveformTest"
+msgid "Stop the looping grip waveform test."
+msgstr "停止握把波形循环测试。"
+
+msgctxt "SonyPadTester,HardwareDetailsReportDiagnostics"
+msgid "Hardware Details & Report Diagnostics"
+msgstr "硬件详情和报告诊断"
+
+msgctxt "SonyPadTester,CopyDiagnostics"
+msgid "Copy Diagnostics"
+msgstr "复制诊断信息"
+
+msgctxt "SonyPadTester,NoControllerSelectedLabel"
+msgid "No controller selected."
+msgstr "未选择控制器。"
+
+msgctxt "SonyPadTester,HardwareDiagnosticsCopiedToClipboard"
+msgid "Hardware diagnostics copied to clipboard."
+msgstr "硬件诊断已复制到剪贴板。"
+
+msgctxt "SonyPadTester,ControllerModel"
+msgid "Controller Model"
+msgstr "控制器型号"
+
+msgctxt "SonyPadTester,NoneSelected"
+msgid "None selected"
+msgstr "未选择"
+
+msgctxt "SonyPadTester,Transport"
+msgid "Transport"
+msgstr "连接方式"
+
+msgctxt "SonyPadTester,GameInputService"
+msgid "GameInput Service"
+msgstr "GameInput服务"
+
+msgctxt "SonyPadTester,WaitingForGameInput"
+msgid "Waiting for GameInput"
+msgstr "等待GameInput"
+
+msgctxt "SonyPadTester,GameplayInput"
+msgid "Gameplay Input"
+msgstr "游戏输入"
+
+msgctxt "SonyPadTester,PreviewOnlyEnableWindowsProcessGamepad"
+msgid "Preview only. Enable Windows Process Gamepad for gameplay."
+msgstr "仅预览。游戏中请启用Windows Process Gamepad。"
+
+msgctxt "SonyPadTester,WaitingForHIDReports"
+msgid "Waiting for HID reports"
+msgstr "等待HID报告"
+
+msgctxt "SonyPadTester,MotionSensors"
+msgid "Motion Sensors"
+msgstr "动态感测器"
+
+msgctxt "SonyPadTester,Gyro0Accel1"
+msgid "Gyro: {0}  ·  Accel: {1}"
+msgstr "陀螺仪：{0} · 加速度：{1}"
+
+msgctxt "SonyPadTester,Live"
+msgid "Live"
+msgstr "实时"
+
+msgctxt "SonyPadTester,Waiting"
+msgid "Waiting"
+msgstr "等待中"
+
+msgctxt "SonyPadTester,TouchSurface"
+msgid "Touch Surface"
+msgstr "触摸板"
+
+msgctxt "SonyPadTester,Available"
+msgid "Available"
+msgstr "可用"
+
+msgctxt "SonyPadTester,PreviewOnlyReservedByUEMapping"
+msgid "Preview only (reserved by UE mapping)"
+msgstr "仅预览（UE映射已占用）"
+
+msgctxt "SonyPadTester,MaxContacts01X2"
+msgid "Max contacts: {0} ({1}x{2})  ·  Touch pad button: {3}"
+msgstr "最大触点数：{0}（{1}×{2}） · 触摸板键：{3}"
+
+msgctxt "SonyPadTester,BatteryPower"
+msgid "Battery & Power"
+msgstr "电池和电源"
+
+msgctxt "SonyPadTester,AudioJackMic"
+msgid "Audio Jack & Mic"
+msgstr "音频插口和麦克风"
+
+msgctxt "SonyPadTester,Value0Mic1"
+msgid "{0}  ·  Mic: {1}"
+msgstr "{0} · 麦克风：{1}"
+
+msgctxt "SonyPadTester,Active"
+msgid "Active"
+msgstr "已启用"
+
+msgctxt "SonyPadTester,Muted"
+msgid "Muted"
+msgstr "已静音"
+
+msgctxt "SonyPadTester,TriggerFirmware"
+msgid "Trigger Firmware"
+msgstr "扳机固件"
+
+msgctxt "SonyPadTester,Outputs"
+msgid "Outputs"
+msgstr "输出"
+
+msgctxt "SonyPadTester,Light0Triggers1Rumble2"
+msgid "Light: {0}  ·  Triggers: {1}  ·  Rumble: {2}  ·  Grips: {3}  ·  Speaker: {4}"
+msgstr "光条：{0} · 扳机：{1} · 震动：{2} · 握把：{3} · 喇叭：{4}"
+
+msgctxt "SonyPadTester,No"
+msgid "No"
+msgstr "否"
+
+msgctxt "SonyPadTester,Yes"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "SonyPadTester,RawDeviceReport"
+msgid "Raw Device Report"
+msgstr "原始设备报告"
+
+msgctxt "SonyPadTester,SelectAConnectedDeviceToInspect"
+msgid "Select a connected device to inspect its HID / GameInput reports."
+msgstr "选择已连接的设备以查看HID或GameInput报告。"
+
+msgctxt "SonyPadTester,CheckTheTriggerSettingsAndDuration"
+msgid "Check the trigger settings and duration."
+msgstr "请检查扳机设置和时长。"
+
+msgctxt "SonyPadTester,LetTheCurrentVibrationFinishOr"
+msgid "Let the current vibration finish or stop it first."
+msgstr "等待当前震动结束或先将其停止。"
+
+msgctxt "SonyPadTester,TheDeviceRejectedThisOutputCheck"
+msgid "The device rejected this output. Check its transport and firmware."
+msgstr "设备拒绝此输出。请检查连接方式和固件。"
+
+msgctxt "SonyPadTester,ThisDeviceDoesNotExposeThat"
+msgid "This device does not expose that output."
+msgstr "此设备不提供该输出。"
+
+msgctxt "SonyPadTester,PreviewUnavailableCheckTheConnectionAnd"
+msgid "Preview unavailable. Check the connection and select the pad again."
+msgstr "无法预览。检查连接并重新选择控制器。"
+
+msgctxt "SonyPadTester,TriggerPreviewFinished"
+msgid "Trigger preview finished."
+msgstr "扳机预览已结束。"
+
+msgctxt "SonyPadTester,StopPlayOrSimulateToResume"
+msgid "Stop Play or Simulate to resume. Gameplay owns the controller while playing."
+msgstr "停止运行或模拟以继续。游戏运行时由游戏控制设备。"
+
+msgctxt "SonyPadTester,BringTheTesterBackToThe"
+msgid "Bring the tester back to the foreground to resume. All test effects are off."
+msgstr "将测试器切回前台即可继续。全部测试效果均已关闭。"
+
+msgctxt "SonyPadTester,ConnectASupportedWirelessControllerTry"
+msgid "Connect a supported wireless controller. Try USB first and close remappers that hide the pad."
+msgstr "连接支持的无线控制器。先试用USB并关闭隐藏控制器的映射工具。"
+
+msgctxt "SonyPadTester,SelectAControllerAboveTouchIts"
+msgid "Select a controller above. Touch its pad to confirm the selection before sending an effect."
+msgstr "在上方选择控制器。发送效果前触碰触摸板以确认选择。"
+
+msgctxt "SonyPadTester,HardwarePreviewOnlyWindowsProcessGamepad"
+msgid "Hardware preview only. Windows Process Gamepad is off in Game Input Plugin Settings."
+msgstr "仅硬件预览。Game Input插件设置中的Windows Process Gamepad已关闭。"
+
+msgctxt "SonyPadTester,WaitingForControllerInputOverHID"
+msgid "Waiting for controller input over HID."
+msgstr "正在等待HID控制器输入。"
+
+msgctxt "SonyPadTester,PlayingAContentBrowserPreviewUse"
+msgid "Playing a Content Browser preview. Use Stop All Tests to return to editing."
+msgstr "正在播放内容浏览器预览。使用“停止全部测试”返回编辑。"
+
+msgctxt "SonyPadTester,Light"
+msgid "Light"
+msgstr "灯光"
+
+msgctxt "SonyPadTester,Grips"
+msgid "Grips"
+msgstr "握把"
+
+msgctxt "SonyPadTester,Rumble"
+msgid "Rumble"
+msgstr "马达震动"
+
+msgctxt "SonyPadTester,Speaker"
+msgid "Speaker"
+msgstr "喇叭"
+
+msgctxt "SonyPadTester,RunningOutput"
+msgid "{0} (running)"
+msgstr "{0}（运行中）"
+
+msgctxt "SonyPadTester,ActiveOutputs"
+msgid "Active: {0}"
+msgstr "正在运行：{0}"
+
+msgctxt "SonyPadTester,SelectionIncludesLockedGripsUseThe"
+msgid "Selection includes locked grips. Use the padlock to unlock a row. Ctrl+L toggles the group."
+msgstr "所选握把中有锁定项。点击锁图标解锁行，Ctrl+L切换组锁定。"
+
+msgctxt "SonyPadTester,DragAHandleToReorderThe"
+msgid "Drag a handle to reorder the group. Drag a clip to move it in time. Ctrl+L toggles the group lock."
+msgstr "拖动手柄调整组顺序，拖动片段调整时间。Ctrl+L切换组锁定。"
+
+msgctxt "SonyPadTester,F2RenamesAGripDragA"
+msgid "F2 renames a grip. Drag a handle to reorder. Ctrl-click toggles grips. Shift+drag the ruler to loop."
+msgstr "F2重命名，拖动手柄排序，Ctrl+单击切换握把选择。按Shift拖动标尺设置循环。"
+
+msgctxt "SonyPadTester,UsePlaySynchronizedMixInBlueprint"
+msgid "Use Play Synchronized Mix in Blueprint for grips and speaker."
+msgstr "播放握把和喇叭时，在蓝图中使用“播放同步混合”。"
+
+msgctxt "SonyPadTester,UsePlayHapticMixInBlueprint"
+msgid "Use Play Haptic Mix in Blueprint for grips only."
+msgstr "仅播放握把时，在蓝图中使用“播放触觉混合”。"
+
+msgctxt "SonyPadTester,InBlueprintUsePlayGripLayer"
+msgid "In Blueprint, use Play Grip Layer to loop or mix effects. Play Grip Effect plays once."
+msgstr "蓝图中用“播放握把图层”循环或混合效果。“播放握把效果”仅播放一次。"
+
+msgctxt "SonyPadTester,UsePlaySynchronizedEffectForBoth"
+msgid "Use Play Synchronized Effect for both tracks or Play Grip Layer to loop or mix just the grips."
+msgstr "双轨使用“播放同步效果”，仅循环或混合握把用“播放握把图层”。"
+
+msgctxt "SonyPadTester,StartTriggerTestAppliesBothSides"
+msgid "Start Trigger Test applies both sides together in Split mode."
+msgstr "分开模式下，“开始扳机测试”同时应用两侧效果。"
+
+msgctxt "SonyPadTester,EditAndSaveTriggersOfflineSelect"
+msgid "Edit and save triggers offline. Select a DualSense or DualSense Edge for hardware preview."
+msgstr "可离线编辑和保存扳机。硬件预览请选择DualSense或DualSense Edge。"
+
+msgctxt "SonyPadTester,OutputsIdle"
+msgid "Outputs idle."
+msgstr "输出空闲。"
+
+msgctxt "SonyPadTester,NoSupportedControllersDetected"
+msgid "No supported controllers detected"
+msgstr "未检测到支持的控制器"
+
+msgctxt "SonyPadTester,InputsSensors"
+msgid "Inputs & Sensors"
+msgstr "输入和传感器"
+
+msgctxt "SonyPadTester,LiveControllerSchematicGyroscopeCurveAcceleration"
+msgid "Live controller schematic, gyroscope curve, acceleration, touch pad and gestures."
+msgstr "实时显示控制器示意图、陀螺仪曲线、加速度、触摸板和手势。"
+
+msgctxt "SonyPadTester,TriggersEffects"
+msgid "Triggers & Effects"
+msgstr "扳机和效果"
+
+msgctxt "SonyPadTester,TestAdaptiveTriggersLightBarController"
+msgid "Test adaptive triggers, light bar, controller speaker, rumble and grip haptics."
+msgstr "测试自适应扳机、光条、控制器喇叭、马达震动和握把触觉。"
+
+msgctxt "SonyPadTester,GripHaptics"
+msgid "Grip Haptics"
+msgstr "握把触觉"
+
+msgctxt "SonyPadTester,DesignPreviewAndSaveSonyHaptic"
+msgid "Design, preview and save Sony Haptic Effect assets."
+msgstr "设计、预览并保存Sony触觉效果资产。"
+
+msgctxt "SonyPadTester,LiveMixer"
+msgid "Live Mixer"
+msgstr "实时混合器"
+
+msgctxt "SonyPadTester,LayerGripEffectsAdjustTheMix"
+msgid "Layer grip effects, adjust the mix and preview the combined waveform."
+msgstr "叠加握把效果，调整混合并预览合成波形。"
+
+msgctxt "SonyPadTester,Feedback"
+msgid "Feedback"
+msgstr "反馈"
+
+msgctxt "SonyPadTester,CombineTriggerSpeakerAndGripResponses"
+msgid "Combine trigger, speaker and grip responses in a Sony Feedback asset."
+msgstr "在Sony反馈资产中组合扳机、喇叭和握把响应。"
+
+msgctxt "SonyPadTester,HardwareInfo"
+msgid "Hardware Info"
+msgstr "硬件信息"
+
+msgctxt "SonyPadTester,InspectBackendVersionTransportCapabilitiesAnd"
+msgid "Inspect backend version, transport, capabilities and raw HID reports."
+msgstr "查看后端版本、连接方式、支持的功能和原始HID报告。"
+
+msgctxt "SonyPadTester,NoControllerSelected"
+msgid "No controller selected"
+msgstr "未选择控制器"
+
+msgctxt "SonyPadTester,OfflineEditing"
+msgid "Offline editing"
+msgstr "离线编辑"
+
+msgctxt "SonyPadTester,DirectHID"
+msgid "Direct HID"
+msgstr "直接HID"
+
+msgctxt "SonyPadTester,GameInputV3HIDFallback"
+msgid "GameInput v3 (HID fallback)"
+msgstr "GameInput v3（HID备用）"
+
+msgctxt "SonyPadTester,PreviewOutsidePlay"
+msgid "Preview outside Play"
+msgstr "退出游戏运行后预览"
+
+msgctxt "SonyPadTester,Simple"
+msgid "Simple"
+msgstr "简易"
+
+msgctxt "SonyPadTester,BrowseAndTryPresetsSwitchingModes"
+msgid "Browse and try presets. Switching modes stops playback and keeps your drafts."
+msgstr "浏览并试用预设。切换模式会停止播放并保留草稿。"
+
+msgctxt "SonyPadTester,Advanced"
+msgid "Advanced"
+msgstr "高级"
+
+msgctxt "SonyPadTester,ReturnToTheFullTesterFor"
+msgid "Return to the full tester for WAV import, mixing, trigger timing and diagnostics."
+msgstr "返回完整测试器以导入WAV、混合、调整扳机时序和诊断。"
+
+msgctxt "SonyPadTester,ImmediatelyStopAllActiveTestsIncluding"
+msgid "Immediately stop all active tests, including the controller speaker."
+msgstr "立即停止所有测试，包括控制器喇叭。"
+
+msgctxt "SonyPadTester,StopAllTests"
+msgid "Stop All Tests"
+msgstr "停止全部测试"
+
+msgctxt "SonyPadTester,PausedDuringPlay"
+msgid "Paused during Play"
+msgstr "运行游戏时暂停"
+
+msgctxt "SonyPadTester,PreviewPaused"
+msgid "Preview paused"
+msgstr "预览已暂停"
+
+msgctxt "SonyPadTester,LookingForControllersDialog"
+msgid "Looking for controllers…"
+msgstr "正在查找控制器…"
+
+msgctxt "SonyPadTester,Down"
+msgid "Down"
+msgstr "下"
+
+msgctxt "SonyPadTester,Left"
+msgid "Left"
+msgstr "左"
+
+msgctxt "SonyPadTester,Right"
+msgid "Right"
+msgstr "右"
+
+msgctxt "SonyPadTester,Tap"
+msgid "Tap"
+msgstr "轻触"
+
+msgctxt "SonyPadTester,Up"
+msgid "Up"
+msgstr "上"
+
+msgctxt "SonyPadTester,ControllerState"
+msgid "Controller State"
+msgstr "控制器状态"
+
+msgctxt "SonyPadTester,PressL3OrR3ToHighlight"
+msgid "Press L3 or R3 to highlight stick rings"
+msgstr "按L3或R3高亮操作杆外圈"
+
+msgctxt "SonyPadTester,WaitingForReadings"
+msgid "Waiting for readings"
+msgstr "等待读数"
+
+msgctxt "SonyPadTester,TouchThePadToConfirmYour"
+msgid "Touch the pad to confirm your controller. Contacts and the active light bar color appear in the center panel."
+msgstr "触碰触摸板以确认控制器。中央面板显示触点和当前光条颜色。"
+
+msgctxt "SonyPadTester,MotionGyroscope"
+msgid "Motion & Gyroscope"
+msgstr "动态和陀螺仪"
+
+msgctxt "SonyPadTester,ResetAccumulated3DOrientationToIdentity"
+msgid "Reset accumulated 3D orientation to identity without clearing learned stationary gyro bias."
+msgstr "将累计三维姿态重置为单位旋转，保留已学习的陀螺仪静态偏差。"
+
+msgctxt "SonyPadTester,ResetOri"
+msgid "Reset Ori"
+msgstr "重置姿态"
+
+msgctxt "SonyPadTester,ClearStationaryGyroBiasAndReset"
+msgid "Clear stationary gyro bias and reset orientation while holding the controller still."
+msgstr "保持控制器静止，清除陀螺仪静态偏差并重置姿态。"
+
+msgctxt "SonyPadTester,Recenter"
+msgid "Recenter"
+msgstr "重新居中"
+
+msgctxt "SonyPadTester,DUALSHOCK4WirelessController"
+msgid "DUALSHOCK®4 wireless controller"
+msgstr "DUALSHOCK®4无线控制器"
+
+msgctxt "SonyPadTester,RestTheControllerFlatToCalibrate"
+msgid "Rest the controller flat to calibrate stationary bias."
+msgstr "将控制器平放以校准静态偏差。"
+
+msgctxt "SonyPadTester,Y0P1R2"
+msgid "Δ Y {0}° P {1}° R {2}°   |   Ori P {3}° Y {4}° R {5}°"
+msgstr "Δ Y {0}° P {1}° R {2}°   /   姿态 P {3}° Y {4}° R {5}°"
+
+msgctxt "SonyPadTester,DualSenseEdgeWirelessController"
+msgid "DualSense Edge® wireless controller"
+msgstr "DualSense Edge®无线控制器"
+
+msgctxt "SonyPadTester,DualSenseWirelessController"
+msgid "DualSense™ wireless controller"
+msgstr "DualSense™无线控制器"
+
+msgctxt "SonyPadTester,GravityAssistedPitchRollTiltCorrection"
+msgid "Gravity-assisted pitch/roll tilt correction on the 3D orientation quaternion (matches Sony tilt correction)."
+msgstr "利用重力校正三维姿态四元数的俯仰和滚转，与Sony倾斜校正一致。"
+
+msgctxt "SonyPadTester,TiltCorrectionOff"
+msgid "Tilt Correction: Off"
+msgstr "倾斜校正：关"
+
+msgctxt "SonyPadTester,TiltCorrectionOn"
+msgid "Tilt Correction: On"
+msgstr "倾斜校正：开"
+
+msgctxt "SonyPadTester,SuppressMicroAngularVelocityNoiseBelow"
+msgid "Suppress micro angular velocity noise below 0.003 rad/s."
+msgstr "抑制低于0.003 rad/s的微小角速度噪声。"
+
+msgctxt "SonyPadTester,GyroDeadbandOff"
+msgid "Gyro Deadband: Off"
+msgstr "陀螺仪死区：关"
+
+msgctxt "SonyPadTester,GyroDeadbandOn"
+msgid "Gyro Deadband: On"
+msgstr "陀螺仪死区：开"
+
+msgctxt "SonyPadTester,TouchPadGestures"
+msgid "Touch Pad & Gestures"
+msgstr "触摸板和手势"
+
+msgctxt "SonyPadTester,ResetAccumulatedTapSwipeAndTouch"
+msgid "Reset accumulated tap, swipe and touch-click counters."
+msgstr "重置轻触、滑动和触摸板键的累计次数。"
+
+msgctxt "SonyPadTester,ClearCounts"
+msgid "Clear Counts"
+msgstr "清零"
+
+msgctxt "SonyPadTester,LiveTriggerLightPreview"
+msgid "Live Trigger & Light Preview"
+msgstr "扳机和光条实时预览"
+
+msgctxt "SonyPadTester,DiscardTheUnsavedGripHapticsDraft"
+msgid "Discard the unsaved Grip Haptics draft and Live Mixer changes?"
+msgstr "要放弃未保存的握把触觉草稿和实时混合器更改吗？"
+
+msgctxt "SonyPadTester,DiscardTheUnsavedChangesInGrip"
+msgid "Discard the unsaved changes in Grip Haptics?"
+msgstr "要放弃握把触觉中未保存的更改吗？"
+
+msgctxt "SonyPadTester,FeedbackResistance"
+msgid "Feedback"
+msgstr "阻力"
+
+msgctxt "SonyPadTester,Weapon"
+msgid "Weapon"
+msgstr "武器"
+
+msgctxt "SonyPadTester,Vibration"
+msgid "Vibration"
+msgstr "震动"
+
+msgctxt "SonyPadTester,Off"
+msgid "Off"
+msgstr "关"
+
+msgctxt "SonyPadTester,ImportPairDialog"
+msgid "Import Pair…"
+msgstr "成对导入…"
+
+msgctxt "SonyPadTester,ChooseEitherSEWavOrVibration"
+msgid "Choose either _SE.wav or _Vibration.wav. Add a grip layer and replace the speaker from time zero. Undo restores both."
+msgstr "选择_SE.wav或_Vibration.wav。添加握把图层并从零时刻替换喇叭轨道。撤销可同时还原两者。"
+
+msgctxt "SonyPadTester,ChooseEitherSEWavOrVibrationWavReplaceBoth"
+msgid "Choose either _SE.wav or _Vibration.wav. Replace both tracks while keeping strength, pan and volume."
+msgstr "选择_SE.wav或_Vibration.wav。替换两条轨道并保留强度、声像和音量。"
+
+msgctxt "SonyPadTester,PairDialog"
+msgid "Pair…"
+msgstr "文件对…"
+
+msgctxt "SonyPadTester,GripsDialog"
+msgid "Grips…"
+msgstr "握把…"
+
+msgctxt "SonyPadTester,SpeakerDialog"
+msgid "Speaker…"
+msgstr "喇叭…"
+
+msgctxt "SonyPadTester,WAVImportRange"
+msgid "WAV import range"
+msgstr "WAV导入范围"
+
+msgctxt "SonyPadTester,FeedbackStandby"
+msgid "Feedback Standby"
+msgstr "反馈待命"
+
+msgctxt "SonyPadTester,StartS"
+msgid "Start (s)"
+msgstr "起点（秒）"
+
+msgctxt "SonyPadTester,LengthS"
+msgid "Length (s)"
+msgstr "长度（秒）"
+
+msgctxt "SonyPadTester,ZeroLengthKeepsTheRestOf"
+msgid "Zero length keeps the rest of the file. Import up to 60 s and 64 MiB per file. For a pair, choose either _SE.wav or _Vibration.wav."
+msgstr "长度为0时保留文件剩余部分。每个文件最长60秒，最大64 MiB。成对导入时选择_SE.wav或_Vibration.wav之一。"
+
+msgctxt "SonyPadTester,FeedbackActive"
+msgid "Feedback Active"
+msgstr "反馈生效中"
+
+msgctxt "SonyPadTester,WeaponStandby"
+msgid "Weapon Standby"
+msgstr "武器待命"
+
+msgctxt "SonyPadTester,SelectEitherSEWavOrVibration"
+msgid "Select either _SE.wav or _Vibration.wav"
+msgstr "选择_SE.wav或_Vibration.wav"
+
+msgctxt "SonyPadTester,ImportGripWAV"
+msgid "Import Grip WAV"
+msgstr "导入握把WAV"
+
+msgctxt "SonyPadTester,ImportSpeakerWAV"
+msgid "Import Speaker WAV"
+msgstr "导入喇叭WAV"
+
+msgctxt "SonyPadTester,WeaponPulling"
+msgid "Weapon Pulling"
+msgstr "正在扣动扳机"
+
+msgctxt "SonyPadTester,WeaponFired"
+msgid "Weapon Fired"
+msgstr "武器已击发"
+
+msgctxt "SonyPadTester,VibStandby"
+msgid "Vib Standby"
+msgstr "震动待命"
+
+msgctxt "SonyPadTester,VibActive"
+msgid "Vib Active"
+msgstr "震动中"
+
+msgctxt "SonyPadTester,ImportGripWAVDialog"
+msgid "Import Grip WAV…"
+msgstr "导入握把WAV…"
+
+msgctxt "SonyPadTester,ImportSpeakerWAVDialog"
+msgid "Import Speaker WAV…"
+msgstr "导入喇叭WAV…"
+
+msgctxt "SonyPadTester,PCMOrFloatWAVUpTo"
+msgid "PCM or float WAV up to 60 seconds. Use Trim WAV to import an excerpt."
+msgstr "最长60秒的PCM或浮点WAV。用“裁剪WAV”导入片段。"
+
+msgctxt "SonyPadTester,Remove"
+msgid "Remove"
+msgstr "移除"
+
+msgctxt "SonyPadTester,NotApplicable"
+msgid "N/A"
+msgstr "不适用"
+
+msgctxt "SonyPadTester,UpTo60SMonoDrives"
+msgid "Up to 60 s. Mono drives both grips. Stereo uses L/R. Quad and 5.1 use the last pair."
+msgstr "最长60秒。单声道驱动双侧，立体声分左右，四声道和5.1使用最后一对声道。"
+
+msgctxt "SonyPadTester,OptionalAddUpTo60S"
+msgid "Optional. Add up to 60 s of sound. Stereo, quad and 5.1 use the front L/R mix."
+msgstr "可选，最长60秒。立体声、四声道和5.1使用前置左右混合。"
+
+msgctxt "SonyPadTester,Mono"
+msgid "Mono"
+msgstr "单声道"
+
+msgctxt "SonyPadTester,Stereo"
+msgid "Stereo"
+msgstr "立体声"
+
+msgctxt "SonyPadTester,LoopBoth"
+msgid "Loop Both"
+msgstr "同时循环"
+
+msgctxt "SonyPadTester,PlayBoth"
+msgid "Play Both"
+msgstr "同时播放"
+
+msgctxt "SonyPadTester,PlaySpeaker"
+msgid "Play Speaker"
+msgstr "播放喇叭"
+
+msgctxt "SonyPadTester,StartTogetherAndRepeatEachMarked"
+msgid "Start together and repeat each marked range or full clip until stopped."
+msgstr "同时启动，重复各标记区间或整个片段直至停止。"
+
+msgctxt "SonyPadTester,AuditionTheSpeakerWAVOnIts"
+msgid "Audition the speaker WAV on its own."
+msgstr "单独试听喇叭WAV。"
+
+msgctxt "SonyPadTester,StartTheSpeakerAndGripsTogether"
+msgid "Start the speaker and grips together once."
+msgstr "同时启动喇叭和握把，播放一次。"
+
+msgctxt "SonyPadTester,MatchTheSoundToTheFirst"
+msgid "Match the sound to the first vibration. Listen to each track alone, then play both together at a low level."
+msgstr "将声音与首次震动对齐。单独试听每条轨道，再以低电平同时播放。"
+
+msgctxt "SonyPadTester,Volume"
+msgid "Volume"
+msgstr "音量"
+
+msgctxt "SonyPadAssetActions,Invalid"
+msgid "Check the asset settings and referenced sources in Sony Gamepad Tester."
+msgstr "请检查Sony控制器测试器中的资产设置和引用源。"
+
+msgctxt "SonyPadAssetActions,Unsupported"
+msgid "The selected controller does not support this effect."
+msgstr "所选控制器不支持此效果。"
+
+msgctxt "SonyPadAssetActions,Failed"
+msgid "Controller preview failed. Check the connection in Tools → Sony Gamepad Tester."
+msgstr "控制器预览失败。请在“工具 → Sony控制器测试器”检查连接。"
+
+msgctxt "SonyPadAssetActions,Playing"
+msgid "Previewing {0} on controller #{1}"
+msgstr "正在控制器#{1}上预览{0}"
+
+msgctxt "SonyPadAssetActions,Stop"
+msgid "Stop"
+msgstr "停止"
+
+msgctxt "SonyPadAssetActions,StopTip"
+msgid "Stop this controller preview."
+msgstr "停止此次控制器预览。"
+
+msgctxt "SonyPadAssetActions,Busy"
+msgid "Stop the current controller test before previewing another asset."
+msgstr "预览其他资产前请停止当前控制器测试。"
+
+msgctxt "SonyPadAssetActions,SilentEffect"
+msgid "Raise grip strength or speaker volume to preview this effect."
+msgstr "请提高握把强度或喇叭音量以预览效果。"
+
+msgctxt "SonyPadAssetActions,BadEffect"
+msgid "Check the grip and speaker tracks in Grip Haptics."
+msgstr "请检查“握把触觉”中的握把和喇叭轨道。"
+
+msgctxt "SonyPadAssetActions,BadMix"
+msgid "Check the layers in Live Mixer. Enable at least one grip or speaker track."
+msgstr "检查实时混合器中的图层。至少启用一条握把或喇叭轨道。"
+
+msgctxt "SonyPadAssetActions,BadTrigger"
+msgid "Choose an active trigger response and a valid duration in Triggers & Effects."
+msgstr "请选择“扳机和效果”中有效的响应和时长。"
+
+msgctxt "SonyPadAssetActions,BadFeedback"
+msgid "Check the Feedback sources, timing and output levels. Enable at least one cue or track."
+msgstr "检查反馈源、时序和输出电平。至少启用一个提示或一条轨道。"
+
+msgctxt "SonyPadTester,LiveStrength01DragOr"
+msgid "Live strength (0–1). Drag or type a value. A selected row adjusts the group."
+msgstr "实时强度（0–1）。拖动或输入数值。调整选中行会作用于整组。"
+
+msgctxt "SonyPadTester,MuteThisCueOrTheSelected"
+msgid "Mute this cue or the selected group (M). Mute wins over solo. Saved with Feedback."
+msgstr "将提示或所选组静音（M）。静音优先于独奏，随反馈保存。"
+
+msgctxt "SonyPadTester,SoloThisCueOrTheSelected"
+msgid "Solo this cue or the selected group (S). Only soloed triggers play. Grip and speaker settings stay unchanged."
+msgstr "独奏此提示或所选组（S）。仅播放独奏扳机，握把与喇叭设置保持不变。"
+
+msgctxt "SonyPadTester,StopCuePreviewSpace"
+msgid "Stop cue preview (Space)."
+msgstr "停止提示预览（空格）。"
+
+msgctxt "SonyPadTester,PreviewOnlyThisCueNowSpace"
+msgid "Preview only this cue now (Space). Ignores mute, solo, delay and loop. Uses the Controller switch."
+msgstr "立即单独预览此提示（空格）。忽略静音、独奏、延迟和循环，遵循控制器开关。"
+
+msgctxt "SonyPadTester,AnotherTestOwnsARequiredTrigger"
+msgid "Another test owns a required trigger. The mix is unchanged."
+msgstr "其他测试占用了所需扳机，混合保持不变。"
+
+msgctxt "SonyPadTester,UnlockOrDeselectTheLockedCues"
+msgid "Unlock or deselect the locked cues first."
+msgstr "请先解锁或取消选择已锁定的提示。"
+
+msgctxt "SonyPadTester,CheckTheStrengthAndSeparateOverlapping"
+msgid "Check the strength and separate overlapping trigger cues."
+msgstr "检查强度并分开重叠的扳机提示。"
+
+msgctxt "SonyPadTester,ThatChangeWouldActivateOverlappingCues"
+msgid "That change would activate overlapping cues. Separate the trigger blocks first."
+msgstr "此更改将激活重叠的提示。请先分开扳机块。"
+
+msgctxt "SonyPadTester,StopTheSequenceBeforePreviewingA"
+msgid "Stop the sequence before previewing a single cue."
+msgstr "预览单个提示前请停止序列。"
+
+msgctxt "SonyPadTester,SelectAControllerWithAdaptiveTriggers"
+msgid "Select a controller with adaptive triggers or uncheck Controller to preview visually."
+msgstr "选择支持自适应扳机的控制器，或取消勾选控制器以可视化预览。"
+
+msgctxt "SonyPadTester,CheckTheCueSTriggerEffect"
+msgid "Check the cue's Trigger Effect, duration and strength, and raise the Triggers level above zero."
+msgstr "检查提示的扳机效果、时长和强度，将扳机电平调至大于0。"
+
+msgctxt "SonyPadTester,StopTheConflictingTriggerTestFirst"
+msgid "Stop the conflicting trigger test first."
+msgstr "请先停止冲突的扳机测试。"
+
+msgctxt "SonyPadTester,Duplicate"
+msgid "Duplicate"
+msgstr "创建副本"
+
+msgctxt "SonyPadTester,PasteCues"
+msgid "Paste cues"
+msgstr "粘贴提示"
+
+msgctxt "SonyPadTester,Move"
+msgid "Move"
+msgstr "移动"
+
+msgctxt "SonyPadTester,TrimEnd"
+msgid "Trim end"
+msgstr "修剪结尾"
+
+msgctxt "SonyPadTester,TrimStart"
+msgid "Trim start"
+msgstr "修剪开头"
+
+msgctxt "SonyPadTester,NudgeEarlier"
+msgid "Nudge earlier"
+msgstr "微调提前"
+
+msgctxt "SonyPadTester,NudgeLater"
+msgid "Nudge later"
+msgstr "微调延后"
+
+msgctxt "SonyPadTester,SetDuration"
+msgid "Set duration"
+msgstr "设置时长"
+
+msgctxt "SonyPadTester,SetStart"
+msgid "Set start"
+msgstr "设置起点"
+
+msgctxt "SonyPadTester,ClearLoop"
+msgid "Clear loop"
+msgstr "清除循环"
+
+msgctxt "SonyPadTester,SetLoop"
+msgid "Set loop"
+msgstr "设置循环"
+
+msgctxt "SonyPadTester,CheckCue0ChooseAnEffect"
+msgid "Check cue {0}. Choose an effect and avoid overlapping the same trigger."
+msgstr "请检查提示{0}。选择效果，避免同一扳机上的提示重叠。"
+
+msgctxt "SonyPadTester,CheckTheAudioDelay"
+msgid "Check the audio delay."
+msgstr "请检查音频延迟。"
+
+msgctxt "SonyPadTester,CheckBothSourceAssetsScalesAnd"
+msgid "Check both source assets, scales and pan."
+msgstr "请检查两个源资产、倍率和声像。"
+
+msgctxt "SonyGamepad,EditFeedback"
+msgid "Edit Sony Feedback"
+msgstr "编辑Sony反馈"
+
+msgctxt "SonyPadTester,ChooseValidTriggerAndHapticSources"
+msgid "Choose valid trigger and haptic sources before saving."
+msgstr "保存前请选择有效的扳机和触觉源。"
+
+msgctxt "SonyGamepad,SaveFeedbackAs"
+msgid "Save Sony Feedback As"
+msgstr "Sony反馈另存为"
+
+msgctxt "SonyPadTester,AssetChangedReloadOrSaveA"
+msgid "Asset changed. Reload or save a separate copy."
+msgstr "资产已更改，请重新加载或另存副本。"
+
+msgctxt "SonyPadTester,TriggerEffect"
+msgid "Trigger effect"
+msgstr "扳机效果"
+
+msgctxt "SonyPadTester,AddCue"
+msgid "Add cue"
+msgstr "添加提示"
+
+msgctxt "SonyPadTester,EditFeedback"
+msgid "Edit feedback"
+msgstr "编辑反馈"
+
+msgctxt "SonyPadTester,UnsavedFeedbackChanges"
+msgid "Unsaved feedback changes."
+msgstr "反馈有未保存的更改。"
+
+msgctxt "SonyPadTester,SaveUpdatesThisFeedbackAssetOnly"
+msgid "Save updates this feedback asset only."
+msgstr "保存仅更新此反馈资产。"
+
+msgctxt "SonyPadTester,ChooseATriggerAndOneHaptic"
+msgid "Choose a trigger and one haptic source below."
+msgstr "请选择下方的扳机和一个触觉源。"
+
+msgctxt "SonyPadTester,HapticEffect"
+msgid "Haptic Effect"
+msgstr "触觉效果"
+
+msgctxt "SonyPadTester,HapticMix"
+msgid "Haptic Mix"
+msgstr "触觉混合"
+
+msgctxt "SonyPadTester,DisableAudioLoop"
+msgid "Disable audio loop"
+msgstr "禁用音频循环"
+
+msgctxt "SonyPadTester,LoopEffectAudio"
+msgid "Loop effect audio"
+msgstr "循环效果音频"
+
+msgctxt "SonyPadTester,RepeatTheSingleEffectSAudio"
+msgid "Repeat the single effect's audio. Mixes keep their own loops. Triggers run once."
+msgstr "重复单个效果的音频。混合保留自身循环，扳机仅执行一次。"
+
+msgctxt "SonyPadTester,AudioStartS"
+msgid "Audio start (s)"
+msgstr "音频起点（秒）"
+
+msgctxt "SonyPadTester,MoveGripsAndSoundTogetherAlign"
+msgid "Move grips and sound together. Align the first impact with visible contact and trim leading silence in the WAV."
+msgstr "同时移动握把和声音。将首次冲击对齐画面接触时刻，裁去WAV开头的静音。"
+
+msgctxt "SonyPadTester,AudioStart"
+msgid "Audio start"
+msgstr "音频起点"
+
+msgctxt "SonyPadTester,ChooseATriggerEffectFirst"
+msgid "Choose a Trigger Effect first."
+msgstr "请先选择扳机效果。"
+
+msgctxt "SonyPadTester,CopyTriggerCuesInThisTester"
+msgid "Copy trigger cues in this tester first."
+msgstr "请先在本测试器中复制扳机提示。"
+
+msgctxt "SonyPadTester,SelectANumberedTriggerCueFirst"
+msgid "Select a numbered trigger cue first."
+msgstr "请先选择带编号的扳机提示。"
+
+msgctxt "SonyPadTester,Cue1IsRequiredCtrlClick"
+msgid "Cue 1 is required. Ctrl-click it to deselect it before removing other cues."
+msgstr "提示1为必需项。移除其他提示前请按Ctrl单击以取消选中提示1。"
+
+msgctxt "SonyPadTester,ChooseValidEffectsAndResolveAny"
+msgid "Choose valid effects and resolve any trigger overlaps first."
+msgstr "请先选择有效效果，解决扳机重叠问题。"
+
+msgctxt "SonyPadTester,MoveBlockedByATriggerOverlap"
+msgid "Move blocked by a trigger overlap or the 0–60 s start range."
+msgstr "扳机重叠或起点超出0–60秒，无法移动。"
+
+msgctxt "SonyPadTester,CopiedTriggerCuesPlaceThePlayhead"
+msgid "Copied trigger cues. Place the playhead, then paste here or in another Feedback asset."
+msgstr "已复制扳机提示。定位播放头后粘贴到此处或其他反馈资产。"
+
+msgctxt "SonyPadTester,NoCuesAddedCheckForOverlaps"
+msgid "No cues added. Check for overlaps, missing effects or starts beyond 60 s."
+msgstr "未添加提示。检查是否重叠、缺少效果或起点超过60秒。"
+
+msgctxt "SonyPadTester,TriggerCues"
+msgid "Trigger cues"
+msgstr "扳机提示"
+
+msgctxt "SonyPadTester,Cue"
+msgid "+ Cue"
+msgstr "+ 提示"
+
+msgctxt "SonyPadTester,AppendTheActiveResponseAfterThe"
+msgid "Append the active response after the last cue. Duplicate repeats the entire selection."
+msgstr "将当前响应追加到最后一个提示之后。创建副本会重复全部所选项。"
+
+msgctxt "SonyPadTester,ChangeBlockedCheckTheSelectedCues"
+msgid "Change blocked. Check the selected cues for overlap or out-of-range values."
+msgstr "无法更改。请检查所选提示是否重叠或超出范围。"
+
+msgctxt "SonyPadTester,Cue0StartS"
+msgid "Cue {0} start (s)"
+msgstr "提示{0}起点（秒）"
+
+msgctxt "SonyPadTester,Mixed"
+msgid "Mixed"
+msgstr "多个值"
+
+msgctxt "SonyPadTester,TheActiveCueSSourceSelect"
+msgid "The active cue's source. Select just this cue to replace it."
+msgstr "当前提示的源。仅选中此提示即可替换。"
+
+msgctxt "SonyPadTester,TriggerEffectLabel"
+msgid "Trigger Effect"
+msgstr "扳机效果"
+
+msgctxt "SonyPadTester,OnlyThisCue"
+msgid "Only this cue"
+msgstr "仅此提示"
+
+msgctxt "SonyPadTester,Select"
+msgid "Select"
+msgstr "选择"
+
+msgctxt "SonyPadTester,SelectJustTheCueShownHere"
+msgid "Select just the cue shown here to edit its Trigger Effect."
+msgstr "仅选择此提示以编辑它的扳机效果。"
+
+msgctxt "SonyPadTester,DiscardUnsavedChangesToSonyFeedback"
+msgid "Discard unsaved changes to Sony Feedback?"
+msgstr "要放弃Sony反馈中未保存的更改吗？"
+
+msgctxt "SonyPadTester,SetTheActiveCueSStart"
+msgid "Set the active cue's start and shift the selection by the same amount."
+msgstr "设置活动提示起点，并将所选项移动相同距离。"
+
+msgctxt "SonyPadTester,SetAllSelectedDurationsZeroUses"
+msgid "Set all selected durations. Zero uses each source duration."
+msgstr "设置所有选中项的时长。0使用各源时长。"
+
+msgctxt "SonyPadTester,AdjustTheSelectedCuesDuringPlayback"
+msgid "Adjust the selected cues during playback. Zero silences them until you raise the strength."
+msgstr "播放时调整所选提示。设为0将静音，直到调高强度。"
+
+msgctxt "SonyPadTester,AdjustAllTriggerResponsesDuringPlayback"
+msgid "Adjust all trigger responses during playback."
+msgstr "播放时调整所有扳机响应。"
+
+msgctxt "SonyPadTester,Triggers"
+msgid "Triggers"
+msgstr "扳机"
+
+msgctxt "SonyPadTester,SeparateOverlappingTriggerCuesBeforeRaising"
+msgid "Separate overlapping trigger cues before raising the trigger level."
+msgstr "请分开重叠扳机提示后再调高扳机电平。"
+
+msgctxt "SonyPadTester,ScaleAllEnabledGripLayersIf"
+msgid "Scale all enabled grip layers. If a hit gets buried, lower the competing texture in Live Mixer first."
+msgstr "缩放所有已启用的握把图层。冲击被掩盖时，先在实时混合器降低其他纹理强度。"
+
+msgctxt "SonyPadTester,CompareTheImpactWithAndWithout"
+msgid "Compare the impact with and without sound. Zero skips the speaker so you can judge the grips alone."
+msgstr "比较有声和无声的冲击。设为0可关闭喇叭，仅感受握把。"
+
+msgctxt "SonyPadTester,OffsetTheAuthoredGripBalance"
+msgid "Offset the authored grip balance."
+msgstr "调整原有握把平衡的偏移量。"
+
+msgctxt "SonyPadTester,PanOffset"
+msgid "Pan offset"
+msgstr "声像偏移"
+
+msgctxt "SonyPadTester,CheckTheSelectedRangeAndFeedback"
+msgid "Check the selected range and feedback sources."
+msgstr "请检查所选范围和反馈源。"
+
+msgctxt "SonyPadTester,StopTheConflictingPreviewBeforePlaying"
+msgid "Stop the conflicting preview before playing feedback."
+msgstr "播放反馈前请停止冲突的预览。"
+
+msgctxt "SonyPadTester,CheckCueTimingAndSourceSettings"
+msgid "Check cue timing and source settings."
+msgstr "请检查提示时序和源设置。"
+
+msgctxt "SonyPadTester,TriggerOnlyStatus"
+msgid "{0}  ·  {1}  ·  {2} / {3} s  ·  {4}  ·  Triggers only"
+msgstr "{0} · {1} · {2} / {3}秒 · {4} · 仅扳机"
+
+msgctxt "SonyPadTester,CuePreview"
+msgid "Cue preview"
+msgstr "预览提示"
+
+msgctxt "SonyPadTester,Paused"
+msgid "Paused"
+msgstr "已暂停"
+
+msgctxt "SonyPadTester,Controller"
+msgid "Controller"
+msgstr "控制器"
+
+msgctxt "SonyPadTester,Visual"
+msgid "Visual"
+msgstr "可视化"
+
+msgctxt "SonyPadTester,ChooseATriggerEffectAndOne"
+msgid "Choose a Trigger Effect and one haptic source."
+msgstr "请选择扳机效果和一个触觉源。"
+
+msgctxt "SonyPadTester,CheckTheTriggerCuesBeforePlayback"
+msgid "Check the trigger cues before playback."
+msgstr "请检查扳机提示后再播放。"
+
+msgctxt "SonyPadTester,Looping"
+msgid "Looping"
+msgstr "循环中"
+
+msgctxt "SonyPadTester,LoopPaused"
+msgid "Loop paused"
+msgstr "循环已暂停"
+
+msgctxt "SonyPadTester,VisualOnly"
+msgid "Visual only"
+msgstr "仅可视化"
+
+msgctxt "SonyPadTester,PausedDragThePlayheadToChange"
+msgid "Paused. Drag the playhead to change the resume position."
+msgstr "已暂停。拖动播放头更改继续播放的位置。"
+
+msgctxt "SonyPadTester,PlayingOnTheControllerAdjustStrength"
+msgid "Playing on the controller. Adjust strength, mute or solo without interrupting playback."
+msgstr "正在控制器上播放。可不中断播放调整强度、静音和独奏。"
+
+msgctxt "SonyPadTester,VisualPreviewOnlyAdjustStrengthMute"
+msgid "Visual preview only. Adjust strength, mute or solo as the playhead moves."
+msgstr "仅可视化预览。播放头移动时可调整强度、静音或独奏。"
+
+msgctxt "SonyPadTester,NoActiveOutputsCheckMuteSolo"
+msgid "No active outputs. Check mute, solo and levels, or preview a cue with Space."
+msgstr "无活动输出。检查静音、独奏和电平，或按空格预览提示。"
+
+msgctxt "SonyPadTester,OnlyMutedCuesRemainRewindTo"
+msgid "Only muted cues remain. Rewind to play the sequence, or press Space to preview the active cue."
+msgstr "仅剩静音提示。回退以播放序列，或按空格预览当前提示。"
+
+msgctxt "SonyPadTester,TheLoopContainsNoActiveCues"
+msgid "The loop contains no active cues. Move its endpoints or clear the selection."
+msgstr "循环内无活动提示。请移动端点或清除选择。"
+
+msgctxt "SonyPadTester,SelectionIncludesLockedCuesUnlockThem"
+msgid "Selection includes locked cues. Unlock them or select only unlocked cues to edit."
+msgstr "所选提示中有锁定项。请解锁或仅选择未锁定的提示。"
+
+msgctxt "SonyPadTester,MMutesSSolosSpacePreviews"
+msgid "M mutes. S solos. Space previews one cue. F2 renames. Ctrl+L toggles locks."
+msgstr "M静音，S独奏，空格预览单个提示，F2重命名，Ctrl+L切换锁定。"
+
+msgctxt "SonyPadTester,SelectADualSenseOrUseVisual"
+msgid "Select a DualSense or use visual playback."
+msgstr "选择DualSense或使用可视化播放。"
+
+msgctxt "SonyPadTester,AdaptiveTriggersAreUnavailable"
+msgid "Adaptive triggers are unavailable."
+msgstr "自适应扳机不可用。"
+
+msgctxt "SonyPadTester,CheckSonyPadEnableHapticsAndTheControllerAudio"
+msgid "Check -SonyPadEnableHaptics and the controller audio route."
+msgstr "请检查-SonyPadEnableHaptics和控制器音频路径。"
+
+msgctxt "SonyPadTester,PlaySendsTheRemainingCuesTo"
+msgid "Play sends the remaining cues to the selected controller."
+msgstr "播放会将剩余提示发送到所选控制器。"
+
+msgctxt "SonyPadTester,CtrlClickTogglesCuesShiftClick"
+msgid "Ctrl-click toggles cues. Shift-click selects by time. Drag to move or trim the selection. Shift+drag selects a loop."
+msgstr "Ctrl+单击切换提示，Shift+单击按时间选择。拖动移动或修剪，Shift+拖动选择循环。"
+
+msgctxt "SonyPadTester,EnableControllerOutputLeaveUncheckedFor"
+msgid "Enable controller output. Leave unchecked for visual playback."
+msgstr "启用控制器输出。取消勾选则仅可视化播放。"
+
+msgctxt "SonyPadTester,PlayFeedback"
+msgid "Play Feedback"
+msgstr "播放反馈"
+
+msgctxt "SonyPadTester,PlayVisual"
+msgid "Play Visual"
+msgstr "可视化播放"
+
+msgctxt "SonyPadTester,Pause"
+msgid "Pause"
+msgstr "暂停"
+
+msgctxt "SonyPadTester,Resume"
+msgid "Resume"
+msgstr "继续"
+
+msgctxt "SonyPadTester,Stop"
+msgid "Stop"
+msgstr "停止"
+
+msgctxt "SonyPadTester,ReturnToTheBeginningWithoutChanging"
+msgid "Return to the beginning without changing the playback state."
+msgstr "保持播放状态并返回开头。"
+
+msgctxt "SonyPadTester,OldestRetainedState"
+msgid "Oldest retained state"
+msgstr "最早保留的状态"
+
+msgctxt "SonyPadTester,LoadedFeedback"
+msgid "Loaded feedback"
+msgstr "已加载反馈"
+
+msgctxt "SonyPadTester,NewFeedback"
+msgid "New feedback"
+msgstr "新建反馈"
+
+msgctxt "SonyPadTester,CueGroupAction"
+msgid "{0} · {1} cues"
+msgstr "{0} · {1}个提示"
+
+msgctxt "SonyPadTester,CueAction"
+msgid "{0} · Cue {1}"
+msgstr "{0} · 提示{1}"
+
+msgctxt "SonyPadTester,SourceDuration"
+msgid "Source duration"
+msgstr "源时长"
+
+msgctxt "SonyPadTester,SetStrength"
+msgid "Set strength"
+msgstr "设置强度"
+
+msgctxt "SonyPadTester,SetStrengthCue0"
+msgid "Set strength · Cue {0}"
+msgstr "设置强度 · 提示{0}"
+
+msgctxt "SonyPadTester,RenameCue01"
+msgid "Rename cue {0} · {1}"
+msgstr "重命名提示{0} · {1}"
+
+msgctxt "SonyPadTester,CueColor"
+msgid "Cue color"
+msgstr "提示颜色"
+
+msgctxt "SonyPadTester,Lock"
+msgid "Lock"
+msgstr "锁定"
+
+msgctxt "SonyPadTester,Unlock"
+msgid "Unlock"
+msgstr "解锁"
+
+msgctxt "SonyPadTester,Value0Cue1"
+msgid "{0} · Cue {1}"
+msgstr "{0} · 提示{1}"
+
+msgctxt "SonyPadTester,Reorder"
+msgid "Reorder"
+msgstr "重新排序"
+
+msgctxt "SonyPadTester,Cue0"
+msgid "Cue {0}"
+msgstr "提示{0}"
+
+msgctxt "SonyPadTester,Mute"
+msgid "Mute"
+msgstr "静音"
+
+msgctxt "SonyPadTester,Unmute"
+msgid "Unmute"
+msgstr "取消静音"
+
+msgctxt "SonyPadTester,ClearSolo"
+msgid "Clear solo"
+msgstr "取消独奏"
+
+msgctxt "SonyPadTester,Solo"
+msgid "Solo"
+msgstr "独奏"
+
+msgctxt "SonyPadTester,CouldNotCreateTheAssetChoose"
+msgid "Could not create the asset. Choose a new name in a writable folder."
+msgstr "无法创建资产。请在可写文件夹中指定新名称。"
+
+msgctxt "SonyPadTester,Saved0"
+msgid "Saved {0}."
+msgstr "已保存{0}。"
+
+msgctxt "SonyPadTester,ChangesAreInTheEditorBut"
+msgid "Changes are in the editor but were not saved to disk. Retry Save or use Save As."
+msgstr "更改仍在编辑器中，尚未写入磁盘。请重试保存或另存为。"
+
+msgctxt "SonyGamepad,EditGrip"
+msgid "Edit Haptic Effect"
+msgstr "编辑触觉效果"
+
+msgctxt "SonyPadTester,CorrectTheInvalidSettingsBeforeSaving"
+msgid "Correct the invalid settings before saving."
+msgstr "保存前请修正无效设置。"
+
+msgctxt "SonyGamepad,SaveGripAs"
+msgid "Save Haptic Effect As"
+msgstr "触觉效果另存为"
+
+msgctxt "SonyPadTester,TheAssetChangedReloadItOr"
+msgid "The asset changed. Reload it or use Save As to keep this version."
+msgstr "资产已更改。重新加载或使用“另存为”保留此版本。"
+
+msgctxt "SonyPadTester,ImportAGripWAVOrChoose"
+msgid "Import a grip WAV or choose a different source."
+msgstr "导入握把WAV或选择其他源。"
+
+msgctxt "SonyPadTester,InvalidSettingsCheckTheSourceStrength"
+msgid "Invalid settings. Check the source, strength, pan and pulse ranges."
+msgstr "设置无效。请检查源、强度、声像和脉冲范围。"
+
+msgctxt "SonyPadTester,InvalidSpeakerTrackReplaceItOr"
+msgid "Invalid speaker track. Replace it or check its volume."
+msgstr "喇叭轨道无效。请替换轨道或检查音量。"
+
+msgctxt "SonyPadTester,RenameGrip"
+msgid "Rename grip"
+msgstr "重命名握把"
+
+msgctxt "SonyPadTester,ChangeColor"
+msgid "Change color"
+msgstr "更改颜色"
+
+msgctxt "SonyPadTester,SelectedGrips"
+msgid "Selected grips"
+msgstr "所选握把"
+
+msgctxt "SonyPadTester,LockGrip"
+msgid "Lock grip"
+msgstr "锁定握把"
+
+msgctxt "SonyPadTester,UnlockGrip"
+msgid "Unlock grip"
+msgstr "解锁握把"
+
+msgctxt "SonyPadTester,LockSelectedGrips"
+msgid "Lock selected grips"
+msgstr "锁定所选握把"
+
+msgctxt "SonyPadTester,UnlockSelectedGrips"
+msgid "Unlock selected grips"
+msgstr "解锁所选握把"
+
+msgctxt "SonyPadTester,UnlockTheSelectionBeforeMovingIt"
+msgid "Unlock the selection before moving it."
+msgstr "移动前请解锁所选项。"
+
+msgctxt "SonyPadTester,DragAboveOrBelowAnotherRow"
+msgid "Drag above or below another row. Selected rows move together without shifting their start times."
+msgstr "拖至其他行上方或下方。所选行一起移动，起点保持不变。"
+
+msgctxt "SonyPadTester,SetTheColorASelectedRow"
+msgid "Set the color. A selected row colors the whole selection."
+msgstr "设置颜色。选中行会将颜色应用到所有选中项。"
+
+msgctxt "SonyPadTester,UnnamedCue"
+msgid "Unnamed cue"
+msgstr "未命名提示"
+
+msgctxt "SonyPadTester,UnnamedGrip"
+msgid "Unnamed grip"
+msgstr "未命名握把"
+
+msgctxt "SonyPadTester,LayerRenameHint"
+msgid "Double-click or press F2 to rename. Ctrl toggles a row. Shift selects a range."
+msgstr "双击或按F2重命名。Ctrl切换行选择，Shift选择范围。"
+
+msgctxt "SonyPadTester,EnterANameOnOneLine"
+msgid "Enter a name on one line."
+msgstr "请输入单行名称。"
+
+msgctxt "SonyPadTester,LayerColor"
+msgid "Layer color"
+msgstr "图层颜色"
+
+msgctxt "SonyPadTester,FollowTheRowPosition"
+msgid "Follow the row position."
+msgstr "随行位置变化。"
+
+msgctxt "SonyPadTester,FollowTheTriggerSide"
+msgid "Follow the trigger side."
+msgstr "随扳机侧别变化。"
+
+msgctxt "SonyPadTester,KeepThisColorWhenMovingThe"
+msgid "Keep this color when moving the row."
+msgstr "移动行时保留此颜色。"
+
+msgctxt "SonyPadTester,Cues"
+msgid "cues"
+msgstr "提示"
+
+msgctxt "SonyPadTester,GripsLabel"
+msgid "grips"
+msgstr "握把"
+
+msgctxt "SonyPadTester,Move01"
+msgid "Move {0} {1}"
+msgstr "移动{0}个{1}"
+
+msgctxt "SonyPadTester,UnlockThisRowForEditingCtrl"
+msgid "Unlock this row for editing. Ctrl+L toggles the selection."
+msgstr "解锁此行以编辑。Ctrl+L切换所选项的锁定状态。"
+
+msgctxt "SonyPadTester,LockThisRowAgainstEditsAnd"
+msgid "Lock this row against edits and removal. Ctrl+L toggles the selection."
+msgstr "锁定此行以防编辑和移除。Ctrl+L切换所选项的锁定状态。"
+
+msgctxt "SonyPadTester,AddLoopingRain"
+msgid "Add looping Rain"
+msgstr "添加循环雨滴"
+
+msgctxt "SonyPadTester,AddLoopingSpeaker"
+msgid "Add looping speaker"
+msgstr "添加喇叭循环"
+
+msgctxt "SonyPadTester,SetDelaysAndFades"
+msgid "Set delays and fades"
+msgstr "设置延迟和渐变"
+
+msgctxt "SonyPadTester,LoopSelectionHint"
+msgid "{0}  {1} – {2} s. Stop Mix keeps the selected region."
+msgstr "{0}  {1}–{2}秒。停止混合后保留所选区间。"
+
+msgctxt "SonyPadTester,TheLoopContainsNoTracksDrag"
+msgid "The loop contains no tracks. Drag a blue boundary to include a clip."
+msgstr "循环内无轨道。请拖动蓝色边界以包含片段。"
+
+msgctxt "SonyPadTester,NoTracksRemainHereSelectAn"
+msgid "No tracks remain here. Select an earlier time or use Play All."
+msgstr "此处已无剩余轨道。选择更早时间或使用“全部播放”。"
+
+msgctxt "SonyPadTester,ShowingTheNext250MsPlay"
+msgid "Showing the next 250 ms. Play From Here starts at the orange marker."
+msgstr "显示接下来的250 ms。“从此处播放”从橙色标记开始。"
+
+msgctxt "SonyPadTester,ResumeContinuesAtTheWhitePlayhead"
+msgid "Resume continues at the white playhead. Play From Here returns to the orange marker."
+msgstr "“继续”从白色播放头开始，“从此处播放”返回橙色标记。"
+
+msgctxt "SonyPadTester,PreviewTheMixWithoutSendingVibration"
+msgid "Preview the mix without sending vibration or sound to a controller."
+msgstr "预览混合，不向控制器发送震动或声音。"
+
+msgctxt "SonyPadTester,StopTheActiveGripOrRumble"
+msgid "Stop the active grip or rumble test before starting the mix."
+msgstr "开始混合前请停止当前握把或马达震动测试。"
+
+msgctxt "SonyPadTester,SynchronizedAudioUnavailableMuteTheSpeaker"
+msgid "Synchronized audio unavailable. Mute the speaker to play grips only."
+msgstr "同步音频不可用。静音喇叭以仅播放握把。"
+
+msgctxt "SonyPadTester,StopTheSpeakerTestOrMute"
+msgid "Stop the speaker test or mute the speaker to play grips only."
+msgstr "停止喇叭测试或静音喇叭以仅播放握把。"
+
+msgctxt "SonyPadTester,PlayAllStartsGripsAndSpeaker"
+msgid "Play All starts grips and speaker together. Start with low levels."
+msgstr "“全部播放”同时启动握把和喇叭。请从低电平开始。"
+
+msgctxt "SonyPadTester,SendsTheGripsToTheSelected"
+msgid "Sends the grips to the selected controller. Start with low strengths."
+msgstr "向所选控制器发送握把输出。请从低强度开始。"
+
+msgctxt "SonyPadTester,StartsIn0S"
+msgid "Starts in {0} s"
+msgstr "{0}秒后开始"
+
+msgctxt "SonyPadTester,Ready"
+msgid "Ready"
+msgstr "就绪"
+
+msgctxt "SonyPadTester,Ducked"
+msgid "Ducked"
+msgstr "已压低"
+
+msgctxt "SonyPadTester,Playing"
+msgid "Playing"
+msgstr "正在播放"
+
+msgctxt "SonyPadTester,Play"
+msgid "Play"
+msgstr "播放"
+
+msgctxt "SonyPadTester,Restart"
+msgid "Restart"
+msgstr "重新播放"
+
+msgctxt "SonyPadTester,PlayThisLayerIndependentlyStopRegion"
+msgid "Play this layer independently. Stop region playback or resume a paused mix first."
+msgstr "单独播放此图层。请先停止区间播放或继续暂停的混合。"
+
+msgctxt "SonyPadTester,StopAndRemoveThisLayerThe"
+msgid "Stop and remove this layer. The source stays unchanged."
+msgstr "停止并移除此图层。源保持不变。"
+
+msgctxt "SonyPadTester,Loop"
+msgid "Loop"
+msgstr "循环"
+
+msgctxt "SonyPadTester,RepeatTheEmbeddedWAVLoopOr"
+msgid "Repeat the embedded WAV loop or the full clip. Turn off to play through the tail."
+msgstr "重复WAV内置循环或整个片段。关闭可播放至结尾。"
+
+msgctxt "SonyPadTester,SilenceThisLayerWhileItsClock"
+msgid "Silence this layer while its clock runs. If a buried hit comes back, reduce this layer’s strength."
+msgstr "保持计时并静音此图层。若被掩盖的冲击恢复，请降低该图层强度。"
+
+msgctxt "SonyPadTester,PreviewOnlySoloedLayersMuteStill"
+msgid "Preview only soloed layers. Mute still applies."
+msgstr "仅预览独奏图层，静音仍然生效。"
+
+msgctxt "SonyPadTester,Priority"
+msgid "Priority"
+msgstr "优先级"
+
+msgctxt "SonyPadTester,HigherPrioritiesSoftenLowerOnesDuring"
+msgid "Higher priorities soften lower ones during active vibration. Give a landing priority over road texture if the hit is getting lost."
+msgstr "震动时高优先级图层会压低低优先级图层。若着地冲击不明显，请让其优先于路面纹理。"
+
+msgctxt "SonyPadTester,Value0IsSilent1IsFull"
+msgid "0 is silent. 1 is full level."
+msgstr "0为静音，1为最大音量。"
+
+msgctxt "SonyPadTester,Value1Left0BothGrips1"
+msgid "−1 left, 0 both grips, +1 right."
+msgstr "−1为左握把，0为双侧，+1为右握把。"
+
+msgctxt "SonyPadTester,DiscardTheUnsavedChangesInLive"
+msgid "Discard the unsaved changes in Live Mixer?"
+msgstr "要放弃实时混合器中未保存的更改吗？"
+
+msgctxt "SonyPadTester,SaveANewSonyHapticMix"
+msgid "Save a new Sony Haptic Mix with all rows and their current settings."
+msgstr "将所有行及其当前设置保存为新的Sony触觉混合。"
+
+msgctxt "SonyPadTester,UpdateTheSelectedMixAndSave"
+msgid "Update the selected mix and save its package. Original grip effects stay unchanged."
+msgstr "更新所选混合并保存其包。原握把效果保持不变。"
+
+msgctxt "SonyPadTester,SonyHapticMix"
+msgid "Sony Haptic Mix"
+msgstr "Sony触觉混合"
+
+msgctxt "SonyPadTester,LoadASavedMixPlaybackStays"
+msgid "Load a saved mix. Playback stays stopped until you press Play."
+msgstr "加载已保存的混合。按下播放前保持停止。"
+
+msgctxt "SonyPadTester,CouldNotLoadTheSelectedMix"
+msgid "Could not load the selected mix."
+msgstr "无法加载所选混合。"
+
+msgctxt "SonyPadTester,New"
+msgid "New"
+msgstr "新建"
+
+msgctxt "SonyPadTester,StartABlankMixWithoutChanging"
+msgid "Start a blank mix without changing the saved asset."
+msgstr "新建空混合，不更改已保存资产。"
+
+msgctxt "SonyPadTester,Unsaved"
+msgid "Unsaved"
+msgstr "未保存"
+
+msgctxt "SonyPadTester,TheWorkingMixHasUnsavedChanges"
+msgid "The working mix has unsaved changes."
+msgstr "当前混合有未保存的更改。"
+
+msgctxt "SonyPadTester,LoopSpeaker"
+msgid "Loop speaker"
+msgstr "循环喇叭"
+
+msgctxt "SonyPadTester,MuteSpeaker"
+msgid "Mute speaker"
+msgstr "喇叭静音"
+
+msgctxt "SonyPadTester,OptionalWAVUpTo60S"
+msgid "Optional  ·  WAV up to 60 s"
+msgstr "可选 · WAV最长60秒"
+
+msgctxt "SonyPadTester,SpeakerWAV"
+msgid "Speaker WAV"
+msgstr "喇叭WAV"
+
+msgctxt "SonyPadTester,OneSharedCueForTheWhole"
+msgid "One shared cue for the whole mix"
+msgstr "整个混合共用一个提示"
+
+msgctxt "SonyPadTester,StartsWithPlayAll"
+msgid "Starts with Play All"
+msgstr "随“全部播放”启动"
+
+msgctxt "SonyPadTester,ImportWAV"
+msgid "Import WAV"
+msgstr "导入WAV"
+
+msgctxt "SonyPadTester,UseDraft"
+msgid "Use Draft"
+msgstr "使用草稿"
+
+msgctxt "SonyPadTester,CopyTheSpeakerWAVAndVolume"
+msgid "Copy the speaker WAV and volume from Grip Haptics."
+msgstr "从握把触觉复制喇叭WAV和音量。"
+
+msgctxt "SonyPadTester,RepeatTheSpeakerSEmbeddedWAV"
+msgid "Repeat the speaker's embedded WAV loop or the full cue independently."
+msgstr "独立重复喇叭WAV内置循环或整个提示。"
+
+msgctxt "SonyPadTester,SilenceTheCueAMutedCue"
+msgid "Silence the cue. A muted cue is skipped on Play All."
+msgstr "静音此提示。“全部播放”会跳过静音提示。"
+
+msgctxt "SonyPadTester,SilenceTheGripsForThisPreview"
+msgid "Silence the grips for this preview only."
+msgstr "仅在此次预览中静音握把。"
+
+msgctxt "SonyPadTester,Continuous"
+msgid "Continuous"
+msgstr "连续"
+
+msgctxt "SonyPadTester,Align"
+msgid "Align"
+msgstr "对齐"
+
+msgctxt "SonyPadTester,Sequence"
+msgid "Sequence"
+msgstr "依次排列"
+
+msgctxt "SonyPadTester,UnlockTheAffectedGripsBeforeArranging"
+msgid "Unlock the affected grips before arranging them."
+msgstr "排列前请解锁相关握把。"
+
+msgctxt "SonyPadTester,Pulse0Hz"
+msgid "Pulse  ·  {0} Hz"
+msgstr "脉冲 · {0} Hz"
+
+msgctxt "SonyPadTester,SequenceTheSelectedGripsInRow"
+msgid "Sequence the selected grips in row order from their earliest start."
+msgstr "从最早起点开始，按行顺序排列所选握把。"
+
+msgctxt "SonyPadTester,AlignTheSelectedGripsToTheir"
+msgid "Align the selected grips to their earliest start."
+msgstr "将所选握把对齐到最早起点。"
+
+msgctxt "SonyPadTester,SequenceAllGripsFromZeroAn"
+msgid "Sequence all grips from zero. An endless loop counts as one pass."
+msgstr "从零开始依次排列所有握把。无限循环计一次。"
+
+msgctxt "SonyPadTester,SetAllGripStartsToZero"
+msgid "Set all grip starts to zero. Select two or more to align only those grips."
+msgstr "将全部握把起点设为零。选择两个或更多时仅对齐所选项。"
+
+msgctxt "SonyPadTester,GripWAV"
+msgid "Grip WAV"
+msgstr "握把WAV"
+
+msgctxt "SonyPadTester,DragToScrubShiftDragTo"
+msgid "Drag to scrub. Shift+drag to select a loop or drag a blue boundary to resize it. Ctrl+wheel zooms."
+msgstr "拖动定位，Shift+拖动选择循环，拖动蓝色边界调整范围。Ctrl+滚轮缩放。"
+
+msgctxt "SonyPadTester,CtrlClickToToggleShiftClick"
+msgid "Ctrl-click to toggle, Shift-click for a range. Drag a selected clip to move the group."
+msgstr "Ctrl+单击切换选择，Shift+单击选择范围。拖动所选片段移动整组。"
+
+msgctxt "SonyPadTester,DragOrClickToMoveThe"
+msgid "Drag or click to move the shared speaker cue independently."
+msgstr "拖动或单击可单独移动共用喇叭提示。"
+
+msgctxt "SonyPadTester,MoveThisClipAndAnyOther"
+msgid "Move this clip and any other selected grips together, keeping their spacing."
+msgstr "保持间距，将此片段与所选握把一起移动。"
+
+msgctxt "SonyPadTester,MaximumPlayingTimeAfterTheDelay"
+msgid "Maximum playing time after the delay. Zero uses the full clip or loops indefinitely."
+msgstr "延迟后的最长播放时间。0播放整个片段或无限循环。"
+
+msgctxt "SonyPadTester,FadeInOnceAfterTheDelay"
+msgid "Fade in once after the delay, in seconds."
+msgstr "延迟后淡入一次的时间（秒）。"
+
+msgctxt "SonyPadTester,FadeInS"
+msgid "Fade in (s)"
+msgstr "淡入（秒）"
+
+msgctxt "SonyPadTester,FadeIntoSilenceAtTheEnd"
+msgid "Fade into silence at the end. Set a length for a timed loop."
+msgstr "结尾淡出至静音。定时循环请设置长度。"
+
+msgctxt "SonyPadTester,FadeOutS"
+msgid "Fade out (s)"
+msgstr "淡出（秒）"
+
+msgctxt "SonyPadTester,AddWindHeavyHit"
+msgid "Add Wind + Heavy Hit"
+msgstr "添加风和重击"
+
+msgctxt "SonyPadTester,FreezeOrContinueAllActiveTracks"
+msgid "Freeze or continue all active tracks at their current positions."
+msgstr "在当前位置暂停或继续所有活动轨道。"
+
+msgctxt "SonyPadTester,PlayheadAndFullTimelineSpanContinuous"
+msgid "Playhead and full timeline span. Continuous loops can run past the ruler."
+msgstr "播放头与时间轴总跨度。持续循环可超出标尺。"
+
+msgctxt "SonyPadTester,ScrubSilentlyMovingThePlayheadStops"
+msgid "Scrub silently. Moving the playhead stops playback and sets the start marker."
+msgstr "静默定位。移动播放头会停止播放并设置起始标记。"
+
+msgctxt "SonyPadTester,MarkerS"
+msgid "Marker (s)"
+msgstr "标记（秒）"
+
+msgctxt "SonyPadTester,PreviewStartInSecondsThisMarker"
+msgid "Preview start in seconds. This marker is never saved to the mix."
+msgstr "预览起点（秒）。此标记不会保存到混合。"
+
+msgctxt "SonyPadTester,PlayFromHere"
+msgid "Play From Here"
+msgstr "从此处播放"
+
+msgctxt "SonyPadTester,PlayFromTheOrangeMarkerSkip"
+msgid "Play from the orange marker. Skip completed tracks and preserve the remaining delays and fades."
+msgstr "从橙色标记播放。跳过已完成轨道，保留剩余延迟和渐变。"
+
+msgctxt "SonyPadTester,LiveOutput"
+msgid "Live output"
+msgstr "实时输出"
+
+msgctxt "SonyPadTester,FromMarker"
+msgid "From marker"
+msgstr "从标记开始"
+
+msgctxt "SonyPadTester,LastOutput"
+msgid "Last output"
+msgstr "上次输出"
+
+msgctxt "SonyPadTester,MixOutput"
+msgid "Mix output"
+msgstr "混合输出"
+
+msgctxt "SonyPadTester,MixerPlotHeader"
+msgid "{0}   ·   250 ms   ·   48 kHz"
+msgstr "{0} · 250 ms · 48 kHz"
+
+msgctxt "SonyPadTester,VisualOnlyLabel"
+msgid "Visual Only"
+msgstr "仅可视化"
+
+msgctxt "SonyPadTester,RemoveALayerBeforeAddingAnother"
+msgid "Remove a layer before adding another."
+msgstr "请先移除一个图层再添加。"
+
+msgctxt "SonyPadTester,ThisEffectHasNoValidGrip"
+msgid "This effect has no valid grip waveform."
+msgstr "此效果没有有效握把波形。"
+
+msgctxt "SonyPadTester,PlayAll"
+msgid "Play All"
+msgstr "全部播放"
+
+msgctxt "SonyPadTester,RestartAll"
+msgid "Restart All"
+msgstr "全部重新播放"
+
+msgctxt "SonyPadTester,PlayTheTimelineFromZeroIncluding"
+msgid "Play the timeline from zero, including all grip layers and the enabled speaker."
+msgstr "从零开始播放所有握把图层和已启用的喇叭。"
+
+msgctxt "SonyPadTester,StopMix"
+msgid "Stop Mix"
+msgstr "停止混合"
+
+msgctxt "SonyPadTester,Layers01"
+msgid "Layers   {0} / {1}"
+msgstr "图层   {0} / {1}"
+
+msgctxt "SonyPadTester,AddPreset"
+msgid "Add Preset"
+msgstr "添加预设"
+
+msgctxt "SonyPadTester,AddDraft"
+msgid "Add Draft"
+msgstr "添加草稿"
+
+msgctxt "SonyPadTester,CopyTheCurrentGripHapticsWaveform"
+msgid "Copy the current Grip Haptics waveform, including unsaved edits."
+msgstr "复制当前握把触觉波形，包括未保存的更改。"
+
+msgctxt "SonyPadTester,AddEffect"
+msgid "Add Effect"
+msgstr "添加效果"
+
+msgctxt "SonyPadTester,PickOrDropASonyHaptic"
+msgid "Pick or drop a Sony Haptic Effect to add a copy of its grips."
+msgstr "选择或拖放Sony触觉效果以添加握把副本。"
+
+msgctxt "SonyPadTester,ClearLayers"
+msgid "Clear Layers"
+msgstr "清空图层"
+
+msgctxt "SonyPadTester,UnlockAllGripsBeforeClearingThe"
+msgid "Unlock all grips before clearing the mix."
+msgstr "清空混合前请解锁所有握把。"
+
+msgctxt "SonyPadTester,StopTheMixAndRemoveAll"
+msgid "Stop the mix and remove all temporary layers."
+msgstr "停止混合并移除所有临时图层。"
+
+msgctxt "SonyPadTester,Levels"
+msgid "Levels"
+msgstr "电平"
+
+msgctxt "SonyPadTester,Timeline"
+msgid "Timeline"
+msgstr "时间轴"
+
+msgctxt "SonyPadTester,AddAPresetADraftOr"
+msgid "Add a preset, a draft or a saved grip effect"
+msgstr "添加预设、草稿或已保存的握把效果"
+
+msgctxt "SonyPadTester,TryALoopingBackgroundWithA"
+msgid "Try a looping background with a higher-priority impact."
+msgstr "试试在循环背景上叠加较高优先级的冲击。"
+
+msgctxt "SonyPadTester,LoadWindHeavyHit"
+msgid "Load Wind + Heavy Hit"
+msgstr "加载风和重击"
+
+msgctxt "SonyPadTester,ChooseAValidMixWithUp"
+msgid "Choose a valid mix with up to eight layers."
+msgstr "请选择最多含8个图层的有效混合。"
+
+msgctxt "SonyPadTester,InvalidSpeakerTrackTheCurrentMix"
+msgid "Invalid speaker track. The current mix was kept."
+msgstr "喇叭轨道无效，已保留当前混合。"
+
+msgctxt "SonyPadTester,Layer0HasInvalidGripSettings"
+msgid "Layer {0} has invalid grip settings or timing. The current mix was kept."
+msgstr "图层{0}的握把设置或时序无效，已保留当前混合。"
+
+msgctxt "SonyGamepad,EditMix"
+msgid "Edit Haptic Mix"
+msgstr "编辑触觉混合"
+
+msgctxt "SonyPadTester,CheckSpeakerTimingLevelAndWAV"
+msgid "Check speaker timing, level and WAV data before saving."
+msgstr "请检查喇叭时序、电平和WAV数据后再保存。"
+
+msgctxt "SonyPadTester,AddOneToEightValidGrip"
+msgid "Add one to eight valid grip layers before saving."
+msgstr "保存前请添加1至8个有效握把图层。"
+
+msgctxt "SonyGamepad,SaveMixAs"
+msgid "Save Haptic Mix As"
+msgstr "触觉混合另存为"
+
+msgctxt "SonyPadTester,MixChangedElsewhereReloadOrUse"
+msgid "Mix changed elsewhere. Reload or use Save As to keep your edits."
+msgstr "混合已在其他位置更改。请重新加载或另存为以保留编辑。"
+
+msgctxt "SonyPadTester,RemoveSpeaker"
+msgid "Remove speaker"
+msgstr "移除喇叭"
+
+msgctxt "SonyPadTester,SetSpeakerWAV"
+msgid "Set speaker WAV"
+msgstr "设置喇叭WAV"
+
+msgctxt "SonyPadTester,RemoveAGripLayerToMake"
+msgid "Remove a grip layer to make room for the WAV pair."
+msgstr "请移除一个握把图层以容纳WAV文件对。"
+
+msgctxt "SonyPadTester,ImportWAVPair"
+msgid "Import WAV pair"
+msgstr "导入WAV文件对"
+
+msgctxt "SonyPadTester,ImportASpeakerWAVInGrip"
+msgid "Import a speaker WAV in Grip Haptics first."
+msgstr "请先在握把触觉中导入喇叭WAV。"
+
+msgctxt "SonyPadTester,AddGrip"
+msgid "Add grip"
+msgstr "添加握把轨道"
+
+msgctxt "SonyPadTester,RemoveGrip"
+msgid "Remove grip"
+msgstr "移除握把"
+
+msgctxt "SonyPadTester,ClearGripLayers"
+msgid "Clear grip layers"
+msgstr "清空握把图层"
+
+msgctxt "SonyPadTester,ClearLoopRegion"
+msgid "Clear loop region"
+msgstr "清除循环区间"
+
+msgctxt "SonyPadTester,SetLoopRegion"
+msgid "Set loop region"
+msgstr "设置循环区间"
+
+msgctxt "SonyPadTester,Length"
+msgid "Length"
+msgstr "长度"
+
+msgctxt "SonyPadTester,FadeIn"
+msgid "Fade in"
+msgstr "淡入"
+
+msgctxt "SonyPadTester,FadeOut"
+msgid "Fade out"
+msgstr "淡出"
+
+msgctxt "SonyPadTester,LoopSelectedGrips"
+msgid "Loop selected grips"
+msgstr "循环所选握把"
+
+msgctxt "SonyPadTester,MuteSelectedGrips"
+msgid "Mute selected grips"
+msgstr "静音所选握把"
+
+msgctxt "SonyPadTester,SoloSelectedGrips"
+msgid "Solo selected grips"
+msgstr "独奏所选握把"
+
+msgctxt "SonyPadTester,On"
+msgid "On"
+msgstr "开"
+
+msgctxt "SonyPadTester,DisableLoop"
+msgid "Disable loop"
+msgstr "禁用循环"
+
+msgctxt "SonyPadTester,EnableLoop"
+msgid "Enable loop"
+msgstr "启用循环"
+
+msgctxt "SonyPadTester,RemoveSelectedGrips"
+msgid "Remove selected grips"
+msgstr "移除所选握把"
+
+msgctxt "SonyPadTester,CopyGripLayersInThisTester"
+msgid "Copy grip layers in this tester first."
+msgstr "请先在本测试器中复制握把图层。"
+
+msgctxt "SonyPadTester,SelectGripLayersToDuplicate"
+msgid "Select grip layers to duplicate."
+msgstr "请选择要创建副本的握把图层。"
+
+msgctxt "SonyPadTester,TheEntireGroupMustFitWithin"
+msgid "The entire group must fit within eight grip layers."
+msgstr "整组必须能放入8个握把图层内。"
+
+msgctxt "SonyPadTester,ANewStartWouldExceed60"
+msgid "A new start would exceed 60 seconds. Choose an earlier time."
+msgstr "起点将超过60秒，请选择更早的时间。"
+
+msgctxt "SonyPadTester,ACopiedSourceOrItsTiming"
+msgid "A copied source or its timing is invalid. No layers were added."
+msgstr "复制的源或时序无效，未添加图层。"
+
+msgctxt "SonyPadTester,DuplicateGrips"
+msgid "Duplicate grips"
+msgstr "创建握把副本"
+
+msgctxt "SonyPadTester,PasteGrips"
+msgid "Paste grips"
+msgstr "粘贴握把"
+
+msgctxt "SonyPadTester,CannotSequenceTheseLayersAStart"
+msgid "Cannot sequence these layers. A start would exceed 60 seconds."
+msgstr "起点将超过60秒，无法依次排列这些图层。"
+
+msgctxt "SonyPadTester,AlignGrips"
+msgid "Align grips"
+msgstr "对齐握把轨道"
+
+msgctxt "SonyPadTester,SequenceGrips"
+msgid "Sequence grips"
+msgstr "依次排列握把"
+
+msgctxt "SonyPadTester,MoveGroup"
+msgid "Move group"
+msgstr "移动组"
+
+msgctxt "SonyPadTester,CheckTheMixSourcesAndTiming"
+msgid "Check the mix sources and timing before scrubbing."
+msgstr "请检查混合源和时序后再拖动播放头。"
+
+msgctxt "SonyPadTester,NewMix"
+msgid "New mix"
+msgstr "新建混合"
+
+msgctxt "SonyPadTester,LoadedMix"
+msgid "Loaded mix"
+msgstr "已加载混合"
+
+msgctxt "SonyPadTester,NoWaveform"
+msgid "No waveform"
+msgstr "无波形"
+
+msgctxt "SonyPadTester,LeftGrip"
+msgid "Left grip"
+msgstr "左握把"
+
+msgctxt "SonyPadTester,RightGrip"
+msgid "Right grip"
+msgstr "右握把"
+
+msgctxt "SonyPadTester,Peak0"
+msgid "Peak {0}%"
+msgstr "峰值 {0}%"
+
+msgctxt "SonyPadTester,Create"
+msgid "Create"
+msgstr "创建"
+
+msgctxt "SonyPadTester,Options"
+msgid "Options"
+msgstr "选项"
+
+msgctxt "SonyPadTester,T0Up"
+msgid "T{0} Up"
+msgstr "T{0} 已松开"
+
+msgctxt "SonyPadTester,Click01"
+msgid "Click: {0} ({1})"
+msgstr "按键：{0}（{1}）"
+
+msgctxt "SonyPadTester,Pressed"
+msgid "DOWN"
+msgstr "已按下"
+
+msgctxt "SonyPadTester,Released"
+msgid "Up"
+msgstr "已松开"
+
+msgctxt "SonyPadTester,ClickNA"
+msgid "Click: N/A"
+msgstr "按键：不支持"
+
+msgctxt "SonyPadTester,GyroscopeRadS"
+msgid "Gyroscope (rad/s)"
+msgstr "陀螺仪 (rad/s)"
+
+msgctxt "SonyPadTester,LIVE"
+msgid "LIVE"
+msgstr "实时"
+
+msgctxt "SonyPadTester,AccelMSA01"
+msgid "Accel (m/s²) · |a| {0} ({1}g)"
+msgstr "加速度 (m/s²) · |a| {0} ({1}g)"
+
+msgctxt "SonyPadTester,AccelerationMS"
+msgid "Acceleration (m/s²)"
+msgstr "加速度 (m/s²)"
+
+msgctxt "SonyPadTester,Touch0"
+msgid "Touch {0}"
+msgstr "触点{0}"
+
+msgctxt "SonyPadTester,PadClick"
+msgid "Pad Click"
+msgstr "触摸板键"
+
+msgctxt "SonyPadTester,UEMapped"
+msgid "UE mapped"
+msgstr "UE已映射"
+
+msgctxt "SonyPadTester,ResistanceProfileZones09"
+msgid "Resistance Profile (Zones 0–9)"
+msgstr "阻力曲线（区域0–9）"
+
+msgctxt "SonyPadTester,VibrationProfileZones09"
+msgid "Vibration Profile (Zones 0–9)"
+msgstr "震动曲线（区域0–9）"
+
+msgctxt "SonyPadTester,SetUpTheTriggerAndAudio"
+msgid "Set up the trigger and audio tracks"
+msgstr "设置扳机和音频轨道"
+
+msgctxt "SonyPadTester,Loop01S"
+msgid "Loop   {0} – {1} s"
+msgstr "循环   {0}–{1}秒"
+
+msgctxt "SonyPadTester,CueDragTiming"
+msgid "Cue {0}    {1} – {2} s    ·    {3} s"
+msgstr "提示{0}    {1}–{2}秒    ·    {3}秒"
+
+msgctxt "SonyPadTester,CueOverlapOnL2OrR2"
+msgid "Cue overlap on L2 or R2"
+msgstr "L2或R2提示重叠"
+
+msgctxt "SonyPadTester,UnlockTheSelectionToEditTiming"
+msgid "Unlock the selection to edit timing"
+msgstr "解锁所选项后编辑时序"
+
+msgctxt "SonyPadTester,VisualPreviewOnlyNoEffectsAre"
+msgid "Visual preview only. No effects are sent to the controller."
+msgstr "仅可视化预览。不向控制器发送效果。"
+
+msgctxt "SonyPadTester,SqueezeL2AndR2ToCompare"
+msgid "Squeeze L2 and R2 to compare the response."
+msgstr "按下L2和R2比较响应。"
+
+msgctxt "SonyPadTester,SqueezeL2ToFeelTheResponse"
+msgid "Squeeze L2 to feel the response."
+msgstr "请按下L2感受响应。"
+
+msgctxt "SonyPadTester,SqueezeR2ToFeelTheResponse"
+msgid "Squeeze R2 to feel the response."
+msgstr "请按下R2感受响应。"
+
+msgctxt "SonyPadTester,LoopingOnTheSelectedControllerPress"
+msgid "Looping on the selected controller. Press Stop to end the loop."
+msgstr "正在所选控制器上循环。按停止结束。"
+
+msgctxt "SonyPadTester,PlayingOnTheSelectedController"
+msgid "Playing on the selected controller."
+msgstr "正在所选控制器上播放。"
+
+msgctxt "SonyPadTester,UseAPlayButtonToTry"
+msgid "Use a play button to try the effect on the selected controller. Selecting a row stays silent."
+msgstr "按播放按钮在所选控制器上试用。仅选中行不会播放。"
+
+msgctxt "SonyPadTester,UseVibrationInTheHandlesTo"
+msgid "Use vibration in the handles to show contact, texture or direction."
+msgstr "用握把震动表现接触、质感或方向。"
+
+msgctxt "SonyPadTester,TryResistanceABreakPointOr"
+msgid "Try resistance, a break point or pulses under your finger on L2 or R2."
+msgstr "在L2或R2上感受阻力、阻力骤减点或脉冲。"
+
+msgctxt "SonyPadTester,OpenASonyFeedbackAssetTo"
+msgid "Open a Sony Feedback asset to balance trigger, grip and speaker levels together."
+msgstr "打开Sony反馈资产，平衡扳机、握把和喇叭电平。"
+
+msgctxt "SonyPadTester,SearchByNameOrFeel"
+msgid "Search by name or feel"
+msgstr "按名称或触感搜索"
+
+msgctxt "SonyPadTester,TryLandingOrRainInGrips"
+msgid "Try landing or rain in Grips, or shutter or brake in Triggers."
+msgstr "在握把中搜索“着地”或“雨滴”，在扳机中搜索“快门”或“刹车”。"
+
+msgctxt "SonyPadTester,NoMatchingPresetsClearTheSearch"
+msgid "No matching presets. Clear the search or try another word."
+msgstr "无匹配预设。请清除搜索或尝试其他词。"
+
+msgctxt "SonyPadTester,Play0OnTheSelectedController"
+msgid "Play {0} on the selected controller."
+msgstr "在所选控制器上播放“{0}”。"
+
+msgctxt "SonyPadTester,SimpleAndAdvancedShareThisFeedback"
+msgid "Simple and Advanced share this Feedback draft. Use Edit in Advanced to add cues, change timing or combine effects."
+msgstr "简易与高级模式共用此反馈草稿。用“在高级模式中编辑”添加提示、更改时序或组合效果。"
+
+msgctxt "SonyPadTester,CompareTheLayers"
+msgid "Compare the layers"
+msgstr "比较图层"
+
+msgctxt "SonyPadTester,LowerTwoLevelsToZeroTo"
+msgid "Lower two levels to zero to isolate the third. Bring the layers back one at a time and check that the main impact stays clear."
+msgstr "把两个电平降至零以单独检查第三个。逐层恢复，确认主要冲击依然清晰。"
+
+msgctxt "SonyPadTester,FeedbackDraft"
+msgid "Feedback draft"
+msgstr "反馈草稿"
+
+msgctxt "SonyPadTester,ChooseASavedEffectOnThe"
+msgid "Choose a saved effect on the left, or open Advanced to create one."
+msgstr "在左侧选择已保存的效果，或在高级模式中创建。"
+
+msgctxt "SonyPadTester,FeedbackCueSummary"
+msgid "Trigger cues: {0}   ·   {1}{2}"
+msgstr "扳机提示：{0}   ·   {1}{2}"
+
+msgctxt "SonyPadTester,UnsavedChanges"
+msgid "·   Unsaved changes"
+msgstr "· 未保存的更改"
+
+msgctxt "SonyPadTester,FollowTheColoredBlocksToCompare"
+msgid "Follow the colored blocks to compare the timing. Gray cues are silent. Edit timing and loops in Advanced."
+msgstr "通过彩色块比较时序。灰色提示已静音。在高级模式编辑时序和循环。"
+
+msgctxt "SonyPadTester,ScaleTheEffortUnderBothFingers"
+msgid "Scale the effort under both fingers. Zero removes resistance and pulses."
+msgstr "调整双指受到的力度。0移除阻力和脉冲。"
+
+msgctxt "SonyPadTester,SeparateOverlappingCuesInAdvancedBefore"
+msgid "Separate overlapping cues in Advanced before raising the trigger level."
+msgstr "请在高级模式分开重叠提示后再调高扳机电平。"
+
+msgctxt "SonyPadTester,SetTheWeightOfContactIn"
+msgid "Set the weight of contact in both hands. Keep the impact distinct from sustained vibration."
+msgstr "调整双手感受到的接触重量，确保冲击与持续震动可区分。"
+
+msgctxt "SonyPadTester,ScaleTheExistingSpeakerTrackAlign"
+msgid "Scale the existing speaker track. Align its first sound with the impact in Advanced."
+msgstr "调整现有喇叭轨道电平。在高级模式将第一个声音与冲击对齐。"
+
+msgctxt "SonyPadTester,PreviewStartsAtTheBeginningAnd"
+msgid "Preview starts at the beginning and uses the asset’s own loops. A level change stops the preview. Play again to compare."
+msgstr "从头预览，沿用资产的循环设置。电平变化会停止预览，再次播放以比较。"
+
+msgctxt "SonyPadTester,ThePeaksShowWhenEachGrip"
+msgid "The peaks show when each grip moves. Compare the timing here and judge the strength on the controller."
+msgstr "峰值表示各握把动作的时刻。在此比较时序，用控制器判断强度。"
+
+msgctxt "SonyPadTester,StartLightForFrequentActionsCompare"
+msgid "Start light for frequent actions. Compare the same hit alone and over background vibration. Zero is silent."
+msgstr "频繁动作从低强度开始。比较同一冲击单独播放及叠加背景震动的效果。0为静音。"
+
+msgctxt "SonyPadTester,Balance"
+msgid "Balance"
+msgstr "平衡"
+
+msgctxt "SonyPadTester,Value0CentersALandingInBoth"
+msgid "0 centers a landing in both hands. Use −1 for a left scrape or +1 for a right scrape."
+msgstr "设为0让双手感受落地。左侧擦碰用−1，右侧用+1。"
+
+msgctxt "SonyPadTester,RepeatThisGripPreviewUntilStopped"
+msgid "Repeat this grip preview until stopped. Try short tests at low strength. This switch stays in the tester."
+msgstr "重复握把预览直至停止。请以低强度短时测试。此开关仅用于测试器。"
+
+msgctxt "SonyPadTester,LoopPreview"
+msgid "Loop preview"
+msgstr "循环预览"
+
+msgctxt "SonyPadTester,ReadLeftToRightFromRest"
+msgid "Read left to right from rest to full press. Trigger zones and gameplay input percentages use different scales."
+msgstr "从左到右表示从松开到完全按下。扳机区域与游戏输入百分比的刻度不同。"
+
+msgctxt "SonyPadTester,Trigger"
+msgid "Trigger"
+msgstr "扳机"
+
+msgctxt "SonyPadTester,ApplyOnlyToTheLeftTrigger"
+msgid "Apply only to the left trigger. Try braking with L2."
+msgstr "仅应用于左扳机。试用L2刹车。"
+
+msgctxt "SonyPadTester,ApplyOnlyToTheRightTrigger"
+msgid "Apply only to the right trigger. Try firing or accelerating with R2."
+msgstr "仅应用于右扳机。试用R2射击或加速。"
+
+msgctxt "SonyPadTester,Both"
+msgid "Both"
+msgstr "两侧"
+
+msgctxt "SonyPadTester,MatchBothTriggersUseSplitIn"
+msgid "Match both triggers. Use Split in Advanced for different responses."
+msgstr "匹配两侧扳机。不同响应请用高级模式的“分开”。"
+
+msgctxt "SonyPadTester,Value1IsTheLightestResponseAnd"
+msgid "1 is the lightest response and 8 is the strongest. Check repeated pulls and long holds at a lower strength."
+msgstr "1最弱，8最强。反复按压和长按请先用较低强度测试。"
+
+msgctxt "SonyPadTester,HowLongTheResponseStaysActive"
+msgid "How long the response stays active. Leave time to press and release the trigger. Stop clears it immediately."
+msgstr "响应持续时间。预留按下和松开扳机的时间。停止立即清除响应。"
+
+msgctxt "SonyPadTester,RestoreTheStartingValuesOfThis"
+msgid "Restore the starting values of this preset. Saved assets stay unchanged."
+msgstr "恢复预设初值。已保存资产保持不变。"
+
+msgctxt "SonyPadTester,DesignTip"
+msgid "Design tip"
+msgstr "设计建议"
+
+msgctxt "SonyPadTester,SendThisEffectToTheSelected"
+msgid "Send this effect to the selected controller now. Press again to restart."
+msgstr "立即将效果发送到所选控制器。再次按下可重新播放。"
+
+msgctxt "SonyPadTester,PlayOnController"
+msgid "Play on Controller"
+msgstr "在控制器上播放"
+
+msgctxt "SonyPadTester,WatchTheTimingWithoutSendingAny"
+msgid "Watch the timing without sending any controller output. Use the controller to judge strength."
+msgstr "不发送输出即可查看时序。请用控制器判断强度。"
+
+msgctxt "SonyPadTester,EndThisPreviewAndReleaseIts"
+msgid "End this preview and release its controller outputs."
+msgstr "结束预览并释放控制器输出。"
+
+msgctxt "SonyPadTester,EditInAdvanced"
+msgid "Edit in Advanced"
+msgstr "在高级模式中编辑"
+
+msgctxt "SonyPadTester,CopyTheseSettingsIntoANew"
+msgid "Copy these settings into a new draft, or continue editing the same Feedback draft. You can return to Simple at any time."
+msgstr "将设置复制到新草稿，或继续编辑同一反馈草稿。随时可返回简易模式。"
+
+msgctxt "SonyPadTester,CreateASonyHapticEffectWith"
+msgid "Create a Sony Haptic Effect with this strength and balance."
+msgstr "以此强度和平衡创建Sony触觉效果。"
+
+msgctxt "SonyPadTester,CreateASonyTriggerEffectWith"
+msgid "Create a Sony Trigger Effect with this response, target and duration."
+msgstr "以此响应、目标和时长创建Sony扳机效果。"
+
+msgctxt "SonyPadTester,SaveANewSonyFeedbackAsset"
+msgid "Save a new Sony Feedback asset with the current mix and cues."
+msgstr "使用当前混合和提示保存新的Sony反馈资产。"
+
+msgctxt "SonyPadTester,PresetBrowser"
+msgid "Preset browser"
+msgstr "预设浏览器"
+
+msgctxt "SonyPadTester,ProjectAsset"
+msgid "Project asset"
+msgstr "项目资产"
+
+msgctxt "SonyPadTester,StopPlayOrSimulateToPreview"
+msgid "Stop Play or Simulate to preview an effect."
+msgstr "请停止运行或模拟以预览效果。"
+
+msgctxt "SonyPadTester,BringTheTesterToTheForeground"
+msgid "Bring the tester to the foreground to preview."
+msgstr "请将测试器切到前台进行预览。"
+
+msgctxt "SonyPadTester,ChooseASonyFeedbackAssetOr"
+msgid "Choose a Sony Feedback asset or build one in Advanced."
+msgstr "选择Sony反馈资产，或在高级模式中创建。"
+
+msgctxt "SonyPadTester,CheckCueTimingAndSourcesIn"
+msgid "Check cue timing and sources in Advanced."
+msgstr "请检查高级模式中的提示时序和源。"
+
+msgctxt "SonyPadTester,RaiseAnOutputLevelOrUnmute"
+msgid "Raise an output level or unmute a cue in Advanced."
+msgstr "在高级模式中提高输出电平或取消提示静音。"
+
+msgctxt "SonyPadTester,ChooseAPreset"
+msgid "Choose a preset."
+msgstr "请选择预设。"
+
+msgctxt "SonyPadTester,RaiseTheGripStrengthToPreview"
+msgid "Raise the grip strength to preview this preset."
+msgstr "请提高握把强度以预览此预设。"
+
+msgctxt "SonyPadTester,ConnectAndSelectADualSenseOr"
+msgid "Connect and select a DualSense or DualSense Edge to feel the preview."
+msgstr "连接并选择DualSense或DualSense Edge以体验预览。"
+
+msgctxt "SonyPadTester,SelectAControllerInToolsSony"
+msgid "Select a controller in Tools → Sony Gamepad Tester, then preview again."
+msgstr "在“工具 → Sony控制器测试器”选择控制器后再次预览。"
+
+msgctxt "SonyPadTester,UseADualSenseOrDualSenseEdge"
+msgid "Use a DualSense or DualSense Edge for these effects. Try rumble in Advanced for DUALSHOCK 4."
+msgstr "这些效果请使用DualSense或DualSense Edge。DUALSHOCK®4可在高级模式测试马达震动。"
+
+msgctxt "SonyPadTester,AdaptiveTriggersAreUnavailableOnThis"
+msgid "Adaptive triggers are unavailable on this controller."
+msgstr "此控制器不支持自适应扳机。"
+
+msgctxt "SonyPadTester,GripPlaybackNeedsSonyPadEnableHapticsAndA"
+msgid "Grip playback needs -SonyPadEnableHaptics and a working controller audio connection."
+msgstr "握把播放需要-SonyPadEnableHaptics和正常的控制器音频连接。"
+
+msgctxt "SonyPadTester,ControllerSpeakerUnavailableUnplugTheHeadset"
+msgid "Controller speaker unavailable. Unplug the headset and check the audio connection."
+msgstr "控制器喇叭不可用。请拔下耳机组并检查音频连接。"
+
+msgctxt "SonyPadTester,TheSpeakerNeedsSynchronizedAudioUnplug"
+msgid "The speaker needs synchronized audio. Unplug the headset or lower Speaker to zero."
+msgstr "喇叭需要同步音频。请拔下耳机组或将喇叭电平降至0。"
+
+msgctxt "SonyPadTester,StopRumbleBeforePlayingGripVibration"
+msgid "Stop rumble before playing grip vibration."
+msgstr "播放握把震动前请停止马达震动。"
+
+msgctxt "SonyPadTester,ACrispTapForALatch"
+msgid "A crisp tap for a latch or button"
+msgstr "闩锁或按键的清脆触感"
+
+msgctxt "SonyPadTester,LightHit"
+msgid "Light Hit"
+msgstr "轻击"
+
+msgctxt "SonyPadTester,LineUpTheTapWithThe"
+msgid "Line up the tap with the click. Check that two quick presses still feel like two separate events."
+msgstr "让轻击与咔嗒声同步。确认快速按两次仍能感到两次独立反馈。"
+
+msgctxt "SonyPadTester,ASharpHitFollowedByA"
+msgid "A sharp hit followed by a low thump"
+msgstr "猛烈撞击后伴有低沉震动"
+
+msgctxt "SonyPadTester,HeavyHit"
+msgid "Heavy Hit"
+msgstr "重击"
+
+msgctxt "SonyPadTester,TryThisForALandingOr"
+msgid "Try this for a landing or recoil. Match the first hit to contact and leave room for the low tail to fade."
+msgstr "试用于着地或后坐力。将首次冲击对齐接触时刻，留出低频余震消退的时间。"
+
+msgctxt "SonyPadTester,ADeepImpactWithARough"
+msgid "A deep impact with a rough tail"
+msgstr "沉重冲击后伴有粗糙的余震"
+
+msgctxt "SonyPadTester,Explosion"
+msgid "Explosion"
+msgstr "爆炸"
+
+msgctxt "SonyPadTester,KeepBothGripsCenteredForWeight"
+msgid "Keep both grips centered for weight. Lower background vibration if the initial blast gets lost."
+msgstr "保持握把平衡以体现重量感。若初始爆炸不明显，请降低背景震动。"
+
+msgctxt "SonyPadTester,ABrightStrikeWithAFine"
+msgid "A bright strike with a fine ring"
+msgstr "清脆的敲击，余韵细微"
+
+msgctxt "SonyPadTester,MetalTap"
+msgid "Metal Tap"
+msgstr "金属轻敲"
+
+msgctxt "SonyPadTester,TryADoorBoltOrA"
+msgid "Try a door bolt or a blade strike. Compare it with Light Hit at the same strength to feel what the ring adds."
+msgstr "试用于门闩或刀刃碰撞。与相同强度的轻击比较，感受余震带来的差异。"
+
+msgctxt "SonyPadTester,Footstep"
+msgid "Footstep"
+msgstr "脚步"
+
+msgctxt "SonyPadTester,OneShortFootfall"
+msgid "One short footfall"
+msgstr "短促的一步"
+
+msgctxt "SonyPadTester,PlayOnceAtFootContactAlternate"
+msgid "Play once at foot contact. Alternate the balance slightly left and right, and leave some steps quiet."
+msgstr "落脚时播放一次，略微交替偏向左右两侧，偶尔让脚步保持安静。"
+
+msgctxt "SonyPadTester,Rain"
+msgid "Rain"
+msgstr "雨滴"
+
+msgctxt "SonyPadTester,ScatteredDropsAcrossBothHands"
+msgid "Scattered drops across both hands"
+msgstr "零散落在双手上的雨滴"
+
+msgctxt "SonyPadTester,KeepRainLightEnoughToFeel"
+msgid "Keep rain light enough to feel a nearby impact. Change the seed in Advanced for a different pattern of drops."
+msgstr "调低雨滴强度以感受附近冲击。在高级模式更改种子可变换雨滴分布。"
+
+msgctxt "SonyPadTester,ASoftSwellOfRumblingAir"
+msgid "A soft swell of rumbling air"
+msgstr "风的低鸣缓缓增强"
+
+msgctxt "SonyPadTester,Wind"
+msgid "Wind"
+msgstr "风"
+
+msgctxt "SonyPadTester,TryALowLevelForA"
+msgid "Try a low level for a passing gust. Lower the wind under impacts so important cues stay distinct."
+msgstr "用低电平表现掠过的阵风。冲击时减弱风力，突出重要提示。"
+
+msgctxt "SonyPadTester,AShortScrapeOverARough"
+msgid "A short scrape over a rough surface"
+msgstr "短暂擦过粗糙表面"
+
+msgctxt "SonyPadTester,SurfaceFriction"
+msgid "Surface Friction"
+msgstr "表面摩擦"
+
+msgctxt "SonyPadTester,FavorTheSideTouchingAWall"
+msgid "Favor the side touching a wall or curb. In gameplay, stop the texture when contact ends."
+msgstr "偏向碰到墙壁或路缘的一侧。游戏中接触结束时停止摩擦震动。"
+
+msgctxt "SonyPadTester,GentleSpringResistance"
+msgid "Gentle spring resistance"
+msgstr "柔和的弹簧阻力"
+
+msgctxt "SonyPadTester,Soft"
+msgid "Soft"
+msgstr "柔和"
+
+msgctxt "SonyPadTester,TryALightPullForFrequent"
+msgid "Try a light pull for frequent actions. Check that partial presses and a long hold still feel comfortable."
+msgstr "频繁操作试用轻阻力。检查半按和长按是否舒适。"
+
+msgctxt "SonyPadTester,AFirmPullThatBreaksLate"
+msgid "A firm pull that breaks late"
+msgstr "用力扣到底部附近时阻力骤减"
+
+msgctxt "SonyPadTester,Rifle"
+msgid "Rifle"
+msgstr "步枪"
+
+msgctxt "SonyPadTester,SqueezeSlowlyThenQuicklyMatchThe"
+msgid "Squeeze slowly, then quickly. Match the release of resistance to the shot and play grip recoil when it fires."
+msgstr "先慢扣再快扣。让阻力消失与开火同步，并在开火时播放握把后坐力。"
+
+msgctxt "SonyPadTester,FastTicksUnderYourFinger"
+msgid "Fast ticks under your finger"
+msgstr "指尖感受到的快速脉冲"
+
+msgctxt "SonyPadTester,Pulse"
+msgid "Pulse"
+msgstr "脉冲"
+
+msgctxt "SonyPadTester,TryASlippingClutchOrA"
+msgid "Try a slipping clutch or a powered tool. Move the start zone in Advanced to change when the pulses begin."
+msgstr "试用于打滑的离合器或电动工具。在高级模式移动起始区域，改变脉冲启动时机。"
+
+msgctxt "SonyPadTester,Bow"
+msgid "Bow"
+msgstr "弓"
+
+msgctxt "SonyPadTester,StrongResistanceLateInTheDraw"
+msgid "Strong resistance late in the draw"
+msgstr "即将拉满弓时的强烈阻力"
+
+msgctxt "SonyPadTester,LetThePlayerFeelTensionNear"
+msgid "Let the player feel tension near full draw. Clear resistance on release or cancel. Reserve the grip snap for firing."
+msgstr "拉满弓前让玩家感到张力。松手或取消时解除阻力，仅在射箭时让握把产生冲击。"
+
+msgctxt "SonyPadTester,AShortDistinctBreak"
+msgid "A short, distinct break"
+msgstr "阻力短促而明显地骤减"
+
+msgctxt "SonyPadTester,Handgun"
+msgid "Handgun"
+msgstr "手枪"
+
+msgctxt "SonyPadTester,TryACameraShutterOrA"
+msgid "Try a camera shutter or a light weapon. Align the break with the action and require some release before the next shot."
+msgstr "适合相机快门或轻型武器。让阻力骤减与动作同步，下次射击前需稍松开。"
+
+msgctxt "SonyPadTester,AHeavyBreakMidwayThrough"
+msgid "A heavy break midway through"
+msgstr "扣到中段时强烈的阻力骤减"
+
+msgctxt "SonyPadTester,Shotgun"
+msgid "Shotgun"
+msgstr "霰弹枪"
+
+msgctxt "SonyPadTester,CompareWithHandgunOnTheSame"
+msgid "Compare with Handgun on the same trigger. Lower the strength if repeated shots make the pull tiring."
+msgstr "在同一扳机上与手枪比较。连续射击感到疲劳时降低强度。"
+
+msgctxt "SonyPadTester,MachineGun"
+msgid "Machine Gun"
+msgstr "机枪"
+
+msgctxt "SonyPadTester,RepeatedRecoilWhilePressed"
+msgid "Repeated recoil while pressed"
+msgstr "按住时反复产生后坐力"
+
+msgctxt "SonyPadTester,MatchThePulseRateToThe"
+msgid "Match the pulse rate to the firing rhythm. Stop on release or reload, and check that individual shots remain clear."
+msgstr "让脉冲频率匹配射速。松开或换弹时停止，检查每次射击是否清晰。"
+
+msgctxt "SonyPadTester,BowDraw"
+msgid "Bow Draw"
+msgstr "拉弓"
+
+msgctxt "SonyPadTester,TensionFromEarlyInThePull"
+msgid "Tension from early in the pull"
+msgstr "刚拉动就能感到弓弦张力"
+
+msgctxt "SonyPadTester,TrySteadyResistanceWhileHoldingThe"
+msgid "Try steady resistance while holding the string. Use a separate grip tick only when the draw changes."
+msgstr "保持弓弦拉紧时尝试稳定阻力。仅在拉力变化时给握把单独的轻击。"
+
+msgctxt "SonyPadTester,AFineTremorAtFullDraw"
+msgid "A fine tremor at full draw"
+msgstr "拉满弓时的轻颤"
+
+msgctxt "SonyPadTester,BowTension"
+msgid "Bow Tension"
+msgstr "弓弦张力"
+
+msgctxt "SonyPadTester,StartThisCueWhenTheBow"
+msgid "Start this cue when the bow reaches full tension. Cancel it without a release snap if the player lowers the bow."
+msgstr "拉满弓时启动此提示。玩家放下弓时取消，不产生松弦冲击。"
+
+msgctxt "SonyPadTester,AFastSustainedToolBuzz"
+msgid "A fast, sustained tool buzz"
+msgstr "工具持续高速震动"
+
+msgctxt "SonyPadTester,Chainsaw"
+msgid "Chainsaw"
+msgstr "链锯"
+
+msgctxt "SonyPadTester,UseTheTriggerForTheRunning"
+msgid "Use the trigger for the running motor. Add a distinct grip impact only when the blade makes contact."
+msgstr "用扳机表现马达运转，仅在锯刃接触时加入明显的握把冲击。"
+
+msgctxt "SonyPadTester,Accelerator"
+msgid "Accelerator"
+msgstr "油门"
+
+msgctxt "SonyPadTester,LightPressureThroughThePull"
+msgid "Light pressure through the pull"
+msgstr "扣动全程有轻微阻力"
+
+msgctxt "SonyPadTester,TryR2ForPedalEffortPut"
+msgid "Try R2 for pedal effort. Put road texture in the grips and stop that texture when the wheels leave the ground."
+msgstr "用R2表现踏板力度。通过握把表现路面纹理，车轮离地时停止。"
+
+msgctxt "SonyPadTester,Brake"
+msgid "Brake"
+msgstr "刹车"
+
+msgctxt "SonyPadTester,FirmPedalResistanceNearRest"
+msgid "Firm pedal resistance near rest"
+msgstr "刚踩下就有明显阻力的踏板"
+
+msgctxt "SonyPadTester,TryL2ForBrakingEffortTest"
+msgid "Try L2 for braking effort. Test gentle and hard stops and check the player can still feather the pedal."
+msgstr "用L2模拟刹车。测试轻刹和急刹，确认仍能细微调节踏板。"
+
+msgctxt "SonyPadThumbnails,Progress"
+msgid "Regenerating Sony thumbnails"
+msgstr "正在重新生成Sony缩略图"
+
+msgctxt "SonyPadThumbnails,RegenerateOne"
+msgid "Regenerate Sony Thumbnail"
+msgstr "重新生成Sony缩略图"
+
+msgctxt "SonyPadThumbnails,Regenerate"
+msgid "Regenerate Sony Thumbnails ({0})"
+msgstr "重新生成Sony缩略图（{0}）"
+
+msgctxt "SonyPadThumbnails,RegenerateTip"
+msgid "Rebuild the selected Sony thumbnails from their current settings. Save the assets to keep the new images. Other asset types are skipped."
+msgstr "按当前设置重新生成所选Sony缩略图，跳过其他类型。请保存资产以保留新图像。"
+
+msgctxt "SonyPadThumbnails,Cancelled"
+msgid "Cancelled after rebuilding {0} of {1} Sony thumbnails."
+msgstr "已重新生成{0}/{1}个Sony缩略图，随后取消。"
+
+msgctxt "SonyPadThumbnails,Complete"
+msgid "Rebuilt {0} of {1} Sony thumbnails. Save the assets to keep the new images."
+msgstr "已重新生成{0}/{1}个Sony缩略图。请保存资产以保留新图像。"
+
+msgctxt "SonyPadTester,LoopBadge"
+msgid "LOOP"
+msgstr "循环"
+
+msgctxt "SonyPadTester,CheckSource"
+msgid "Check source"
+msgstr "检查源"
+
+msgctxt "SonyPadTester,GRIP"
+msgid "GRIP"
+msgstr "握把"
+
+msgctxt "SonyPadTester,CheckSettings"
+msgid "Check settings"
+msgstr "检查设置"
+
+msgctxt "SonyPadTester,TRIGGER"
+msgid "TRIGGER"
+msgstr "扳机"
+
+msgctxt "SonyPadTester,AddLayers"
+msgid "Add layers"
+msgstr "添加图层"
+
+msgctxt "SonyPadTester,CheckLayers"
+msgid "Check layers"
+msgstr "检查图层"
+
+msgctxt "SonyPadTester,MIX"
+msgid "MIX"
+msgstr "混合"
+
+msgctxt "SonyPadTester,AssignSources"
+msgid "Assign sources"
+msgstr "指定源"
+
+msgctxt "SonyPadTester,CheckCues"
+msgid "Check cues"
+msgstr "检查提示"
+
+msgctxt "SonyPadTester,FEEDBACK"
+msgid "FEEDBACK"
+msgstr "反馈"
+
+msgctxt "SonyPadTester,EditHistory"
+msgid "Edit history"
+msgstr "编辑历史"
+
+msgctxt "SonyPadTester,CurrentState"
+msgid "Current state"
+msgstr "当前状态"
+
+msgctxt "SonyPadTester,StopPreviewAndReturnToThis"
+msgid "Stop preview and return to this state."
+msgstr "停止预览并恢复此状态。"
+
+msgctxt "SonyPadTester,Redo"
+msgid "Redo"
+msgstr "重做"
+
+msgctxt "SonyPadTester,Undo"
+msgid "Undo"
+msgstr "撤销"
+
+msgctxt "SonyPadTester,NothingToRedo"
+msgid "Nothing to redo."
+msgstr "没有可重做的操作。"
+
+msgctxt "SonyPadTester,NothingToUndo"
+msgid "Nothing to undo."
+msgstr "没有可撤销的操作。"
+
+msgctxt "SonyPadTester,Redo0CtrlYOrCtrl"
+msgid "Redo {0} (Ctrl+Y or Ctrl+Shift+Z)"
+msgstr "重做{0}（Ctrl+Y或Ctrl+Shift+Z）"
+
+msgctxt "SonyPadTester,Undo0CtrlZ"
+msgid "Undo {0} (Ctrl+Z)"
+msgstr "撤销{0}（Ctrl+Z）"
+
+msgctxt "SonyPadTester,ShowEditHistoryCtrlHRestoring"
+msgid "Show edit history (Ctrl+H). Restoring an edit stops preview."
+msgstr "显示编辑历史（Ctrl+H）。恢复编辑会停止预览。"
+
+msgctxt "SonyPadTester,History01"
+msgid "History  {0}/{1}"
+msgstr "历史  {0}/{1}"
+
+msgctxt "SonyPadTester,AddAGripFirst"
+msgid "Add a grip first."
+msgstr "请先添加握把轨道。"
+
+msgctxt "SonyPadTester,UnlockOrDeselectTheLockedGrips"
+msgid "Unlock or deselect the locked grips first."
+msgstr "请先解锁或取消选择已锁定的握把。"
+
+msgctxt "SonyPadTester,SelectAGripLayerCtrlClick"
+msgid "Select a grip layer. Ctrl-click toggles a layer. Shift-click selects a range."
+msgstr "选择握把图层。Ctrl+单击切换选择，Shift+单击选择范围。"
+
+msgctxt "SonyPadTester,CopiedGripLayersMoveTheOrange"
+msgid "Copied grip layers. Move the orange marker, then paste here or in another mix."
+msgstr "已复制握把图层。移动橙色标记后粘贴到此处或其他混合。"
+
+msgctxt "SonyPadTester,Paste0"
+msgid "Paste ({0})"
+msgstr "粘贴（{0}）"
+
+msgctxt "SonyPadTester,ApplyToSelectedGripLayersA"
+msgid "Apply to selected grip layers. A dash means their settings differ."
+msgstr "应用于所选握把图层。短横线表示设置不同。"
+
+msgctxt "SonyPadTester,Value0Selected"
+msgid "{0} selected"
+msgstr "已选{0}项"
+
+msgctxt "SonyPadTester,CtrlClickTogglesACueShift"
+msgid "Ctrl-click toggles a cue. Shift-click selects a range. A split cue counts once."
+msgstr "Ctrl+单击切换提示，Shift+单击选择范围。分开的提示计为一个。"
+
+msgctxt "SonyPadTester,SelectGripNamesOrClipsCtrl"
+msgid "Select grip names or clips. Ctrl toggles a layer and Shift selects a range."
+msgstr "选择握把名称或片段。Ctrl切换图层选择，Shift选择范围。"
+
+msgctxt "SonyPadTester,All"
+msgid "All"
+msgstr "全部"
+
+msgctxt "SonyPadTester,SelectAllTriggerCuesCtrlA"
+msgid "Select all trigger cues (Ctrl+A)."
+msgstr "选择所有扳机提示（Ctrl+A）。"
+
+msgctxt "SonyPadTester,SelectEveryGripLayerCtrlA"
+msgid "Select every grip layer (Ctrl+A)."
+msgstr "选择所有握把图层（Ctrl+A）。"
+
+msgctxt "SonyPadTester,ClearTheSelectionEsc"
+msgid "Clear the selection (Esc)."
+msgstr "取消选择（Esc）。"
+
+msgctxt "SonyPadTester,None"
+msgid "None"
+msgstr "无"
+
+msgctxt "SonyPadTester,Earlier"
+msgid "Earlier"
+msgstr "提前"
+
+msgctxt "SonyPadTester,MoveOneGridStepEarlierOr"
+msgid "Move one grid step earlier, or 1 ms with snap off (Left)."
+msgstr "提前一格，关闭吸附时提前1 ms（左方向键）。"
+
+msgctxt "SonyPadTester,Later"
+msgid "Later"
+msgstr "延后"
+
+msgctxt "SonyPadTester,MoveOneGridStepLaterOr"
+msgid "Move one grid step later, or 1 ms with snap off (Right)."
+msgstr "延后一格，关闭吸附时延后1 ms（右方向键）。"
+
+msgctxt "SonyPadTester,Copy"
+msgid "Copy"
+msgstr "复制"
+
+msgctxt "SonyPadTester,CopyTheSelectionToTheTester"
+msgid "Copy the selection to the tester clipboard (Ctrl+C)."
+msgstr "复制所选项到测试器剪贴板（Ctrl+C）。"
+
+msgctxt "SonyPadTester,Paste"
+msgid "Paste"
+msgstr "粘贴"
+
+msgctxt "SonyPadTester,PasteAtThePlayheadAndPreserve"
+msgid "Paste at the playhead and preserve relative timing (Ctrl+V)."
+msgstr "保持相对时序，粘贴到播放头处（Ctrl+V）。"
+
+msgctxt "SonyPadTester,RepeatAfterTheLatestSelectedEnd"
+msgid "Repeat after the latest selected end (Ctrl+D)."
+msgstr "在所选项最晚终点之后重复（Ctrl+D）。"
+
+msgctxt "SonyPadTester,RepeatTheSelectionAfterItsLast"
+msgid "Repeat the selection after its last clip. Open loops count once (Ctrl+D)."
+msgstr "在最后片段后重复所选内容。无限循环计一次（Ctrl+D）。"
+
+msgctxt "SonyPadTester,RemoveSelectedItemsFromTheWorking"
+msgid "Remove selected items from the working copy (Delete)."
+msgstr "从工作副本移除所选项（Delete）。"
+
+msgctxt "SonyPadTester,ZoomAroundTheMarkerOrView"
+msgid "Zoom around the marker or view center. Ctrl+wheel zooms at the pointer."
+msgstr "围绕标记或视图中心缩放。Ctrl+滚轮以指针为中心缩放。"
+
+msgctxt "SonyPadTester,LoopStartInSecondsShiftDrag"
+msgid "Loop start in seconds. Shift+drag on the ruler to select a range."
+msgstr "循环起点（秒）。按Shift拖动标尺选择范围。"
+
+msgctxt "SonyPadTester,LoopEndInSecondsExclusiveDrag"
+msgid "Loop end in seconds, exclusive. Drag either blue boundary on the ruler to adjust."
+msgstr "循环终点（秒，不含终点）。拖动标尺任一蓝色边界调整。"
+
+msgctxt "SonyPadTester,Fit"
+msgid "Fit"
+msgstr "适应"
+
+msgctxt "SonyPadTester,ShowTheFullTimeline"
+msgid "Show the full timeline."
+msgstr "显示整个时间轴。"
+
+msgctxt "SonyPadTester,PanTheZoomedTimelineShiftWheel"
+msgid "Pan the zoomed timeline. Shift+wheel also pans without moving the marker."
+msgstr "平移放大的时间轴。Shift+滚轮也可平移且不移动标记。"
+
+msgctxt "SonyPadTester,SnapMarkerClipAndRegionDrags"
+msgid "Snap marker, clip and region drags to the grid. Hold Alt for a free drag. Numeric fields stay exact."
+msgstr "将拖动的标记、片段和区间吸附到网格。按住Alt自由拖动，数值输入不受影响。"
+
+msgctxt "SonyPadTester,Snap0Ms"
+msgid "Snap   {0} ms"
+msgstr "吸附  {0} ms"
+
+msgctxt "SonyPadTester,SnapOff"
+msgid "Snap   Off"
+msgstr "吸附  关"
+
+msgctxt "SonyPadTester,LoopInS"
+msgid "Loop in (s)"
+msgstr "循环起点（秒）"
+
+msgctxt "SonyPadTester,OutS"
+msgid "Out (s)"
+msgstr "终点（秒）"
+
+msgctxt "SonyPadTester,PlayLoop"
+msgid "Play Loop"
+msgstr "循环播放"
+
+msgctxt "SonyPadTester,RepeatTheBlueRegionUntilStopped"
+msgid "Repeat the blue region until stopped. Shift+drag the ruler to select a region."
+msgstr "重复蓝色区间直至停止。按Shift拖动标尺选择区间。"
+
+msgctxt "SonyPadTester,Clear"
+msgid "Clear"
+msgstr "清除"
+
+msgctxt "SonyPadTester,ClearTheLoopRegionAndStop"
+msgid "Clear the loop region and stop repeating it."
+msgstr "清除循环区间并停止重复。"
+
+msgctxt "SonyPadTester,CheckTheDurationAndTriggerSettings"
+msgid "Check the duration and trigger settings before saving."
+msgstr "请检查时长和扳机设置后再保存。"
+
+msgctxt "SonyGamepad,SaveTriggerAs"
+msgid "Save Trigger Effect As"
+msgstr "扳机效果另存为"
+
+msgctxt "SonyPadTester,AssetChangedReloadOrUseSave"
+msgid "Asset changed. Reload or use Save As to keep this version."
+msgstr "资产已更改。请重新加载或使用“另存为”保留此版本。"
+
+msgctxt "SonyPadTester,ChooseAValidPresetForThis"
+msgid "Choose a valid preset for this trigger."
+msgstr "请选择此扳机的有效预设。"
+
+msgctxt "SonyPadTester,InvalidTriggerSettingsCheckTheAsset"
+msgid "Invalid trigger settings. Check the asset in Details."
+msgstr "扳机设置无效。请在细节中检查资产。"
+
+msgctxt "SonyGamepad,EditTrigger"
+msgid "Edit Trigger Effect"
+msgstr "编辑扳机效果"
+
+msgctxt "SonyPadTester,UnsavedTriggerChangesSaveAsCreates"
+msgid "Unsaved trigger changes. Save As creates a new effect."
+msgstr "扳机有未保存的更改。另存为将创建新效果。"
+
+msgctxt "SonyPadTester,EditingACopySaveUpdatesThe"
+msgid "Editing a copy. Save updates the selected effect."
+msgstr "正在编辑副本。保存会更新所选效果。"
+
+msgctxt "SonyPadTester,ChooseASonyTriggerEffectOr"
+msgid "Choose a Sony Trigger Effect or save your own preset variations."
+msgstr "选择Sony扳机效果或保存自己的预设变体。"
+
+msgctxt "SonyPadTester,Target"
+msgid "Target"
+msgstr "目标"
+
+msgctxt "SonyPadTester,ApplyTheSameResponseToBoth"
+msgid "Apply the same response to both triggers."
+msgstr "对两侧扳机应用相同响应。"
+
+msgctxt "SonyPadTester,Split"
+msgid "Split"
+msgstr "分开"
+
+msgctxt "SonyPadTester,EditL2AndR2SeparatelyAnd"
+msgid "Edit L2 and R2 separately and start both together."
+msgstr "分别编辑L2和R2，同时启动。"
+
+msgctxt "SonyPadTester,DurationInSecondsForPreviewAnd"
+msgid "Duration in seconds for preview and gameplay. Up to 60 seconds."
+msgstr "预览和游戏中的时长，最长60秒。"
+
+msgctxt "SonyPadTester,DiscardUnsavedChangesToTheTrigger"
+msgid "Discard unsaved changes to the trigger effect?"
+msgstr "要放弃扳机效果中未保存的更改吗？"
+
+msgctxt "SonyPadTester,FirstForwardLoop"
+msgid "Using the first complete forward loop."
+msgstr "使用第一个完整的正向循环。"
+
+msgctxt "SonyPadTester,OverrideWaveRepeat"
+msgid "Mixer Loop overrides the WAV repeat count."
+msgstr "混合器循环优先于WAV重复次数。"
+
+msgctxt "SonyPadTester,MissingForwardLoop"
+msgid "No complete forward loop in the imported range."
+msgstr "导入区间中没有完整的正向循环。"
+
+msgctxt "SonyPadTester,ChooseACompleteRIFFWAVWith"
+msgid "Choose a complete RIFF WAV with one audio track (64 MiB maximum)."
+msgstr "请选择含一条音轨的完整RIFF WAV（最大64 MiB）。"
+
+msgctxt "SonyPadTester,InvalidExtensibleWAVFormatExportAs"
+msgid "Invalid extensible WAV format. Export as PCM or IEEE float."
+msgstr "扩展WAV格式无效。请导出为PCM或IEEE浮点。"
+
+msgctxt "SonyPadTester,UseMonoStereoQuadOr5"
+msgid "Use mono, stereo, quad or 5.1 WAV, 3–192 kHz, 8/16/24/32-bit PCM or 32-bit float."
+msgstr "使用单声道、立体声、四声道或5.1 WAV，3–192 kHz，8/16/24/32位PCM或32位浮点。"
+
+msgctxt "SonyPadTester,UseAStandardQuadOr5"
+msgid "Use a standard quad or 5.1 layout with front L/R first and surround L/R last."
+msgstr "使用标准四声道或5.1布局，前置左右在最前，环绕左右在最后。"
+
+msgctxt "SonyPadTester,TheWAVHasAnInvalidFrame"
+msgid "The WAV has an invalid frame size or incomplete sample."
+msgstr "WAV帧大小无效或采样不完整。"
+
+msgctxt "SonyPadTester,ChooseAStartInsideTheWAV"
+msgid "Choose a start inside the WAV and a length between 0 and 60 seconds."
+msgstr "请选择WAV内的起点和0至60秒的长度。"
+
+msgctxt "SonyPadTester,ChooseANonemptyRangeUpTo"
+msgid "Choose a nonempty range up to 60 seconds in the WAV import options."
+msgstr "请选择WAV导入选项中不超过60秒的非空范围。"
+
+msgctxt "SonyPadTester,ImportedRange"
+msgid "Imported {0}–{1} s."
+msgstr "已导入{0}–{1}秒。"
+
+msgctxt "SonyPadTester,TheWAVContainsNonFiniteOr"
+msgid "The WAV contains non-finite or out-of-range samples. Export within −1 to +1."
+msgstr "WAV包含非有限或越界采样。请以−1到+1的范围导出。"
+
+msgctxt "SonyPadTester,CouldNotResampleTheClipExport"
+msgid "Could not resample the clip. Export at 48 kHz and retry."
+msgstr "无法重新采样片段。请以48 kHz导出后重试。"
+
+msgctxt "SonyPadTester,WaveLoopRange"
+msgid "·  Loop {0}–{1} s"
+msgstr "· 循环{0}–{1}秒"
+
+msgctxt "SonyPadTester,CannotRead0CheckTheFilename"
+msgid "Cannot read {0}. Check the filename and 64 MiB limit."
+msgstr "无法读取{0}。请检查文件名和64 MiB大小限制。"
+
+msgctxt "SonyPadTester,CouldNotFinishReading0"
+msgid "Could not finish reading {0}."
+msgstr "未能完整读取{0}。"
+
+msgctxt "SonyPadTester,SelectEitherNameSEWavOr"
+msgid "Select either Name_SE.wav or Name_Vibration.wav in the same folder."
+msgstr "请选择同一文件夹中的Name_SE.wav或Name_Vibration.wav。"
+
+msgctxt "SonyPadTester,TrackLengthDifference"
+msgid "{0} longer by {1} ms."
+msgstr "{0}长出{1} ms。"
+
+msgctxt "SonyPadTester,IndependentTrackLoops"
+msgid "Loop points differ. Each track repeats independently."
+msgstr "循环点不同。各轨道独立循环。"
+
+msgctxt "SonyPadTester,Imported0Pair1"
+msgid "Imported {0} pair. {1}"
+msgstr "已导入{0}文件对。{1}"
+
+msgctxt "SonyPadTester,IgnoredEmptySmplChunk"
+msgid "Ignored empty smpl chunk."
+msgstr "已忽略空的smpl块。"
+
+msgctxt "SonyPadTester,RecoveredRiffSize"
+msgid "RIFF size was 4 bytes too large. Verified complete PCM."
+msgstr "RIFF大小超出4字节。已确认PCM完整。"
+
+msgctxt "SonyPadTester,IgnoredIncompleteSmplMetadata"
+msgid "Ignored incomplete smpl metadata."
+msgstr "已忽略不完整的smpl元数据。"

@@ -1,0 +1,51 @@
+{
+	"FileVersion": 3,
+	"Version": 4,
+	"VersionName": "0.3.0",
+	"FriendlyName": "Sony Gamepad Features",
+	"Description": "Enhanced Input and per-player effects for the DUALSHOCK®4 wireless controller, DualSense™ wireless controller and DualSense Edge® wireless controller.",
+	"Category": "Input Devices",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"LocalizationTargets": [
+		{
+			"Name": "SonyGamepadFeatures",
+			"LoadingPolicy": "Always",
+			"ConfigGenerationPolicy": "Never"
+		}
+	],
+	"Modules": [
+		{
+			"Name": "SonyGamepadFeatures",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		},
+		{
+			"Name": "SonyGamepadWindowsV4",
+			"Type": "RuntimeNoCommandlet",
+			"PlatformAllowList": [ "Win64" ],
+			"TargetDenyList": [ "Server" ],
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "SonyGamepadWindows",
+			"Type": "RuntimeNoCommandlet",
+			"PlatformAllowList": [ "Win64" ],
+			"TargetDenyList": [ "Server" ],
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "SonyGamepadFeaturesEditor",
+			"Type": "EditorNoCommandlet",
+			"PlatformAllowList": [ "Win64" ],
+			"LoadingPhase": "PostEngineInit"
+		}
+	],
+	"Plugins": [
+		{ "Name": "EngineAssetDefinitions", "Enabled": true, "TargetAllowList": [ "Editor" ], "PlatformAllowList": [ "Win64" ] },
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "GameInput", "Enabled": true, "PlatformAllowList": [ "Win64" ], "TargetDenyList": [ "Server" ] },
+		{ "Name": "GameInputWindows", "Enabled": true, "PlatformAllowList": [ "Win64" ], "TargetDenyList": [ "Server" ] }
+	]
+}
